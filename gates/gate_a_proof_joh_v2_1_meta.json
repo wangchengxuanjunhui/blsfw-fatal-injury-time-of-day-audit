@@ -1,0 +1,543 @@
+{
+ "generated": "2026-12-27 14:46:03",
+ "source_main": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-职业伤害时点\\Manuscript_en_v2_1_JOH.md",
+ "source_main_sha256": "ee45a86daf96ed5bbe503815ec8933d7f655b4fc43825824dfe5454b6ef20287",
+ "source_appendix": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-职业伤害时点\\Appendix_en_v2_1_JOH.md",
+ "source_appendix_sha256": "7a038b4496144122645ceaddf6ab18664d565ff120e8e3cbad514585cc29642b",
+ "main": {
+  "docx": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-职业伤害时点\\GateA_proof_Manuscript_en_v2_1_JOH.docx",
+  "pdf": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-职业伤害时点\\GateA_proof_Manuscript_en_v2_1_JOH.pdf",
+  "docx_sha256": "03dea6a6e6a5faa17a0875b453a95d193b2091123fae7cef213464043792d9d1",
+  "pdf_sha256": "42b1f9f3fe31b9d7bb7cf0bf5a719dd65142b1757e69ef3b9329806cf6d4407e",
+  "pdf_pages": 14,
+  "blocks": 144,
+  "counts": {
+   "title": 1,
+   "h1": 15,
+   "h2": 21,
+   "p": 68,
+   "bullet": 0,
+   "refitem": 34,
+   "table": 5
+  },
+  "page_map": [
+   {
+    "page": 1,
+    "chars": 2909,
+    "head": "Page 1 of 14 Time of day of fatal occupational injuries in the United States, 2011–2022: a consistency and availability audit of t"
+   },
+   {
+    "page": 2,
+    "chars": 3723,
+    "head": "Page 2 of 14 What this study adds Across 59,923 fatal occupational injuries in 2011–2022, 12.67% had no time allocated, the descri"
+   },
+   {
+    "page": 3,
+    "chars": 3519,
+    "head": "Page 3 of 14 subgroup patterns survive; and do the public charts add up, and did annual coverage change during 2011–2022? We there"
+   },
+   {
+    "page": 4,
+    "chars": 3434,
+    "head": "Page 4 of 14 point differences) are reported alongside P values. For heterogeneity, we formed a six-bin by dimension contingency t"
+   },
+   {
+    "page": 5,
+    "chars": 3640,
+    "head": "Page 5 of 14 Overall time-of-day distribution Of the 59,923 fatal injuries, 52,329 were allocated to a time bin (87.33%; 95% CI 87"
+   },
+   {
+    "page": 6,
+    "chars": 3834,
+    "head": "Page 6 of 14 0.0624, t = 9.235, P = 3.28×10⁻⁶, 95% CI 0.4374–0.7156, R² = 0.895). This unweighted regression is descriptive; it as"
+   },
+   {
+    "page": 7,
+    "chars": 3618,
+    "head": "Page 7 of 14 occupation gap 202 (65, 71 and 66; coverage 98.64%, 98.63% and 98.80%; mean 98.69%, 1.31%). The jump from at most 8 i"
+   },
+   {
+    "page": 8,
+    "chars": 3813,
+    "head": "Page 8 of 14 accommodation and food services in late evening; three others exceeded the national time- allocated share only under "
+   },
+   {
+    "page": 9,
+    "chars": 3375,
+    "head": "Page 9 of 14 check chart totals against the national total every year: the 2020–2022 industry gap matters for trend and compositio"
+   },
+   {
+    "page": 10,
+    "chars": 3563,
+    "head": "Page 10 of 14 analysis scripting, number reconciliation and language editing; the author checked all outputs, numbers and referenc"
+   },
+   {
+    "page": 11,
+    "chars": 5064,
+    "head": "Page 11 of 14 13. Williamson AM, Feyer AM. Causes of accidents and the time of day. Work & Stress. 1995;9(2–3):158–164. doi:10.108"
+   },
+   {
+    "page": 12,
+    "chars": 2265,
+    "head": "Page 12 of 14 Tables Table 1. Time-of-day distribution of 59,923 fatal occupational injuries, United States, 2011– 2022 Time windo"
+   },
+   {
+    "page": 13,
+    "chars": 2661,
+    "head": "Page 13 of 14 Dimension Chart total Allocated Unallocated Unallocated % Chi-square (df) P Cramér's V Lowest and highest unallocate"
+   },
+   {
+    "page": 14,
+    "chars": 2680,
+    "head": "Page 14 of 14 Note. National window columns give the national time-allocated percentage and the all-death extreme bounds in the sa"
+   }
+  ]
+ },
+ "appendix": {
+  "docx": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-职业伤害时点\\GateA_proof_Appendix_en_v2_1_JOH.docx",
+  "pdf": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-职业伤害时点\\GateA_proof_Appendix_en_v2_1_JOH.pdf",
+  "docx_sha256": "3c54dd853b1436d1dac629fbd53bbbd3a4a0cde7b118ca153360f740a6af1c08",
+  "pdf_sha256": "fabed49abe2a26dbd4d20204a4882988608d5000ba8475926247174deeafae32",
+  "pdf_pages": 6,
+  "blocks": 46,
+  "counts": {
+   "title": 1,
+   "h1": 6,
+   "h2": 8,
+   "p": 13,
+   "bullet": 6,
+   "refitem": 0,
+   "table": 12
+  },
+  "page_map": [
+   {
+    "page": 1,
+    "chars": 3038,
+    "head": "Page 1 of 6 Supplementary Material: supplementary tables for the consistency and availability audit of time of day of fatal occupa"
+   },
+   {
+    "page": 2,
+    "chars": 2885,
+    "head": "Page 2 of 6 Industry Total Time allocated Unallocated time (%) Night % Daytime % Evening % Late evening % Health care and social a"
+   },
+   {
+    "page": 3,
+    "chars": 3589,
+    "head": "Page 3 of 6 Source of injury Total Time allocated Unallocated time (%) 00:00– 03:59 % 04:00– 07:59 % 08:00– 11:59 % 12:00– 15:59 %"
+   },
+   {
+    "page": 4,
+    "chars": 2903,
+    "head": "Page 4 of 6 S6.2. Annual coverage of industry and occupation charts Year National total Industry gap Industry coverage % Occupatio"
+   },
+   {
+    "page": 5,
+    "chars": 3391,
+    "head": "Page 5 of 6 Period Time- allocated deaths 00:00– 03:59 % 04:00– 07:59 % 08:00– 11:59 % 12:00– 15:59 % 16:00– 19:59 % 20:00– 23:59 "
+   },
+   {
+    "page": 6,
+    "chars": 1804,
+    "head": "Page 6 of 6 (bounds 62.67–75.44) and falls daytime share 74.16% (60.60–78.89), compared with a national daytime share of 56.75%. S"
+   }
+  ]
+ },
+ "word_pdf": {
+  "main": {
+   "docx": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-职业伤害时点\\GateA_proof_Manuscript_en_v2_1_JOH.docx",
+   "pdf": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-职业伤害时点\\GateA_proof_Manuscript_en_v2_1_JOH.pdf",
+   "pages": 14
+  },
+  "appendix": {
+   "docx": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-职业伤害时点\\GateA_proof_Appendix_en_v2_1_JOH.docx",
+   "pdf": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-职业伤害时点\\GateA_proof_Appendix_en_v2_1_JOH.pdf",
+   "pages": 6
+  }
+ },
+ "pdf_text_checks": [
+  {
+   "key": "a consistency and availability audit",
+   "present": true
+  },
+  {
+   "key": "Abstract",
+   "present": true
+  },
+  {
+   "key": "Key points",
+   "present": true
+  },
+  {
+   "key": "Introduction",
+   "present": true
+  },
+  {
+   "key": "Methods",
+   "present": true
+  },
+  {
+   "key": "Results",
+   "present": true
+  },
+  {
+   "key": "Discussion",
+   "present": true
+  },
+  {
+   "key": "Acknowledgments",
+   "present": true
+  },
+  {
+   "key": "Author Contributions",
+   "present": true
+  },
+  {
+   "key": "Supplementary Data",
+   "present": true
+  },
+  {
+   "key": "Conflict of Interest",
+   "present": true
+  },
+  {
+   "key": "Data Availability Statement",
+   "present": true
+  },
+  {
+   "key": "Study Funding",
+   "present": true
+  },
+  {
+   "key": "References",
+   "present": true
+  },
+  {
+   "key": "Tables",
+   "present": true
+  },
+  {
+   "key": "Figure legends",
+   "present": true
+  },
+  {
+   "key": "Table 1.",
+   "present": true
+  },
+  {
+   "key": "Table 2.",
+   "present": true
+  },
+  {
+   "key": "Table 3.",
+   "present": true
+  },
+  {
+   "key": "Figure 1.",
+   "present": true
+  },
+  {
+   "key": "Figure 2.",
+   "present": true
+  },
+  {
+   "key": "Figure 3.",
+   "present": true
+  },
+  {
+   "key": "59,923",
+   "present": true
+  },
+  {
+   "key": "52,329",
+   "present": true
+  },
+  {
+   "key": "7,594",
+   "present": true
+  },
+  {
+   "key": "87.33",
+   "present": true
+  },
+  {
+   "key": "12.67",
+   "present": true
+  },
+  {
+   "key": "29,697",
+   "present": true
+  },
+  {
+   "key": "56.75",
+   "present": true
+  },
+  {
+   "key": "49.56",
+   "present": true
+  },
+  {
+   "key": "62.23",
+   "present": true
+  },
+  {
+   "key": "0.1072",
+   "present": true
+  },
+  {
+   "key": "0.1475",
+   "present": true
+  },
+  {
+   "key": "4.38",
+   "present": true
+  },
+  {
+   "key": "77.30",
+   "present": true
+  },
+  {
+   "key": "8.25",
+   "present": true
+  },
+  {
+   "key": "15.86",
+   "present": true
+  },
+  {
+   "key": "0.5765",
+   "present": true
+  },
+  {
+   "key": "94.18",
+   "present": true
+  },
+  {
+   "key": "94.42",
+   "present": true
+  },
+  {
+   "key": "98.63",
+   "present": true
+  },
+  {
+   "key": "98.80",
+   "present": true
+  },
+  {
+   "key": "253",
+   "present": true
+  },
+  {
+   "key": "3,988 words",
+   "present": true
+  },
+  {
+   "key": "What is already known on this topic",
+   "present": true
+  },
+  {
+   "key": "What this study adds",
+   "present": true
+  },
+  {
+   "key": "How this study might affect research, practice, or policy",
+   "present": true
+  },
+  {
+   "key": "Supplementary Table S1",
+   "present": true
+  },
+  {
+   "key": "STROBE",
+   "present": true
+  },
+  {
+   "key": "Original Article",
+   "present": true
+  },
+  {
+   "key": "16263597@cumt.edu.cn",
+   "present": true
+  },
+  {
+   "key": "Objectives:",
+   "present": true
+  },
+  {
+   "key": "Conclusions:",
+   "present": true
+  },
+  {
+   "key": "Results:",
+   "present": true
+  },
+  {
+   "key": "Methods:",
+   "present": true
+  },
+  {
+   "key": "simultaneous",
+   "present": true
+  },
+  {
+   "key": "unallocated",
+   "present": true
+  },
+  {
+   "key": "time-allocated",
+   "present": true
+  }
+ ],
+ "pdf_text_checks_appendix": [
+  {
+   "key": "Table S1.",
+   "present": true
+  },
+  {
+   "key": "Table S2.",
+   "present": true
+  },
+  {
+   "key": "Table S3.",
+   "present": true
+  },
+  {
+   "key": "Table S4.",
+   "present": true
+  },
+  {
+   "key": "Table S5.",
+   "present": true
+  },
+  {
+   "key": "Table S6.",
+   "present": true
+  },
+  {
+   "key": "S6.1",
+   "present": true
+  },
+  {
+   "key": "S6.8",
+   "present": true
+  },
+  {
+   "key": "simultaneous",
+   "present": true
+  },
+  {
+   "key": "unallocated",
+   "present": true
+  },
+  {
+   "key": "59,843",
+   "present": true
+  },
+  {
+   "key": "59,923",
+   "present": true
+  },
+  {
+   "key": "52,329",
+   "present": true
+  },
+  {
+   "key": "59,016",
+   "present": true
+  },
+  {
+   "key": "59,694",
+   "present": true
+  },
+  {
+   "key": "52,076",
+   "present": true
+  },
+  {
+   "key": "51,406",
+   "present": true
+  },
+  {
+   "key": "51,794",
+   "present": true
+  },
+  {
+   "key": "simultaneous_bounds_classification.json",
+   "present": true
+  },
+  {
+   "key": "4.38",
+   "present": true
+  },
+  {
+   "key": "77.30",
+   "present": true
+  },
+  {
+   "key": "94.18",
+   "present": true
+  },
+  {
+   "key": "236",
+   "present": true
+  }
+ ],
+ "pdf_absent_checks": [
+  {
+   "key": "WORDCOUNT",
+   "absent": true
+  },
+  {
+   "key": "TODO",
+   "absent": true
+  },
+  {
+   "key": "TBD",
+   "absent": true
+  },
+  {
+   "key": "PLACEHOLDER",
+   "absent": true
+  },
+  {
+   "key": "`",
+   "absent": true
+  },
+  {
+   "key": "u2014",
+   "absent": true
+  },
+  {
+   "key": "â€”",
+   "absent": true
+  }
+ ],
+ "pdf_absent_checks_appendix": [
+  {
+   "key": "TODO",
+   "absent": true
+  },
+  {
+   "key": "TBD",
+   "absent": true
+  },
+  {
+   "key": "PLACEHOLDER",
+   "absent": true
+  },
+  {
+   "key": "`",
+   "absent": true
+  },
+  {
+   "key": "u2014",
+   "absent": true
+  },
+  {
+   "key": "NaN",
+   "absent": true
+  }
+ ],
+ "all_text_checks_pass": true,
+ "all_text_checks_pass_appendix": true
+}

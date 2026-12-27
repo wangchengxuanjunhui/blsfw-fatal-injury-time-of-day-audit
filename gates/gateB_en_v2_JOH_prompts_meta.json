@@ -1,0 +1,17 @@
+{
+  "deepseek": {
+    "file": "gateB_en_v2_JOH_prompt_deepseek.txt",
+    "chars": 74985,
+    "sha256": "cc63f6447aff6f1dc0582c4ae600f16b6c5524e570f9fedfd94c874dcb104b7a"
+  },
+  "zhipu": {
+    "file": "gateB_en_v2_JOH_prompt_zhipu.txt",
+    "chars": 75023,
+    "sha256": "538bdbd766f0a2f1dd4205d2157379ce3e913c13e7b173ab337965e2f4f153a9"
+  },
+  "qwen": {
+    "file": "gateB_en_v2_JOH_prompt_qwen.txt",
+    "chars": 75024,
+    "sha256": "6f3dd19dcb8793939d38c330cba5a8dc1658d249bb068051fafeb53600b4a8a2"
+  }
+}

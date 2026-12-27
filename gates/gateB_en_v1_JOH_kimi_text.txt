@@ -1,0 +1,72 @@
+**Q1. In one sentence, what is the paper's contribution?**
+
+The paper quantifies the availability, internal consistency, and coverage gaps of the public NIOSH Worker Health Charts time-of-injury field for US fatal occupational injuries (2011–2022), and provides a simultaneous worst-case bounding framework for comparing subgroup time-of-day distributions against national distributions.
+
+**Q2. How much better is the paper than the dumbest reasonable benchmark (e.g., reporting the raw distribution of time-allocated deaths without auditing unallocated time, coverage or denominators)? Does the main table give the comparison? Is the stated contribution substantive or only a data-quality checklist?**
+
+The paper is substantially better than a raw-distribution report because it explicitly denominates on both time-allocated and all-death counts, quantifies unallocated time (12.67% overall, rising to 15.86%), audits chart coverage (industry falling to ~94% in 2020–2022), and bounds subgroup comparisons with deterministic extremes. Table 1 gives the direct comparison between the time-allocated percentage, the lower bound, and the upper bound for each window. The contribution is substantive as a reproducible surveillance audit and reporting standard, but it functions essentially as a bounded data-quality checklist rather than a novel etiological or risk analysis.
+
+**Q3. Does the strength of the conclusions exceed the evidence? Point to specific sentences if yes.**
+
+Yes, in three places:
+
+1. *“The unallocated share rose from 8.25% in 2011 to 15.86% in 2021”* (Results, Table 2 Panel C) implies a smooth secular linear trend, yet the OLS model is unweighted, ignores autocorrelation, and is driven by a 2.96 percentage-point level shift between 2011 and 2012; presenting a single precise slope (+0.5765, SE 0.0624, P = 3.28×10⁻⁶, R² = 0.895) overstates inferential precision.
+
+2. *“Composition was similar in 2011–2019 and 2020–2022 (P = 0.191)”* (Results) understates the risk of selection bias: the national time chart misses 52 time-allocated deaths relative to the source chart and the event-filter chart misses 253, so stability is proven only for chart-represented deaths, not necessarily for the underlying CFOI population.
+
+3. *“For prevention planning, the daytime concentration of construction deaths, the night concentration in transportation and warehousing, and the late-evening concentration in accommodation and food services remained above the national bounds”* (Discussion) is technically arithmetically correct but omits that two of those three margins are only 0.05 and 0.08 percentage points, making the practical prevention claim fragile.
+
+**Q4. Would the Journal of Occupational Health accept this kind of paper (scope fit, study type, data type, method, geography)? Give a judgement: clear fit / borderline / not fit, with reasons.**
+
+Borderline. The study is a large-scale descriptive audit (n = 59,923) that aligns with JOH’s stated scope of occupational health surveillance and epidemiology, and it includes the required three JOH citations. However, the empirical content is tightly bound to a US-specific public web interface (NIOSH WHC) with no explicit discussion of transferability to Japanese or other non-US surveillance systems; for JOH’s readership, the direct policy relevance is limited unless the audit framework is explicitly generalized.
+
+---
+
+**Severity-classified issues**
+
+**P0: none**
+
+**P1 (major)**
+
+1. **Unweighted OLS trend overstates inferential precision**
+   - *Location:* Methods (Statistical analysis), Results (Unallocated time of injury), Table 2 Panel C, Discussion.
+   - *Problem:* The manuscript reports an OLS slope of +0.5765 percentage points/year (SE 0.0624, P = 3.28×10⁻⁶, R² = 0.895) for annual unallocated shares, but the regression is unweighted, ignores autocorrelation, and is heavily influenced by a 2.96 pp jump from 2011 to 2012; the small SE and high R² imply a precision and linearity that the model does not support.
+   - *Fix:* Replace the unweighted OLS with inverse-variance-weighted least squares or beta regression, or add a piecewise model with a 2011/2012–2022 indicator; report model diagnostics (e.g., Durbin–Watson, residual plot) and temper language from a “linear rise” to “increased over the period, with an apparent level shift after 2011.”
+
+2. **Temporal stability claim does not address disclosure-driven selection**
+   - *Location:* Results (Temporal stability), Discussion.
+   - *Problem:* The chi-square comparing 2011–2019 vs 2020–2022 (P = 0.191, n = 52,329) assumes the national time chart is complete, yet the source chart gap of 52 time-allocated deaths and the event-filter gap of 253 deaths mean the 2020–2022 cells could be selectively depleted; the manuscript does not test whether missing deaths are random with respect to time.
+   - *Fix:* Perform a sensitivity analysis reallocating the 52–253 missing time-allocated deaths under extreme time scenarios and recompute the period chi-square, or add an explicit caveat that stability applies only to chart-represented deaths and may not hold for the full CFOI population.
+
+3. **Simultaneous bounds are razor-thin and overclassified**
+   - *Location:* Results (Extreme bounds for illustrative groups), Table 3, Discussion.
+   - *Problem:* Two of the three groups classified as “above national bounds” (transportation and warehousing night, accommodation and food services late evening) have margins of only 0.05 and 0.08 percentage points—smaller than the rounding precision of the underlying percentages—and the 236-cell scan inflates the likelihood of extreme-bound artefacts.
+   - *Fix:* Report a sensitivity table reclassifying groups under ±0.5 pp perturbation of unallocated shares; reclassify marginally bounded groups as “practically indeterminate” and focus interpretation on groups with margins >1 pp.
+
+4. **US-specific empirical focus lacks explicit transferability for JOH**
+   - *Location:* Introduction, Discussion.
+   - *Problem:* The entire audit is inseparable from the NIOSH WHC interface and BLS CFOI, with no discussion of how the cache-audit, simultaneous-bounds, or coverage-gap methods apply to Japanese or other non-US occupational health surveillance systems, limiting relevance for JOH’s readership.
+   - *Fix:* Add a “Transferability to other surveillance systems” paragraph that maps the audit steps (cache, SHA-256, bounds, coverage checks) to other national dashboards and discusses cross-country surveillance audit priorities.
+
+**P2 (minor)**
+
+5. **British spelling violates journal style guide**
+   - *Location:* Introduction (“behaviour”), Methods (“modernised”).
+   - *Problem:* Non-US spelling contravenes the Guide for Authors.
+   - *Fix:* Systematically convert to US spelling (“behavior”, “modernized”) throughout.
+
+6. **GitHub repository lacks permanent archival DOI**
+   - *Location:* Data Availability Statement.
+   - *Problem:* GitHub is mutable and not a permanent scholarly repository.
+   - *Fix:* Archive the repository in Zenodo or figshare, obtain a DOI, and cite the DOI as the primary access route.
+
+7. **CPWR external comparator adds negligible information**
+   - *Location:* Results (Robustness and external comparisons), Discussion.
+   - *Problem:* The CPWR comparison is limited to “agree in direction” because CPWR used restricted-use data, construction falls only, and hourly bins; the overlap with four-hour national bins is too coarse to validate anything.
+   - *Fix:* Either quantify the expected agreement under four-hour aggregation or remove the CPWR comparison and state that no validated external time-of-day benchmark exists for WHC.
+
+---
+
+**Overall recommendation:** Major revision
+
+**P0_REMAINS: no**

@@ -1,0 +1,29 @@
+### Q1. In one sentence, what is the paper's contribution?
+The paper's contribution is to audit the consistency and availability of the NIOSH Worker Health Charts' time-of-injury data for fatal occupational injuries in the United States, revealing significant unallocated time, coverage gaps, and the limitations of using the data for time-specific risk assessments.
+
+### Q2. How much better is the paper than the dumbest reasonable benchmark (e.g., reporting the raw distribution of time-allocated deaths without auditing unallocated time, coverage or denominators)? Does the main table give the comparison? Is the stated contribution substantive or only a data-quality checklist?
+The paper is significantly better than reporting raw distributions without auditing unallocated time and coverage. The main table provides a comparison by showing the unallocated time, coverage gaps, and the impact on the distribution of time-allocated deaths. The stated contribution is substantive, as it provides a comprehensive audit of the data quality and its implications for research, practice, and policy.
+
+### Q3. Does the strength of the conclusions exceed the evidence? Point to specific sentences if yes.
+The strength of the conclusions does not exceed the evidence. The conclusions are grounded in the findings from the audit and are consistent with the evidence presented.
+
+### Q4. Would the Journal of Occupational Health accept this kind of paper (scope fit, study type, data type, method, geography)? Give a judgement: clear fit / borderline / not fit, with reasons.
+The paper has a clear fit for the Journal of Occupational Health. The scope covers occupational health topics, the study type is a retrospective consistency and availability audit, the data type is large-scale epidemiological data, the method is appropriate for the audit, and the geography is relevant to the journal's audience.
+
+### Severity-Classified List of Issues:
+- **P0: none**
+- **P1:**
+  - **Title:** Inconsistent Coverage Reporting
+  - **Location:** Table S6.3
+  - **Problem:** The paper states that the filtered sex chart (T=GE) is lower than the main chart for every group where it differs, but the table does not provide the actual difference percentages.
+  - **Suggested Fix:** Include the actual difference percentages in the table for clarity.
+- **P2:**
+  - **Title:** Missing Detail in Robustness Analysis
+  - **Location:** S6.6
+  - **Problem:** The robustness analysis section does not provide detailed information on the changes in the top-five lists for events, industries, and occupations when excluding high-unallocated occupation groups.
+  - **Suggested Fix:** Provide detailed information on the changes in the top-five lists for events, industries, and occupations when excluding high-unallocated occupation groups.
+
+### Overall Recommendation:
+Accept
+
+### P0_REMAINS: no

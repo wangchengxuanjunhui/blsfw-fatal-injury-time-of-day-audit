@@ -1,0 +1,186 @@
+{
+ "file": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-职业伤害时点\\STROBE_checklist_en_v2_1_JOH.md",
+ "sha256": "bf2d112468a49caaab59bfea5fb9b728e2cfe1d5e6ab04da2f4e0051240b97d9",
+ "manuscript_sha256": "ee45a86daf96ed5bbe503815ec8933d7f655b4fc43825824dfe5454b6ef20287",
+ "appendix_sha256": "7a038b4496144122645ceaddf6ab18664d565ff120e8e3cbad514585cc29642b",
+ "checks_total": 35,
+ "checks_failed": 0,
+ "passed": true,
+ "checks": [
+  {
+   "id": "file_sha_strobe",
+   "pass": true,
+   "detail": "bf2d112468a49caaab59bfea5fb9b728e2cfe1d5e6ab04da2f4e0051240b97d9"
+  },
+  {
+   "id": "ms_lines_297",
+   "pass": true,
+   "detail": "lines=297"
+  },
+  {
+   "id": "app_lines_224",
+   "pass": true,
+   "detail": "lines=224"
+  },
+  {
+   "id": "refs_34",
+   "pass": true,
+   "detail": "count=34"
+  },
+  {
+   "id": "strobe_is_ref34",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "joh_selfcites_10_11_12",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "row_count_34",
+   "pass": true,
+   "detail": "rows=34"
+  },
+  {
+   "id": "item_order_exact",
+   "pass": true,
+   "detail": "ids=['1a', '1b', '2', '3', '4', '5', '6a', '6b', '7', '8', '9', '10', '11', '12a', '12b', '12c', '12d', '12e', '13a', '13b', '13c', '14a', '14b', '14c', '15', '16a', '16b', '16c', '17', '18', '19', '20', '21', '22']"
+  },
+  {
+   "id": "reported_33",
+   "pass": true,
+   "detail": "reported=33"
+  },
+  {
+   "id": "na_1_6b",
+   "pass": true,
+   "detail": "na=['6b']"
+  },
+  {
+   "id": "no_partial_pending",
+   "pass": true,
+   "detail": "partial=[] pending=[]"
+  },
+  {
+   "id": "summary_text_33_100",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "anchors_in_range",
+   "pass": true,
+   "detail": "bad=[]"
+  },
+  {
+   "id": "keyword_anchors",
+   "pass": true,
+   "detail": "missing=[]"
+  },
+  {
+   "id": "appendix_token_S1",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "appendix_token_S2",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "appendix_token_S3",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "appendix_token_S4",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "appendix_token_S5",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "appendix_token_S6",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "appendix_token_S6.1",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "appendix_token_S6.2",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "appendix_token_S6.3",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "appendix_token_S6.4",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "appendix_token_S6.5",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "appendix_token_S6.6",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "appendix_kw_S1",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "appendix_kw_S6.6",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "appendix_kw_S6.5",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "header_words_3988",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "header_abstract_248",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "header_keypoints_131",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "header_refs_34",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "header_s1_s6",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "verification_basis",
+   "pass": true,
+   "detail": ""
+  }
+ ]
+}
