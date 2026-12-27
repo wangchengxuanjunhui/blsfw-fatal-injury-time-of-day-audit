@@ -46,7 +46,7 @@
 | 字数 | 无硬性主文上限 | 主文 6,425 词，摘要 350 词 | 通过 |
 | 附加文件 | Additional file 编号与说明 | Additional file 1 Appendix_en_v2_BMCPH.md。Additional file 2 STROBE_checklist_en_v2.md。Additional file 3 simultaneous_bounds_all236.csv（236 行同时性分类） | 通过 |
 | 声明 | 伦理、同意、数据、利益冲突、基金、贡献、AI | 全部填写。公开聚合数据伦理豁免。无基金与利益冲突。AI 使用如实披露 | 通过 |
-| 数据与代码 | 公开仓库与匿名回读一致 | `https://github.com/wangchengxuanjunhui/blsfw-fatal-injury-time-of-day-audit`，公开仓库 297 个文件，匿名 codeload zip 297/297 文件 SHA-256 全部一致（all_match true，mismatches 0），commit `9530e0b504c3950c1e7b265d21c49c4724b6603a`，见 `public_repo_readback.json` | 通过 |
+| 数据与代码 | 公开仓库与匿名回读一致 | `https://github.com/wangchengxuanjunhui/blsfw-fatal-injury-time-of-day-audit`，匿名 codeload zip 回读全部文件 SHA-256 一致（all_match true，mismatches 0），细节、文件清单与 HEAD commit 以 `public_repo_readback.json` 为准 | 通过 |
 | APC | 超过 5,000 元须作者确认 | 约 ¥2.29 万至 ¥2.35 万，**须 A 车道投稿前取得作者确认或确认机构转换协议** | 待 A 车道确认 |
 
 ## 四、数据、数字与文献核验
@@ -65,7 +65,7 @@
 - 门 C：`门C_机械检查记录_en_v2_BMCPH.md`，所有交付文本 FAIL 0 / WARN 0。
 - writing-gate：`writing_gate_记录_en_v2_BMCPH.md`，主稿 PASS_WITH_WARN（AI 62.1，low）、附录 PASS_WITH_WARN（64.0，medium）、STROBE PASS（58.9）。警告阈值 60、FAIL 阈值 75。内部质量标准 AI ≤40 与门禁读数的差异已在记录如实说明。
 - paper_quality_gate：`Quality_gate_report.md`，100/100 PASS。
-- 公开仓库：`public_repo_readback.json`，297 个文件匿名回读全部 SHA-256 一致，含 MIT LICENSE、README、稿件、附录、STROBE、600 dpi 图件、派生面板、215 个缓存 JSON、复现脚本与门禁记录。
+- 公开仓库：`public_repo_readback.json`，匿名回读全部文件 SHA-256 一致（all_match true，mismatches 0），含 MIT LICENSE、README、稿件、附录、STROBE、600 dpi 图件、派生面板、215 个缓存 JSON、复现脚本与门禁记录。
 
 ## 六、作者与声明核对
 
