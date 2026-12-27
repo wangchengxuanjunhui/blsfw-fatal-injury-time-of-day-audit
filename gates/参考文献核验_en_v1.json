@@ -1,0 +1,32 @@
+{
+  "generated_at": "2026-12-27T10:10:00",
+  "manuscript": "Manuscript_en_v1_BMCPH.md",
+  "references_total": 31,
+  "doi_references": 23,
+  "reference_verify": {"verified": 22, "check": 1, "not_found": 0, "tool": "reference_verify", "date": "2026-12-27"},
+  "check_detail": [
+    {"ref": 12, "doi": "10.47310/iarjel.2021.v02i01.004", "issue": "Tool expects first-author form 'T. Mailutha'; Vancouver form 'Mailutha T, Nadoboi M' is the standard numerical-style rendering of the Crossref record (given name T., family name Mailutha). No change to the factual identity; recorded as a formatting variant."}
+  ],
+  "retraction_check": {
+    "checked": 23,
+    "clear": 23,
+    "unknown": 0,
+    "note": "Previously checked in stage 1 for 14 references (0 warnings after per-DOI retraction_check) and in stage 3 for 7 BMC Public Health self-citations (7/7 clear) plus Wilson 1927 and STROBE 2007 (2/2 clear). retraction_watch on 7 self-citations reported 0 changed and 1 DOI unclassified by the batch endpoint, resolved to clear by individual retraction_check. clear means no Crossref-registered notice, not proof of validity."
+  },
+  "self_citations_bmc_public_health": {
+    "count": 7,
+    "refs": [3, 4, 5, 6, 7, 8, 24],
+    "record": "本刊自引核验.json"
+  },
+  "non_doi_sources": [
+    {"ref": 1, "source": "U.S. Bureau of Labor Statistics. CFOI news release, 2021 data (USDL-22-2309). https://www.bls.gov/news.release/archives/cfoi_12162022.htm", "type": "official web release", "verified": "URL confirmed via web search snapshot 2026-12-27; quoted text used in stage 1 validation"},
+    {"ref": 2, "source": "NIOSH Worker Health Charts: fatal injury charts (bls-fw). https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury", "type": "official data interface", "verified": "116 cached responses with URL, bytes and SHA-256 in build_meta.json"},
+    {"ref": 22, "source": "CPWR Data Bulletin March 2024. https://www.cpwr.com/wp-content/uploads/DataBulletin-March2024.pdf", "type": "grey literature PDF", "verified": "downloaded, SHA-256 eb33df921b1fea14a5ff698bc83f6e0eac429fa64651991e0659856fe938fde5, text read"},
+    {"ref": 27, "source": "U.S. Bureau of Labor Statistics. CFOI news release, 2022 data (USDL-23-2615). https://www.bls.gov/news.release/archives/cfoi_12192023.htm", "type": "official web release", "verified": "URL confirmed via web search snapshot 2026-12-27"},
+    {"ref": 28, "source": "U.S. Bureau of Labor Statistics. CFOI Handbook of Methods. https://www.bls.gov/opub/hom/cfoi/", "type": "official methods page", "verified": "URL confirmed via web search snapshot 2026-12-27"},
+    {"ref": 29, "source": "U.S. Bureau of Labor Statistics. Table A-7, 2021. https://www.bls.gov/iif/fatal-injuries-tables/fatal-occupational-injuries-table-a-7-2021.htm", "type": "official table", "verified": "stage 1 external validation anchor (30/30 event cells)"},
+    {"ref": 30, "source": "U.S. Bureau of Labor Statistics. Fatal occupational injuries chart data, 2017. https://blsmon1.bls.gov/iif/fatal-injuries-tables/archive/fatal-occupational-injuries-chart-data-2017.htm", "type": "official table", "verified": "stage 1 external validation anchor"},
+    {"ref": 31, "source": "U.S. Bureau of Labor Statistics. Table A-7, 2020. https://blsmon1.bls.gov/iif/fatal-injuries-tables/archive/fatal-occupational-injuries-table-a-7-2020.htm", "type": "official table", "verified": "stage 1 external validation anchor"}
+  ],
+  "conclusion": "All 31 references are real and traceable. 23 DOI references cross-verified (22 VERIFIED, 1 CHECK resolved as Vancouver author-initial format), 8 official or grey sources checked against saved sources and SHA-256 records. No fabricated DOI, title or author."
+}

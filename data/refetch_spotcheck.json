@@ -1,0 +1,65 @@
+{
+ "generated": "2026-12-27 09:18:57",
+ "task": "B-17 stage 2 spot re-fetch",
+ "checks": [
+  {
+   "name": "time_all",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&DLF=data.json&chk_codes=False",
+   "cache_file": "time_all.json",
+   "cache_bytes": 1697,
+   "cache_sha256": "7f14ee7369453ddc154a95cf0c5881f3ecf3d3db5cb825a6fe3889b7f5bd394e",
+   "http_status": 200,
+   "ok": true,
+   "live_bytes": 1697,
+   "live_sha256": "7f14ee7369453ddc154a95cf0c5881f3ecf3d3db5cb825a6fe3889b7f5bd394e",
+   "bytes_identical": true,
+   "counts_identical": true,
+   "cache_counts": {
+    "I1X": 3491,
+    "I2X": 6069,
+    "I3X": 14728,
+    "I4X": 14969,
+    "I5X": 8565,
+    "I6X": 4507
+   },
+   "live_counts": {
+    "I1X": 3491,
+    "I2X": 6069,
+    "I3X": 14728,
+    "I4X": 14969,
+    "I5X": 8565,
+    "I6X": 4507
+   }
+  },
+  {
+   "name": "time_2022",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=I&V=C&D=RANGE&Y1=2022&Y2=2022&S=N00&DLF=data.json&chk_codes=False",
+   "cache_file": "time_2022.json",
+   "cache_bytes": 1681,
+   "cache_sha256": "70e6852396a2a26091e49563985abfa8890f8c662f9173652af0801f539e2824",
+   "http_status": 200,
+   "ok": true,
+   "live_bytes": 1681,
+   "live_sha256": "70e6852396a2a26091e49563985abfa8890f8c662f9173652af0801f539e2824",
+   "bytes_identical": true,
+   "counts_identical": true,
+   "cache_counts": {
+    "I1X": 332,
+    "I2X": 562,
+    "I3X": 1302,
+    "I4X": 1255,
+    "I5X": 759,
+    "I6X": 451
+   },
+   "live_counts": {
+    "I1X": 332,
+    "I2X": 562,
+    "I3X": 1302,
+    "I4X": 1255,
+    "I5X": 759,
+    "I6X": 451
+   }
+  }
+ ],
+ "all_passed": true
+}

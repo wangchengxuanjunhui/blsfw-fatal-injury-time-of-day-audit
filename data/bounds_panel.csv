@@ -1,0 +1,237 @@
+﻿dimension,code,label,total,time_known,time_missing,missing_pct,window,n_known,pct_known,ci_low,ci_high,pct_all_lower,pct_all_upper,national_pct_known,diff_vs_national_pp,extreme_position
+event,1XXXXX,Violence and other injuries by persons or animals,9492,7751,1741,18.34,night_0000_0759,1789,23.08,22.16,24.03,18.85,37.19,18.27,4.81,above_robust
+event,1XXXXX,Violence and other injuries by persons or animals,9492,7751,1741,18.34,daytime_0800_1559,3254,41.98,40.89,43.08,34.28,52.62,56.75,-14.77,below_robust
+event,1XXXXX,Violence and other injuries by persons or animals,9492,7751,1741,18.34,evening_1600_2359,2708,34.94,33.88,36.01,28.53,46.87,24.98,9.96,above_robust
+event,1XXXXX,Violence and other injuries by persons or animals,9492,7751,1741,18.34,late_evening_2000_2359,1331,17.17,16.35,18.03,14.02,32.36,8.61,8.56,above_robust
+event,2XXXXX,Transportation incidents,23951,22903,1048,4.38,night_0000_0759,5576,24.35,23.79,24.91,23.28,27.66,18.27,6.08,above_robust
+event,2XXXXX,Transportation incidents,23951,22903,1048,4.38,daytime_0800_1559,11605,50.67,50.02,51.32,48.45,52.83,56.75,-6.08,below_robust
+event,2XXXXX,Transportation incidents,23951,22903,1048,4.38,evening_1600_2359,5722,24.98,24.43,25.55,23.89,28.27,24.98,0.0,crosses_national
+event,2XXXXX,Transportation incidents,23951,22903,1048,4.38,late_evening_2000_2359,2005,8.75,8.4,9.13,8.37,12.75,8.61,0.14,crosses_national
+event,3XXXXX,Fires and explosions,1352,1189,163,12.06,night_0000_0759,150,12.62,10.85,14.62,11.09,23.15,18.27,-5.65,crosses_national
+event,3XXXXX,Fires and explosions,1352,1189,163,12.06,daytime_0800_1559,716,60.22,57.41,62.96,52.96,65.01,56.75,3.47,crosses_national
+event,3XXXXX,Fires and explosions,1352,1189,163,12.06,evening_1600_2359,323,27.17,24.71,29.76,23.89,35.95,24.98,2.19,crosses_national
+event,3XXXXX,Fires and explosions,1352,1189,163,12.06,late_evening_2000_2359,98,8.24,6.81,9.94,7.25,19.3,8.61,-0.37,crosses_national
+event,4XXXXX,"Falls, slips, trips",9654,7888,1766,18.29,night_0000_0759,652,8.27,7.68,8.89,6.75,25.05,18.27,-10.0,crosses_national
+event,4XXXXX,"Falls, slips, trips",9654,7888,1766,18.29,daytime_0800_1559,5850,74.16,73.19,75.12,60.6,78.89,56.75,17.41,above_robust
+event,4XXXXX,"Falls, slips, trips",9654,7888,1766,18.29,evening_1600_2359,1386,17.57,16.75,18.43,14.36,32.65,24.98,-7.41,crosses_national
+event,4XXXXX,"Falls, slips, trips",9654,7888,1766,18.29,late_evening_2000_2359,285,3.61,3.22,4.05,2.95,21.25,8.61,-5.0,crosses_national
+event,5XXXXX,Exposure to harmful substances or environments,6529,4626,1903,29.15,night_0000_0759,481,10.4,9.55,11.31,7.37,36.51,18.27,-7.87,crosses_national
+event,5XXXXX,Exposure to harmful substances or environments,6529,4626,1903,29.15,daytime_0800_1559,2877,62.19,60.79,63.58,44.06,73.21,56.75,5.44,crosses_national
+event,5XXXXX,Exposure to harmful substances or environments,6529,4626,1903,29.15,evening_1600_2359,1268,27.41,26.14,28.71,19.42,48.57,24.98,2.43,crosses_national
+event,5XXXXX,Exposure to harmful substances or environments,6529,4626,1903,29.15,late_evening_2000_2359,371,8.02,7.27,8.84,5.68,34.83,8.61,-0.59,crosses_national
+event,6XXXXX,Contact with objects and equipment,8724,7687,1037,11.89,night_0000_0759,792,10.3,9.64,11.0,9.08,20.97,18.27,-7.97,crosses_national
+event,6XXXXX,Contact with objects and equipment,8724,7687,1037,11.89,daytime_0800_1559,5307,69.04,68.0,70.06,60.83,72.72,56.75,12.29,above_robust
+event,6XXXXX,Contact with objects and equipment,8724,7687,1037,11.89,evening_1600_2359,1588,20.66,19.77,21.58,18.2,30.09,24.98,-4.32,crosses_national
+event,6XXXXX,Contact with objects and equipment,8724,7687,1037,11.89,late_evening_2000_2359,379,4.93,4.47,5.44,4.34,16.23,8.61,-3.68,crosses_national
+event,7XXXXX,Overexertion and bodily reaction,141,32,109,77.3,night_0000_0759,1,3.12,0.55,15.74,0.71,78.01,18.27,-15.15,crosses_national
+event,7XXXXX,Overexertion and bodily reaction,141,32,109,77.3,daytime_0800_1559,30,93.75,79.85,98.27,21.28,98.58,56.75,37.0,crosses_national
+event,7XXXXX,Overexertion and bodily reaction,141,32,109,77.3,evening_1600_2359,1,3.12,0.55,15.74,0.71,78.01,24.98,-21.86,crosses_national
+event,7XXXXX,Overexertion and bodily reaction,141,32,109,77.3,late_evening_2000_2359,1,3.12,0.55,15.74,0.71,78.01,8.61,-5.49,crosses_national
+industry,GP2AFH,"Agriculture, forestry, fishing and hunting",6467,5414,1053,16.28,night_0000_0759,576,10.64,9.85,11.49,8.91,25.19,18.27,-7.63,crosses_national
+industry,GP2AFH,"Agriculture, forestry, fishing and hunting",6467,5414,1053,16.28,daytime_0800_1559,3282,60.62,59.31,61.91,50.75,67.03,56.75,3.87,crosses_national
+industry,GP2AFH,"Agriculture, forestry, fishing and hunting",6467,5414,1053,16.28,evening_1600_2359,1556,28.74,27.55,29.96,24.06,40.34,24.98,3.76,crosses_national
+industry,GP2AFH,"Agriculture, forestry, fishing and hunting",6467,5414,1053,16.28,late_evening_2000_2359,338,6.24,5.63,6.92,5.23,21.51,8.61,-2.37,crosses_national
+industry,GP2MIN,Mining,1539,1418,121,7.86,night_0000_0759,318,22.43,20.33,24.67,20.66,28.53,18.27,4.16,above_robust
+industry,GP2MIN,Mining,1539,1418,121,7.86,daytime_0800_1559,750,52.89,50.29,55.48,48.73,56.6,56.75,-3.86,below_robust
+industry,GP2MIN,Mining,1539,1418,121,7.86,evening_1600_2359,350,24.68,22.51,26.99,22.74,30.6,24.98,-0.3,crosses_national
+industry,GP2MIN,Mining,1539,1418,121,7.86,late_evening_2000_2359,121,8.53,7.19,10.1,7.86,15.72,8.61,-0.08,crosses_national
+industry,GP2CON,Construction,11732,10234,1498,12.77,night_0000_0759,1153,11.27,10.67,11.89,9.83,22.6,18.27,-7.0,crosses_national
+industry,GP2CON,Construction,11732,10234,1498,12.77,daytime_0800_1559,7353,71.85,70.97,72.71,62.67,75.44,56.75,15.1,above_robust
+industry,GP2CON,Construction,11732,10234,1498,12.77,evening_1600_2359,1728,16.88,16.17,17.62,14.73,27.5,24.98,-8.1,crosses_national
+industry,GP2CON,Construction,11732,10234,1498,12.77,late_evening_2000_2359,317,3.1,2.78,3.45,2.7,15.47,8.61,-5.51,crosses_national
+industry,GP2MFG,Manufacturing,4104,3630,474,11.55,night_0000_0759,727,20.03,18.76,21.36,17.71,29.26,18.27,1.76,crosses_national
+industry,GP2MFG,Manufacturing,4104,3630,474,11.55,daytime_0800_1559,2064,56.86,55.24,58.46,50.29,61.84,56.75,0.11,crosses_national
+industry,GP2MFG,Manufacturing,4104,3630,474,11.55,evening_1600_2359,839,23.11,21.77,24.51,20.44,31.99,24.98,-1.87,crosses_national
+industry,GP2MFG,Manufacturing,4104,3630,474,11.55,late_evening_2000_2359,315,8.68,7.81,9.64,7.68,19.23,8.61,0.07,crosses_national
+industry,SP2UTL,Utilities,509,420,89,17.49,night_0000_0759,46,10.95,8.31,14.3,9.04,26.52,18.27,-7.32,crosses_national
+industry,SP2UTL,Utilities,509,420,89,17.49,daytime_0800_1559,315,75.0,70.64,78.9,61.89,79.37,56.75,18.25,above_robust
+industry,SP2UTL,Utilities,509,420,89,17.49,evening_1600_2359,59,14.05,11.05,17.7,11.59,29.08,24.98,-10.93,crosses_national
+industry,SP2UTL,Utilities,509,420,89,17.49,late_evening_2000_2359,6,1.43,0.66,3.08,1.18,18.66,8.61,-7.18,crosses_national
+industry,SP2WHT,Wholesale trade,2199,1993,206,9.37,night_0000_0759,355,17.81,16.19,19.55,16.14,25.51,18.27,-0.46,crosses_national
+industry,SP2WHT,Wholesale trade,2199,1993,206,9.37,daytime_0800_1559,1235,61.97,59.81,64.07,56.16,65.53,56.75,5.22,crosses_national
+industry,SP2WHT,Wholesale trade,2199,1993,206,9.37,evening_1600_2359,403,20.22,18.52,22.04,18.33,27.69,24.98,-4.76,crosses_national
+industry,SP2WHT,Wholesale trade,2199,1993,206,9.37,late_evening_2000_2359,100,5.02,4.14,6.07,4.55,13.92,8.61,-3.59,crosses_national
+industry,SP2RET,Retail trade,3324,2886,438,13.18,night_0000_0759,530,18.36,16.99,19.82,15.94,29.12,18.27,0.09,crosses_national
+industry,SP2RET,Retail trade,3324,2886,438,13.18,daytime_0800_1559,1352,46.85,45.03,48.67,40.67,53.85,56.75,-9.9,below_robust
+industry,SP2RET,Retail trade,3324,2886,438,13.18,evening_1600_2359,1004,34.79,33.07,36.55,30.2,43.38,24.98,9.81,above_robust
+industry,SP2RET,Retail trade,3324,2886,438,13.18,late_evening_2000_2359,464,16.08,14.78,17.46,13.96,27.14,8.61,7.47,above_robust
+industry,SP2TRW,Transportation and warehousing,10526,9707,819,7.78,night_0000_0759,3019,31.1,30.19,32.03,28.68,36.46,18.27,12.83,above_robust
+industry,SP2TRW,Transportation and warehousing,10526,9707,819,7.78,daytime_0800_1559,4219,43.46,42.48,44.45,40.08,47.86,56.75,-13.29,below_robust
+industry,SP2TRW,Transportation and warehousing,10526,9707,819,7.78,evening_1600_2359,2469,25.44,24.58,26.31,23.46,31.24,24.98,0.46,crosses_national
+industry,SP2TRW,Transportation and warehousing,10526,9707,819,7.78,late_evening_2000_2359,1063,10.95,10.35,11.59,10.1,17.88,8.61,2.34,above_robust
+industry,SP2INF,Information,495,421,74,14.95,night_0000_0759,128,30.4,26.2,34.96,25.86,40.81,18.27,12.13,above_robust
+industry,SP2INF,Information,495,421,74,14.95,daytime_0800_1559,209,49.64,44.89,54.4,42.22,57.17,56.75,-7.11,crosses_national
+industry,SP2INF,Information,495,421,74,14.95,evening_1600_2359,84,19.95,16.41,24.03,16.97,31.92,24.98,-5.03,crosses_national
+industry,SP2INF,Information,495,421,74,14.95,late_evening_2000_2359,27,6.41,4.44,9.17,5.45,20.4,8.61,-2.2,crosses_national
+industry,SP2FIN,Finance and insurance,290,213,77,26.55,night_0000_0759,9,4.23,2.24,7.83,3.1,29.66,18.27,-14.04,crosses_national
+industry,SP2FIN,Finance and insurance,290,213,77,26.55,daytime_0800_1559,165,77.46,71.4,82.56,56.9,83.45,56.75,20.71,above_robust
+industry,SP2FIN,Finance and insurance,290,213,77,26.55,evening_1600_2359,39,18.31,13.69,24.05,13.45,40.0,24.98,-6.67,crosses_national
+industry,SP2FIN,Finance and insurance,290,213,77,26.55,late_evening_2000_2359,5,2.35,1.01,5.38,1.72,28.28,8.61,-6.26,crosses_national
+industry,SP2RRL,Real estate and rental and leasing,915,729,186,20.33,night_0000_0759,69,9.47,7.55,11.81,7.54,27.87,18.27,-8.8,crosses_national
+industry,SP2RRL,Real estate and rental and leasing,915,729,186,20.33,daytime_0800_1559,490,67.22,63.73,70.53,53.55,73.88,56.75,10.47,crosses_national
+industry,SP2RRL,Real estate and rental and leasing,915,729,186,20.33,evening_1600_2359,170,23.32,20.39,26.52,18.58,38.91,24.98,-1.66,crosses_national
+industry,SP2RRL,Real estate and rental and leasing,915,729,186,20.33,late_evening_2000_2359,46,6.31,4.76,8.31,5.03,25.36,8.61,-2.3,crosses_national
+industry,SP2PST,Professional and technical services,960,796,164,17.08,night_0000_0759,96,12.06,9.98,14.51,10.0,27.08,18.27,-6.21,crosses_national
+industry,SP2PST,Professional and technical services,960,796,164,17.08,daytime_0800_1559,527,66.21,62.85,69.41,54.9,71.98,56.75,9.46,crosses_national
+industry,SP2PST,Professional and technical services,960,796,164,17.08,evening_1600_2359,173,21.73,19.01,24.73,18.02,35.1,24.98,-3.25,crosses_national
+industry,SP2PST,Professional and technical services,960,796,164,17.08,late_evening_2000_2359,33,4.15,2.97,5.76,3.44,20.52,8.61,-4.46,crosses_national
+industry,SP2MCE,Management of companies and enterprises,15,8,7,46.67,night_0000_0759,3,37.5,13.68,69.43,20.0,66.67,18.27,19.23,above_robust
+industry,SP2MCE,Management of companies and enterprises,15,8,7,46.67,daytime_0800_1559,5,62.5,30.57,86.32,33.33,80.0,56.75,5.75,crosses_national
+industry,SP2MCE,Management of companies and enterprises,15,8,7,46.67,evening_1600_2359,0,0.0,0.0,32.44,0.0,46.67,24.98,-24.98,crosses_national
+industry,SP2MCE,Management of companies and enterprises,15,8,7,46.67,late_evening_2000_2359,0,0.0,0.0,32.44,0.0,46.67,8.61,-8.61,crosses_national
+industry,SP2ADW,Administrative and waste services,5285,4690,595,11.26,night_0000_0759,696,14.84,13.85,15.89,13.17,24.43,18.27,-3.43,crosses_national
+industry,SP2ADW,Administrative and waste services,5285,4690,595,11.26,daytime_0800_1559,3118,66.48,65.12,67.82,59.0,70.26,56.75,9.73,above_robust
+industry,SP2ADW,Administrative and waste services,5285,4690,595,11.26,evening_1600_2359,876,18.68,17.59,19.82,16.58,27.83,24.98,-6.3,crosses_national
+industry,SP2ADW,Administrative and waste services,5285,4690,595,11.26,late_evening_2000_2359,269,5.74,5.11,6.44,5.09,16.35,8.61,-2.87,crosses_national
+industry,SP2EDS,Educational services,941,762,179,19.02,night_0000_0759,93,12.2,10.07,14.72,9.88,28.91,18.27,-6.07,crosses_national
+industry,SP2EDS,Educational services,941,762,179,19.02,daytime_0800_1559,512,67.19,63.78,70.43,54.41,73.43,56.75,10.44,crosses_national
+industry,SP2EDS,Educational services,941,762,179,19.02,evening_1600_2359,157,20.6,17.88,23.62,16.68,35.71,24.98,-4.38,crosses_national
+industry,SP2EDS,Educational services,941,762,179,19.02,late_evening_2000_2359,37,4.86,3.54,6.62,3.93,22.95,8.61,-3.75,crosses_national
+industry,SP2HSA,Health care and social assistance,1662,1325,337,20.28,night_0000_0759,251,18.94,16.92,21.14,15.1,35.38,18.27,0.67,crosses_national
+industry,SP2HSA,Health care and social assistance,1662,1325,337,20.28,daytime_0800_1559,689,52.0,49.31,54.68,41.46,61.73,56.75,-4.75,crosses_national
+industry,SP2HSA,Health care and social assistance,1662,1325,337,20.28,evening_1600_2359,385,29.06,26.68,31.56,23.16,43.44,24.98,4.08,crosses_national
+industry,SP2HSA,Health care and social assistance,1662,1325,337,20.28,late_evening_2000_2359,141,10.64,9.09,12.42,8.48,28.76,8.61,2.03,crosses_national
+industry,SP2AER,"Arts, entertainment, and recreation",1069,879,190,17.77,night_0000_0759,118,13.42,11.33,15.84,11.04,28.81,18.27,-4.85,crosses_national
+industry,SP2AER,"Arts, entertainment, and recreation",1069,879,190,17.77,daytime_0800_1559,454,51.65,48.35,54.94,42.47,60.24,56.75,-5.1,crosses_national
+industry,SP2AER,"Arts, entertainment, and recreation",1069,879,190,17.77,evening_1600_2359,307,34.93,31.85,38.14,28.72,46.49,24.98,9.95,above_robust
+industry,SP2AER,"Arts, entertainment, and recreation",1069,879,190,17.77,late_evening_2000_2359,120,13.65,11.54,16.08,11.23,29.0,8.61,5.04,above_robust
+industry,SP2AFS,Accommodation and food services,2008,1653,355,17.68,night_0000_0759,429,25.95,23.9,28.12,21.36,39.04,18.27,7.68,above_robust
+industry,SP2AFS,Accommodation and food services,2008,1653,355,17.68,daytime_0800_1559,484,29.28,27.14,31.52,24.1,41.78,56.75,-27.47,below_robust
+industry,SP2AFS,Accommodation and food services,2008,1653,355,17.68,evening_1600_2359,740,44.77,42.38,47.17,36.85,54.53,24.98,19.79,above_robust
+industry,SP2AFS,Accommodation and food services,2008,1653,355,17.68,late_evening_2000_2359,407,24.62,22.61,26.76,20.27,37.95,8.61,16.01,above_robust
+industry,SP2OTS,Other services,2450,1979,471,19.22,night_0000_0759,168,8.49,7.34,9.8,6.86,26.08,18.27,-9.78,crosses_national
+industry,SP2OTS,Other services,2450,1979,471,19.22,daytime_0800_1559,1224,61.85,59.69,63.96,49.96,69.18,56.75,5.1,crosses_national
+industry,SP2OTS,Other services,2450,1979,471,19.22,evening_1600_2359,587,29.66,27.69,31.71,23.96,43.18,24.98,4.68,crosses_national
+industry,SP2OTS,Other services,2450,1979,471,19.22,late_evening_2000_2359,166,8.39,7.25,9.69,6.78,26.0,8.61,-0.22,crosses_national
+industry,SP2PAD,Public administration,2526,2249,277,10.97,night_0000_0759,558,24.81,23.07,26.64,22.09,33.06,18.27,6.54,above_robust
+industry,SP2PAD,Public administration,2526,2249,277,10.97,daytime_0800_1559,907,40.33,38.32,42.37,35.91,46.87,56.75,-16.42,below_robust
+industry,SP2PAD,Public administration,2526,2249,277,10.97,evening_1600_2359,784,34.86,32.92,36.85,31.04,42.0,24.98,9.88,above_robust
+industry,SP2PAD,Public administration,2526,2249,277,10.97,late_evening_2000_2359,361,16.05,14.59,17.63,14.29,25.26,8.61,7.44,above_robust
+occupation,11XXXX,Management,4705,3789,916,19.47,night_0000_0759,366,9.66,8.76,10.64,7.78,27.25,18.27,-8.61,crosses_national
+occupation,11XXXX,Management,4705,3789,916,19.47,daytime_0800_1559,2160,57.01,55.42,58.58,45.91,65.38,56.75,0.26,crosses_national
+occupation,11XXXX,Management,4705,3789,916,19.47,evening_1600_2359,1263,33.33,31.85,34.85,26.84,46.31,24.98,8.35,above_robust
+occupation,11XXXX,Management,4705,3789,916,19.47,late_evening_2000_2359,322,8.5,7.65,9.43,6.84,26.31,8.61,-0.11,crosses_national
+occupation,13XXXX,Business and financial operations,337,250,87,25.82,night_0000_0759,20,8.0,5.24,12.03,5.93,31.75,18.27,-10.27,crosses_national
+occupation,13XXXX,Business and financial operations,337,250,87,25.82,daytime_0800_1559,168,67.2,61.16,72.72,49.85,75.67,56.75,10.45,crosses_national
+occupation,13XXXX,Business and financial operations,337,250,87,25.82,evening_1600_2359,62,24.8,19.86,30.51,18.4,44.21,24.98,-0.18,crosses_national
+occupation,13XXXX,Business and financial operations,337,250,87,25.82,late_evening_2000_2359,18,7.2,4.6,11.09,5.34,31.16,8.61,-1.41,crosses_national
+occupation,15XXXX,Computer and mathematical,129,55,74,57.36,night_0000_0759,11,20.0,11.55,32.36,8.53,65.89,18.27,1.73,crosses_national
+occupation,15XXXX,Computer and mathematical,129,55,74,57.36,daytime_0800_1559,40,72.73,59.77,82.72,31.01,88.37,56.75,15.98,crosses_national
+occupation,15XXXX,Computer and mathematical,129,55,74,57.36,evening_1600_2359,4,7.27,2.86,17.26,3.1,60.47,24.98,-17.71,crosses_national
+occupation,15XXXX,Computer and mathematical,129,55,74,57.36,late_evening_2000_2359,2,3.64,1.0,12.32,1.55,58.91,8.61,-4.97,crosses_national
+occupation,17XXXX,Architecture and engineering,420,342,78,18.57,night_0000_0759,31,9.06,6.46,12.58,7.38,25.95,18.27,-9.21,crosses_national
+occupation,17XXXX,Architecture and engineering,420,342,78,18.57,daytime_0800_1559,239,69.88,64.82,74.5,56.9,75.48,56.75,13.13,above_robust
+occupation,17XXXX,Architecture and engineering,420,342,78,18.57,evening_1600_2359,72,21.05,17.07,25.68,17.14,35.71,24.98,-3.93,crosses_national
+occupation,17XXXX,Architecture and engineering,420,342,78,18.57,late_evening_2000_2359,9,2.63,1.39,4.92,2.14,20.71,8.61,-5.98,crosses_national
+occupation,19XXXX,"Life, physical, and social science",206,112,94,45.63,night_0000_0759,3,2.68,0.92,7.58,1.46,47.09,18.27,-15.59,crosses_national
+occupation,19XXXX,"Life, physical, and social science",206,112,94,45.63,daytime_0800_1559,73,65.18,55.99,73.37,35.44,81.07,56.75,8.43,crosses_national
+occupation,19XXXX,"Life, physical, and social science",206,112,94,45.63,evening_1600_2359,36,32.14,24.21,41.26,17.48,63.11,24.98,7.16,crosses_national
+occupation,19XXXX,"Life, physical, and social science",206,112,94,45.63,late_evening_2000_2359,11,9.82,5.57,16.73,5.34,50.97,8.61,1.21,crosses_national
+occupation,21XXXX,Community and social services,346,246,100,28.9,night_0000_0759,10,4.07,2.22,7.32,2.89,31.79,18.27,-14.2,crosses_national
+occupation,21XXXX,Community and social services,346,246,100,28.9,daytime_0800_1559,161,65.45,59.31,71.11,46.53,75.43,56.75,8.7,crosses_national
+occupation,21XXXX,Community and social services,346,246,100,28.9,evening_1600_2359,75,30.49,25.07,36.5,21.68,50.58,24.98,5.51,crosses_national
+occupation,21XXXX,Community and social services,346,246,100,28.9,late_evening_2000_2359,15,6.1,3.73,9.82,4.34,33.24,8.61,-2.51,crosses_national
+occupation,23XXXX,Legal,134,67,67,50.0,night_0000_0759,2,2.99,0.82,10.25,1.49,51.49,18.27,-15.28,crosses_national
+occupation,23XXXX,Legal,134,67,67,50.0,daytime_0800_1559,55,82.09,71.25,89.45,41.04,91.04,56.75,25.34,crosses_national
+occupation,23XXXX,Legal,134,67,67,50.0,evening_1600_2359,10,14.93,8.31,25.34,7.46,57.46,24.98,-10.05,crosses_national
+occupation,23XXXX,Legal,134,67,67,50.0,late_evening_2000_2359,1,1.49,0.26,7.98,0.75,50.75,8.61,-7.12,crosses_national
+occupation,25XXXX,"Education, training, and library",298,206,92,30.87,night_0000_0759,19,9.22,5.98,13.96,6.38,37.25,18.27,-9.05,crosses_national
+occupation,25XXXX,"Education, training, and library",298,206,92,30.87,daytime_0800_1559,143,69.42,62.82,75.31,47.99,78.86,56.75,12.67,crosses_national
+occupation,25XXXX,"Education, training, and library",298,206,92,30.87,evening_1600_2359,44,21.36,16.31,27.45,14.77,45.64,24.98,-3.62,crosses_national
+occupation,25XXXX,"Education, training, and library",298,206,92,30.87,late_evening_2000_2359,7,3.4,1.66,6.85,2.35,33.22,8.61,-5.21,crosses_national
+occupation,27XXXX,"Arts, design, entertainment, sports, and media",611,479,132,21.6,night_0000_0759,54,11.27,8.74,14.42,8.84,30.44,18.27,-7.0,crosses_national
+occupation,27XXXX,"Arts, design, entertainment, sports, and media",611,479,132,21.6,daytime_0800_1559,195,40.71,36.4,45.17,31.91,53.52,56.75,-16.04,below_robust
+occupation,27XXXX,"Arts, design, entertainment, sports, and media",611,479,132,21.6,evening_1600_2359,230,48.02,43.58,52.49,37.64,59.25,24.98,23.04,above_robust
+occupation,27XXXX,"Arts, design, entertainment, sports, and media",611,479,132,21.6,late_evening_2000_2359,92,19.21,15.93,22.97,15.06,36.66,8.61,10.6,above_robust
+occupation,29XXXX,Healthcare practitioners and technical,701,545,156,22.25,night_0000_0759,120,22.02,18.74,25.69,17.12,39.37,18.27,3.75,crosses_national
+occupation,29XXXX,Healthcare practitioners and technical,701,545,156,22.25,daytime_0800_1559,259,47.52,43.36,51.72,36.95,59.2,56.75,-9.23,crosses_national
+occupation,29XXXX,Healthcare practitioners and technical,701,545,156,22.25,evening_1600_2359,166,30.46,26.74,34.45,23.68,45.93,24.98,5.48,crosses_national
+occupation,29XXXX,Healthcare practitioners and technical,701,545,156,22.25,late_evening_2000_2359,55,10.09,7.84,12.91,7.85,30.1,8.61,1.48,crosses_national
+occupation,31XXXX,Healthcare support,332,212,120,36.14,night_0000_0759,23,10.85,7.34,15.75,6.93,43.07,18.27,-7.42,crosses_national
+occupation,31XXXX,Healthcare support,332,212,120,36.14,daytime_0800_1559,123,58.02,51.29,64.46,37.05,73.19,56.75,1.27,crosses_national
+occupation,31XXXX,Healthcare support,332,212,120,36.14,evening_1600_2359,66,31.13,25.28,37.65,19.88,56.02,24.98,6.15,crosses_national
+occupation,31XXXX,Healthcare support,332,212,120,36.14,late_evening_2000_2359,26,12.26,8.51,17.36,7.83,43.98,8.61,3.65,crosses_national
+occupation,33XXXX,Protective service,3102,2815,287,9.25,night_0000_0759,868,30.83,29.16,32.57,27.98,37.23,18.27,12.56,above_robust
+occupation,33XXXX,Protective service,3102,2815,287,9.25,daytime_0800_1559,937,33.29,31.57,35.05,30.21,39.46,56.75,-23.46,below_robust
+occupation,33XXXX,Protective service,3102,2815,287,9.25,evening_1600_2359,1010,35.88,34.13,37.67,32.56,41.81,24.98,10.9,above_robust
+occupation,33XXXX,Protective service,3102,2815,287,9.25,late_evening_2000_2359,520,18.47,17.08,19.95,16.76,26.02,8.61,9.86,above_robust
+occupation,35XXXX,Food preparation and serving related,969,759,210,21.67,night_0000_0759,176,23.19,20.33,26.32,18.16,39.83,18.27,4.92,crosses_national
+occupation,35XXXX,Food preparation and serving related,969,759,210,21.67,daytime_0800_1559,239,31.49,28.28,34.88,24.66,46.34,56.75,-25.26,below_robust
+occupation,35XXXX,Food preparation and serving related,969,759,210,21.67,evening_1600_2359,344,45.32,41.81,48.88,35.5,57.17,24.98,20.34,above_robust
+occupation,35XXXX,Food preparation and serving related,969,759,210,21.67,late_evening_2000_2359,180,23.72,20.83,26.87,18.58,40.25,8.61,15.11,above_robust
+occupation,37XXXX,Building and grounds cleaning and maintenance,3667,3179,488,13.31,night_0000_0759,272,8.56,7.63,9.58,7.42,20.73,18.27,-9.71,crosses_national
+occupation,37XXXX,Building and grounds cleaning and maintenance,3667,3179,488,13.31,daytime_0800_1559,2357,74.14,72.59,75.64,64.28,77.58,56.75,17.39,above_robust
+occupation,37XXXX,Building and grounds cleaning and maintenance,3667,3179,488,13.31,evening_1600_2359,550,17.3,16.03,18.66,15.0,28.31,24.98,-7.68,crosses_national
+occupation,37XXXX,Building and grounds cleaning and maintenance,3667,3179,488,13.31,late_evening_2000_2359,121,3.81,3.19,4.53,3.3,16.61,8.61,-4.8,crosses_national
+occupation,39XXXX,Personal care and service,729,565,164,22.5,night_0000_0759,63,11.15,8.81,14.01,8.64,31.14,18.27,-7.12,crosses_national
+occupation,39XXXX,Personal care and service,729,565,164,22.5,daytime_0800_1559,326,57.7,53.59,61.71,44.72,67.22,56.75,0.95,crosses_national
+occupation,39XXXX,Personal care and service,729,565,164,22.5,evening_1600_2359,176,31.15,27.47,35.09,24.14,46.64,24.98,6.17,crosses_national
+occupation,39XXXX,Personal care and service,729,565,164,22.5,late_evening_2000_2359,62,10.97,8.65,13.82,8.5,31.0,8.61,2.36,crosses_national
+occupation,41XXXX,Sales and related,2731,2346,385,14.1,night_0000_0759,380,16.2,14.76,17.74,13.91,28.01,18.27,-2.07,crosses_national
+occupation,41XXXX,Sales and related,2731,2346,385,14.1,daytime_0800_1559,1089,46.42,44.41,48.44,39.88,53.97,56.75,-10.33,below_robust
+occupation,41XXXX,Sales and related,2731,2346,385,14.1,evening_1600_2359,877,37.38,35.45,39.36,32.11,46.21,24.98,12.4,above_robust
+occupation,41XXXX,Sales and related,2731,2346,385,14.1,late_evening_2000_2359,406,17.31,15.83,18.89,14.87,28.96,8.61,8.7,above_robust
+occupation,43XXXX,Office and administrative support,1023,870,153,14.96,night_0000_0759,146,16.78,14.45,19.41,14.27,29.23,18.27,-1.49,crosses_national
+occupation,43XXXX,Office and administrative support,1023,870,153,14.96,daytime_0800_1559,514,59.08,55.78,62.3,50.24,65.2,56.75,2.33,crosses_national
+occupation,43XXXX,Office and administrative support,1023,870,153,14.96,evening_1600_2359,210,24.14,21.41,27.09,20.53,35.48,24.98,-0.84,crosses_national
+occupation,43XXXX,Office and administrative support,1023,870,153,14.96,late_evening_2000_2359,68,7.82,6.21,9.79,6.65,21.6,8.61,-0.79,crosses_national
+occupation,45XXXX,"Farming, fishing, and forestry",3108,2689,419,13.48,night_0000_0759,344,12.79,11.58,14.11,11.07,24.55,18.27,-5.48,crosses_national
+occupation,45XXXX,"Farming, fishing, and forestry",3108,2689,419,13.48,daytime_0800_1559,1717,63.85,62.02,65.65,55.24,68.73,56.75,7.1,crosses_national
+occupation,45XXXX,"Farming, fishing, and forestry",3108,2689,419,13.48,evening_1600_2359,628,23.35,21.79,24.99,20.21,33.69,24.98,-1.63,crosses_national
+occupation,45XXXX,"Farming, fishing, and forestry",3108,2689,419,13.48,late_evening_2000_2359,144,5.36,4.57,6.27,4.63,18.11,8.61,-3.25,crosses_national
+occupation,47XXXX,Construction and extraction,11326,9892,1434,12.66,night_0000_0759,1184,11.97,11.34,12.62,10.45,23.11,18.27,-6.3,crosses_national
+occupation,47XXXX,Construction and extraction,11326,9892,1434,12.66,daytime_0800_1559,7031,71.08,70.18,71.96,62.08,74.74,56.75,14.33,above_robust
+occupation,47XXXX,Construction and extraction,11326,9892,1434,12.66,evening_1600_2359,1677,16.95,16.23,17.71,14.81,27.47,24.98,-8.03,crosses_national
+occupation,47XXXX,Construction and extraction,11326,9892,1434,12.66,late_evening_2000_2359,334,3.38,3.04,3.75,2.95,15.61,8.61,-5.23,crosses_national
+occupation,49XXXX,"Installation, maintenance, and repair",4911,4193,718,14.62,night_0000_0759,500,11.92,10.98,12.94,10.18,24.8,18.27,-6.35,crosses_national
+occupation,49XXXX,"Installation, maintenance, and repair",4911,4193,718,14.62,daytime_0800_1559,2734,65.2,63.75,66.63,55.67,70.29,56.75,8.45,crosses_national
+occupation,49XXXX,"Installation, maintenance, and repair",4911,4193,718,14.62,evening_1600_2359,959,22.87,21.63,24.17,19.53,34.15,24.98,-2.11,crosses_national
+occupation,49XXXX,"Installation, maintenance, and repair",4911,4193,718,14.62,late_evening_2000_2359,223,5.32,4.68,6.04,4.54,19.16,8.61,-3.29,crosses_national
+occupation,51XXXX,Production,2759,2369,390,14.14,night_0000_0759,443,18.7,17.18,20.32,16.06,30.19,18.27,0.43,crosses_national
+occupation,51XXXX,Production,2759,2369,390,14.14,daytime_0800_1559,1364,57.58,55.58,59.55,49.44,63.57,56.75,0.83,crosses_national
+occupation,51XXXX,Production,2759,2369,390,14.14,evening_1600_2359,562,23.72,22.05,25.48,20.37,34.51,24.98,-1.26,crosses_national
+occupation,51XXXX,Production,2759,2369,390,14.14,late_evening_2000_2359,204,8.61,7.55,9.81,7.39,21.53,8.61,0.0,crosses_national
+occupation,53XXXX,Transportation and material moving,16562,15352,1210,7.31,night_0000_0759,4254,27.71,27.01,28.42,25.69,32.99,18.27,9.44,above_robust
+occupation,53XXXX,Transportation and material moving,16562,15352,1210,7.31,daytime_0800_1559,7428,48.38,47.59,49.18,44.85,52.16,56.75,-8.37,below_robust
+occupation,53XXXX,Transportation and material moving,16562,15352,1210,7.31,evening_1600_2359,3670,23.91,23.24,24.59,22.16,29.47,24.98,-1.07,crosses_national
+occupation,53XXXX,Transportation and material moving,16562,15352,1210,7.31,late_evening_2000_2359,1510,9.84,9.37,10.32,9.12,16.42,8.61,1.23,above_robust
+occupation,55XXXX,Military specific,588,462,126,21.43,night_0000_0759,75,16.23,13.15,19.87,12.76,34.18,18.27,-2.04,crosses_national
+occupation,55XXXX,Military specific,588,462,126,21.43,daytime_0800_1559,190,41.13,36.73,45.67,32.31,53.74,56.75,-15.62,below_robust
+occupation,55XXXX,Military specific,588,462,126,21.43,evening_1600_2359,197,42.64,38.21,47.19,33.5,54.93,24.98,17.66,above_robust
+occupation,55XXXX,Military specific,588,462,126,21.43,late_evening_2000_2359,93,20.13,16.73,24.03,15.82,37.24,8.61,11.52,above_robust
+source,1XXXXX,Chemicals and chemical products,3877,2406,1471,37.94,night_0000_0759,417,17.33,15.87,18.9,10.76,48.7,18.27,-0.94,crosses_national
+source,1XXXXX,Chemicals and chemical products,3877,2406,1471,37.94,daytime_0800_1559,1256,52.2,50.2,54.19,32.4,70.34,56.75,-4.55,crosses_national
+source,1XXXXX,Chemicals and chemical products,3877,2406,1471,37.94,evening_1600_2359,733,30.47,28.66,32.33,18.91,56.85,24.98,5.49,crosses_national
+source,1XXXXX,Chemicals and chemical products,3877,2406,1471,37.94,late_evening_2000_2359,266,11.06,9.86,12.37,6.86,44.8,8.61,2.45,crosses_national
+source,2XXXXX,"Containers, furniture, and fixtures",987,829,158,16.01,night_0000_0759,96,11.58,9.58,13.94,9.73,25.73,18.27,-6.69,crosses_national
+source,2XXXXX,"Containers, furniture, and fixtures",987,829,158,16.01,daytime_0800_1559,558,67.31,64.04,70.42,56.53,72.54,56.75,10.56,crosses_national
+source,2XXXXX,"Containers, furniture, and fixtures",987,829,158,16.01,evening_1600_2359,175,21.11,18.47,24.02,17.73,33.74,24.98,-3.87,crosses_national
+source,2XXXXX,"Containers, furniture, and fixtures",987,829,158,16.01,late_evening_2000_2359,52,6.27,4.82,8.13,5.27,21.28,8.61,-2.34,crosses_national
+source,3XXXXX,Machinery,4373,3964,409,9.35,night_0000_0759,445,11.23,10.28,12.25,10.18,19.53,18.27,-7.04,crosses_national
+source,3XXXXX,Machinery,4373,3964,409,9.35,daytime_0800_1559,2680,67.61,66.14,69.05,61.29,70.64,56.75,10.86,above_robust
+source,3XXXXX,Machinery,4373,3964,409,9.35,evening_1600_2359,839,21.17,19.92,22.46,19.19,28.54,24.98,-3.81,crosses_national
+source,3XXXXX,Machinery,4373,3964,409,9.35,late_evening_2000_2359,214,5.4,4.74,6.15,4.89,14.25,8.61,-3.21,crosses_national
+source,4XXXXX,Parts and materials,2357,2118,239,10.14,night_0000_0759,190,8.97,7.83,10.26,8.06,18.2,18.27,-9.3,below_robust
+source,4XXXXX,Parts and materials,2357,2118,239,10.14,daytime_0800_1559,1509,71.25,69.28,73.13,64.02,74.16,56.75,14.5,above_robust
+source,4XXXXX,Parts and materials,2357,2118,239,10.14,evening_1600_2359,419,19.78,18.14,21.53,17.78,27.92,24.98,-5.2,crosses_national
+source,4XXXXX,Parts and materials,2357,2118,239,10.14,late_evening_2000_2359,93,4.39,3.6,5.35,3.95,14.09,8.61,-4.22,crosses_national
+source,5XXXXX,"Persons, plants, animals, and minerals",11896,9807,2089,17.56,night_0000_0759,1893,19.3,18.53,20.1,15.91,33.47,18.27,1.03,crosses_national
+source,5XXXXX,"Persons, plants, animals, and minerals",11896,9807,2089,17.56,daytime_0800_1559,4829,49.24,48.25,50.23,40.59,58.15,56.75,-7.51,crosses_national
+source,5XXXXX,"Persons, plants, animals, and minerals",11896,9807,2089,17.56,evening_1600_2359,3085,31.46,30.55,32.38,25.93,43.49,24.98,6.48,above_robust
+source,5XXXXX,"Persons, plants, animals, and minerals",11896,9807,2089,17.56,late_evening_2000_2359,1411,14.39,13.71,15.1,11.86,29.42,8.61,5.78,above_robust
+source,6XXXXX,Structures and surfaces,7143,5914,1229,17.21,night_0000_0759,579,9.79,9.06,10.57,8.11,25.31,18.27,-8.48,crosses_national
+source,6XXXXX,Structures and surfaces,7143,5914,1229,17.21,daytime_0800_1559,4179,70.66,69.49,71.81,58.5,75.71,56.75,13.91,above_robust
+source,6XXXXX,Structures and surfaces,7143,5914,1229,17.21,evening_1600_2359,1156,19.55,18.56,20.58,16.18,33.39,24.98,-5.43,crosses_national
+source,6XXXXX,Structures and surfaces,7143,5914,1229,17.21,late_evening_2000_2359,281,4.75,4.24,5.32,3.93,21.14,8.61,-3.86,crosses_national
+source,7XXXXX,"Tools, instruments, and equipment",2291,1897,394,17.2,night_0000_0759,82,4.32,3.5,5.33,3.58,20.78,18.27,-13.95,crosses_national
+source,7XXXXX,"Tools, instruments, and equipment",2291,1897,394,17.2,daytime_0800_1559,1527,80.5,78.65,82.22,66.65,83.85,56.75,23.75,above_robust
+source,7XXXXX,"Tools, instruments, and equipment",2291,1897,394,17.2,evening_1600_2359,288,15.18,13.64,16.87,12.57,29.77,24.98,-9.8,crosses_national
+source,7XXXXX,"Tools, instruments, and equipment",2291,1897,394,17.2,late_evening_2000_2359,48,2.53,1.91,3.34,2.1,19.29,8.61,-6.08,crosses_national
+source,8XXXXX,Vehicles,25706,24404,1302,5.06,night_0000_0759,5760,23.6,23.07,24.14,22.41,27.47,18.27,5.33,above_robust
+source,8XXXXX,Vehicles,25706,24404,1302,5.06,daytime_0800_1559,12570,51.51,50.88,52.13,48.9,53.96,56.75,-5.24,below_robust
+source,8XXXXX,Vehicles,25706,24404,1302,5.06,evening_1600_2359,6074,24.89,24.35,25.44,23.63,28.69,24.98,-0.09,crosses_national
+source,8XXXXX,Vehicles,25706,24404,1302,5.06,late_evening_2000_2359,2086,8.55,8.2,8.91,8.11,13.18,8.61,-0.06,crosses_national
+source,9XXXXX,Other sources,1293,938,355,27.46,night_0000_0759,63,6.72,5.28,8.5,4.87,32.33,18.27,-11.55,crosses_national
+source,9XXXXX,Other sources,1293,938,355,27.46,daytime_0800_1559,589,62.79,59.65,65.83,45.55,73.01,56.75,6.04,crosses_national
+source,9XXXXX,Other sources,1293,938,355,27.46,evening_1600_2359,286,30.49,27.63,33.51,22.12,49.57,24.98,5.51,crosses_national
+source,9XXXXX,Other sources,1293,938,355,27.46,late_evening_2000_2359,39,4.16,3.06,5.63,3.02,30.47,8.61,-4.45,crosses_national

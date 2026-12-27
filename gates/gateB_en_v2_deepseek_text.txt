@@ -1,0 +1,37 @@
+Q1. The paper contributes a reproducible audit of the public NIOSH Worker Health Charts fatal-injury time-of-injury field for 2011–2022, quantifying the time distribution under two denominators, unallocated-time residual, chart coverage gaps, internal consistency, and conservative subgroup bounds.
+
+Q2. It is substantially better than the dumbest benchmark because it does not merely report raw time-allocated shares: Table 1 gives both time-allocated and all-death denominators with extreme bounds, Table 2 gives heterogeneity and unallocated time by event/industry/occupation/source and year, and Table 3/Appendix A6.8 give the simultaneous worst-case subgroup classification. The contribution is substantive as a data-quality and availability audit, but it is descriptive and methodological rather than new causal or time-specific risk evidence.
+
+Q3. The conclusions are mostly appropriately hedged. The main remaining overstatement risk is the unqualified wording “remained above the national bounds” / “above the national share” for the three simultaneous winners. Those classifications are arithmetically correct, but they are very tight: using Table 3 rounded values, construction exceeds the national daytime upper bound by about 0.44 percentage points, transportation/warehousing by about 0.05, and accommodation/food services by about 0.08. The paper should state those margins to avoid overreading.
+
+Q4. Clear fit. The paper is occupational-health surveillance research using public aggregate data, not clinical research; it addresses completeness, consistency and availability of a national public health chart. This fits BMC Public Health’s occupational health and biostatistics/methods scope. U.S.-only geography is not a scope problem.
+
+Issues:
+
+P0: none.
+
+P1: none.
+
+P2-1 — Marginal simultaneous-bound classifications are not quantified.  
+Location: Abstract, Results “Extreme bounds for key groups,” Discussion “Implications for surveillance and prevention,” Conclusions, Table 3.  
+Problem: The three groups classified as “Above national bounds” clear the national upper bounds by only small rounding-level margins. Without explicit margins, readers may overinterpret the robustness of those three subgroup patterns.  
+Fix: Add exact time-allocated window numerator counts and the difference “group lower bound minus national upper bound” to Table 3 or A6.8, and state in the text that the three simultaneous classifications are formal but numerically close.
+
+P2-2 — Figure 2 panel reference is wrong.  
+Location: Results, “Annual coverage was stable before 2020 and fell sharply in 2020–2022 (Figure 2C).”  
+Problem: The figure legend puts coverage of industry and occupation charts in Figure 2D, not 2C.  
+Fix: Change the text citation to Figure 2D.
+
+P2-3 — Untranslated Chinese text in Additional file 1.  
+Location: Appendix header: “阶段2-B-职业伤害时点”.  
+Problem: Non-English text is unexplained.  
+Fix: Translate or remove the phrase, e.g., “stage 2-B occupational injury time-of-day panels.”
+
+P2-4 — Likely miscited reference for the T=9 government chart claim.  
+Location: Discussion: “The T=1 industry chart includes public administration as well as private industries, while the T=9 government chart covers only 4,460 deaths and is not additive with it [31].”  
+Problem: Reference 31 is a BLS Table A-7 2020 publication, not a source documenting the WHC T=9 government chart behavior. The statement appears to be based on the authors’ own cached WHC queries.  
+Fix: Replace the BLS citation with the WHC chart source or remove the reference for the T=9 claim.
+
+Overall recommendation: Minor revision.
+
+P0_REMAINS: no

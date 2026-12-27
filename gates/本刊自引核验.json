@@ -1,0 +1,120 @@
+{
+  "generated_at": "2026-12-27T09:40:00",
+  "journal": "BMC Public Health",
+  "issn": "1471-2458",
+  "requirement": ">=3 target-journal articles, recent 5 years preferred, verified DOI, substantive citation",
+  "search_executed": {
+    "europe_pmc_queries": [
+      "(JOURNAL:\"BMC Public Health\") AND (TITLE:\"occupational injur*\" OR TITLE:\"work-related injur*\" OR TITLE:\"fatal occupational\" OR TITLE:\"occupational fatal*\" OR TITLE:\"occupational accident*\" OR TITLE:\"work injury\")",
+      "(JOURNAL:\"BMC Public Health\") AND (\")fatal occupational injuries\" OR \"occupational fatalities\" OR \"work-related fatal\")",
+      "(JOURNAL:\"BMC Public Health\") AND (TITLE:injur* OR TITLE:work*) AND (TITLE:surveillance OR TITLE:completeness OR TITLE:underreport* OR TITLE:\"data quality\")",
+      "(JOURNAL:\"BMC Public Health\") AND (TITLE:\"work-related\" OR TITLE:\"occupational\") AND (TITLE:\"fatal*\" OR TITLE:\"mortality\" OR TITLE:\"death*\" OR TITLE:\"surveillance\")"
+    ],
+    "date": "2026-12-27",
+    "api": "https://www.ebi.ac.uk/europepmc/webservices/rest/search"
+  },
+  "verified_by": "reference_verify (7/7 VERIFIED); retraction_watch (7 DOIs, 0 changed, 1 unclassified); retraction_check per DOI (7/7 clear; clear means no Crossref-registered notice, not proof of validity)",
+  "references": [
+    {
+      "key": "selfcite_1",
+      "authors": "Kyung M, Lee SJ, Dancu C, Hong O",
+      "title": "Underreporting of workers' injuries or illnesses and contributing factors: a systematic review",
+      "journal": "BMC Public Health",
+      "year": 2023,
+      "volume": "23",
+      "issue": "1",
+      "article_number": "558",
+      "doi": "10.1186/s12889-023-15487-0",
+      "reference_verify": "VERIFIED",
+      "retraction_check": "clear",
+      "citation_role": "Background: worker-level underreporting and reasons for incomplete occupational injury records"
+    },
+    {
+      "key": "selfcite_2",
+      "authors": "Yang L, Branscum A, Kincl L",
+      "title": "Understanding occupational safety and health surveillance: expert consensus on components, attributes and example measures for an evaluation framework",
+      "journal": "BMC Public Health",
+      "year": 2022,
+      "volume": "22",
+      "issue": "1",
+      "article_number": "498",
+      "doi": "10.1186/s12889-022-12895-6",
+      "reference_verify": "VERIFIED",
+      "retraction_check": "clear",
+      "citation_role": "Background and Discussion: surveillance attributes and evaluation of OSH surveillance systems"
+    },
+    {
+      "key": "selfcite_3",
+      "authors": "Mitchell RJ, Williamson AM, O'Connor R",
+      "title": "The development of an evaluation framework for injury surveillance systems",
+      "journal": "BMC Public Health",
+      "year": 2009,
+      "volume": "9",
+      "issue": "1",
+      "article_number": "260",
+      "doi": "10.1186/1471-2458-9-260",
+      "reference_verify": "VERIFIED",
+      "retraction_check": "clear",
+      "citation_role": "Background and Discussion: evaluation framework for injury surveillance data quality"
+    },
+    {
+      "key": "selfcite_4",
+      "authors": "Klos LS, Giordano FB, Stoffregen SA, Azuma MC, Lee J",
+      "title": "It may cost an arm and a leg: workers value and occupational fatality rates in the U.S.",
+      "journal": "BMC Public Health",
+      "year": 2021,
+      "volume": "21",
+      "issue": "1",
+      "article_number": "1133",
+      "doi": "10.1186/s12889-021-11117-9",
+      "reference_verify": "VERIFIED",
+      "retraction_check": "clear",
+      "citation_role": "Background: U.S. occupational fatality rates as a public health and policy indicator"
+    },
+    {
+      "key": "selfcite_5",
+      "authors": "Evoy R, Syron L, Case S, Lucas D",
+      "title": "Traumatic injuries among Alaska's young workers: Linking cases from four data systems",
+      "journal": "BMC Public Health",
+      "year": 2023,
+      "volume": "23",
+      "issue": "1",
+      "article_number": "57",
+      "doi": "10.1186/s12889-022-14676-7",
+      "reference_verify": "VERIFIED",
+      "retraction_check": "clear",
+      "citation_role": "Background: linking multiple data systems to capture occupational injuries missed by single sources"
+    },
+    {
+      "key": "selfcite_6",
+      "authors": "Tompa E, Mofidi A, van den Heuvel S, van Bree T, Michaelsen F, Jung Y, Porsch L, van Emmerik M",
+      "title": "Economic burden of work injuries and diseases: a framework and application in five European Union countries",
+      "journal": "BMC Public Health",
+      "year": 2021,
+      "volume": "21",
+      "issue": "1",
+      "article_number": "49",
+      "doi": "10.1186/s12889-020-10050-7",
+      "reference_verify": "VERIFIED",
+      "retraction_check": "clear",
+      "citation_role": "Background: burden estimation depends on complete and comparable surveillance counts"
+    },
+    {
+      "key": "selfcite_7",
+      "authors": "Rad EH, Hosseinnia M, Mousavi N, Shekari A, Kouchakinejad-Eramsadati L, Khodadadi-Hassankiadeh N",
+      "title": "Fatigue in taxi drivers and its relationship with traffic accident history and experiences: a cross-sectional study in the north of Iran",
+      "journal": "BMC Public Health",
+      "year": 2024,
+      "volume": "24",
+      "issue": "1",
+      "article_number": "530",
+      "doi": "10.1186/s12889-024-18044-5",
+      "reference_verify": "VERIFIED",
+      "retraction_check": "clear",
+      "citation_role": "Discussion: fatigue and long working hours as context for time-of-day patterns, not as evidence of risk in this study"
+    }
+  ],
+  "count_verified": 7,
+  "count_recent_5y": 6,
+  "requirement_met": true
+}

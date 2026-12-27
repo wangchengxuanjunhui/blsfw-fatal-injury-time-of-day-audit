@@ -1,0 +1,1011 @@
+{
+ "generated": "2026-12-27",
+ "task": "B-17 / round-019 候选 2 阶段 2 派生面板",
+ "source": "NIOSH Worker Health Charts, Fatal Injuries (BLS CFOI), chart bls-fw",
+ "endpoint": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?",
+ "years": [
+  "2011",
+  "2012",
+  "2013",
+  "2014",
+  "2015",
+  "2016",
+  "2017",
+  "2018",
+  "2019",
+  "2020",
+  "2021",
+  "2022"
+ ],
+ "total": 59923,
+ "time_known": 52329,
+ "time_missing": 7594,
+ "panels": [
+  {
+   "file": "annual_year_panel.csv",
+   "rows": 12,
+   "bytes": 1739,
+   "sha256": "5c3ea65d74d9fe34862628c475107b604f1827c404a0a96221dc961a0065b1f1"
+  },
+  {
+   "file": "time_bin_panel.csv",
+   "rows": 6,
+   "bytes": 517,
+   "sha256": "af30875bdcdd8bf5ad5dd74c831a28fd8b4521ae22b85838e05248b4f5684819"
+  },
+  {
+   "file": "event_time_panel.csv",
+   "rows": 7,
+   "bytes": 1715,
+   "sha256": "dea2c19303626acd5ca11d7d2bb64a532fa8a89fb1227e66cb189c5dff522c02"
+  },
+  {
+   "file": "industry_time_panel.csv",
+   "rows": 20,
+   "bytes": 4106,
+   "sha256": "d33d1114c1d7c681f3ebaa08282633bbea0d32934e5646c3513e0cee27b1ab91"
+  },
+  {
+   "file": "occupation_time_panel.csv",
+   "rows": 23,
+   "bytes": 4700,
+   "sha256": "a3d0ffe188c36e04d38251c6d6b76fdc87609de3197230e84b48b5fd578d9283"
+  },
+  {
+   "file": "source_time_panel.csv",
+   "rows": 9,
+   "bytes": 2035,
+   "sha256": "1952e24c15845f300fea2416024433aaf783c74fcd195387cfdaf3c405e6b589"
+  },
+  {
+   "file": "year_coverage_panel.csv",
+   "rows": 12,
+   "bytes": 577,
+   "sha256": "506915ec7c4f0f09030e3be2b0e9511df5ffc5bfe068f2ccdf29a6c03ac68d9a"
+  },
+  {
+   "file": "dimension_coverage_panel.csv",
+   "rows": 11,
+   "bytes": 626,
+   "sha256": "3a247bb794883551b3988d25033cdcb68a3db3cdfb70ab016a878fffad9b2768"
+  },
+  {
+   "file": "bounds_panel.csv",
+   "rows": 236,
+   "bytes": 33668,
+   "sha256": "4162f4fcb4b3373078997ba687a8697c3c678767ea7d6e170f1d695f959ff69b"
+  }
+ ],
+ "inputs": {
+  "year_all": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/year_all.json",
+   "params": "T=ZY&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=ZY&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&DLF=data.json&chk_codes=False",
+   "bytes": 2829,
+   "sha256": "59b24f71ff64805bdfc5abc0fb8dcb206400094fd6a7fd2d2b04d533b94e341c"
+  },
+  "time_all": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/time_all.json",
+   "params": "T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&DLF=data.json&chk_codes=False",
+   "bytes": 1697,
+   "sha256": "7f14ee7369453ddc154a95cf0c5881f3ecf3d3db5cb825a6fe3889b7f5bd394e"
+  },
+  "time_dist": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/time_dist.json",
+   "params": "T=I&V=D&D=RANGE&Y1=2011&Y2=2022&S=N00",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=I&V=D&D=RANGE&Y1=2011&Y2=2022&S=N00&DLF=data.json&chk_codes=False",
+   "bytes": 1785,
+   "sha256": "5eff53ddf55d859a075356e18e2449c90fc40f9ad4a2ed7bf85c19d2815ef792"
+  },
+  "year_2023_range": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/year_2023_range.json",
+   "params": "T=ZY&V=C&D=RANGE&Y1=2011&Y2=2023&S=N00",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=ZY&V=C&D=RANGE&Y1=2011&Y2=2023&S=N00&DLF=data.json&chk_codes=False",
+   "bytes": 2829,
+   "sha256": "59b24f71ff64805bdfc5abc0fb8dcb206400094fd6a7fd2d2b04d533b94e341c"
+  },
+  "year_2023_single": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/year_2023_single.json",
+   "params": "T=ZY&V=C&D=RANGE&Y1=2023&Y2=2023&S=N00",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=ZY&V=C&D=RANGE&Y1=2023&Y2=2023&S=N00&DLF=data.json&chk_codes=False",
+   "bytes": 2829,
+   "sha256": "59b24f71ff64805bdfc5abc0fb8dcb206400094fd6a7fd2d2b04d533b94e341c"
+  },
+  "time_2023_single": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/time_2023_single.json",
+   "params": "T=I&V=C&D=RANGE&Y1=2023&Y2=2023&S=N00",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=I&V=C&D=RANGE&Y1=2023&Y2=2023&S=N00&DLF=data.json&chk_codes=False",
+   "bytes": 130,
+   "sha256": "40e8e4a3b6fb87f9338e5979301e538aa433d6ab1f1fc21f1829b853476b2420"
+  },
+  "time_2011": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/time_2011.json",
+   "params": "T=I&V=C&D=RANGE&Y1=2011&Y2=2011&S=N00",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=I&V=C&D=RANGE&Y1=2011&Y2=2011&S=N00&DLF=data.json&chk_codes=False",
+   "bytes": 1681,
+   "sha256": "3cee1c5ddd7a6f7ae15e5a4212a908e8f985f711f196e7f11f0f6542e398f709"
+  },
+  "time_2012": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/time_2012.json",
+   "params": "T=I&V=C&D=RANGE&Y1=2012&Y2=2012&S=N00",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=I&V=C&D=RANGE&Y1=2012&Y2=2012&S=N00&DLF=data.json&chk_codes=False",
+   "bytes": 1681,
+   "sha256": "6d24147aada34f68d7d3f4670294bb94272e52d83a433910009d534c8678d7a8"
+  },
+  "time_2013": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/time_2013.json",
+   "params": "T=I&V=C&D=RANGE&Y1=2013&Y2=2013&S=N00",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=I&V=C&D=RANGE&Y1=2013&Y2=2013&S=N00&DLF=data.json&chk_codes=False",
+   "bytes": 1681,
+   "sha256": "0d26f252353d0144f8d96a2554d959529421b7379aba955b2b936da0c63a3b62"
+  },
+  "time_2014": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/time_2014.json",
+   "params": "T=I&V=C&D=RANGE&Y1=2014&Y2=2014&S=N00",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=I&V=C&D=RANGE&Y1=2014&Y2=2014&S=N00&DLF=data.json&chk_codes=False",
+   "bytes": 1681,
+   "sha256": "cf87351d87bf44b7a7776fe98a31b9f4bdf04ea22f2f59d0b55d8c9e06ab57aa"
+  },
+  "time_2015": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/time_2015.json",
+   "params": "T=I&V=C&D=RANGE&Y1=2015&Y2=2015&S=N00",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=I&V=C&D=RANGE&Y1=2015&Y2=2015&S=N00&DLF=data.json&chk_codes=False",
+   "bytes": 1681,
+   "sha256": "7b624a317776feaae22fba8ffac892e13107348422546ee2aab26222a85685c7"
+  },
+  "time_2016": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/time_2016.json",
+   "params": "T=I&V=C&D=RANGE&Y1=2016&Y2=2016&S=N00",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=I&V=C&D=RANGE&Y1=2016&Y2=2016&S=N00&DLF=data.json&chk_codes=False",
+   "bytes": 1681,
+   "sha256": "61cae82f9cd3c0dbe2afeaf8487b34685575947e07dbc185cfbff44c749317e3"
+  },
+  "time_2017": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/time_2017.json",
+   "params": "T=I&V=C&D=RANGE&Y1=2017&Y2=2017&S=N00",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=I&V=C&D=RANGE&Y1=2017&Y2=2017&S=N00&DLF=data.json&chk_codes=False",
+   "bytes": 1681,
+   "sha256": "3f96207aeaafe851811f5124ac49fc9f95ed9ee3cfc19b79be3548f9003c7069"
+  },
+  "time_2018": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/time_2018.json",
+   "params": "T=I&V=C&D=RANGE&Y1=2018&Y2=2018&S=N00",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=I&V=C&D=RANGE&Y1=2018&Y2=2018&S=N00&DLF=data.json&chk_codes=False",
+   "bytes": 1681,
+   "sha256": "a777b3a5442c05ea4788e2cb14132599c4f790f928c31cf693846949bde32b5d"
+  },
+  "time_2019": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/time_2019.json",
+   "params": "T=I&V=C&D=RANGE&Y1=2019&Y2=2019&S=N00",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=I&V=C&D=RANGE&Y1=2019&Y2=2019&S=N00&DLF=data.json&chk_codes=False",
+   "bytes": 1681,
+   "sha256": "195a218c087c285fdfa32b7973f4e70c53ec68b1cde2bc76de9120a04afa7bed"
+  },
+  "time_2020": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/time_2020.json",
+   "params": "T=I&V=C&D=RANGE&Y1=2020&Y2=2020&S=N00",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=I&V=C&D=RANGE&Y1=2020&Y2=2020&S=N00&DLF=data.json&chk_codes=False",
+   "bytes": 1681,
+   "sha256": "d6cf8a8a891dc2b0da6e5f06cb308d9f61155b182d252e7594375d0f4f3d7b62"
+  },
+  "time_2021": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/time_2021.json",
+   "params": "T=I&V=C&D=RANGE&Y1=2021&Y2=2021&S=N00",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=I&V=C&D=RANGE&Y1=2021&Y2=2021&S=N00&DLF=data.json&chk_codes=False",
+   "bytes": 1681,
+   "sha256": "df1c9599c1bc6471f2449e9414387f20887adf1320030a9b7d5a0ca5a588f39f"
+  },
+  "time_2022": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/time_2022.json",
+   "params": "T=I&V=C&D=RANGE&Y1=2022&Y2=2022&S=N00",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=I&V=C&D=RANGE&Y1=2022&Y2=2022&S=N00&DLF=data.json&chk_codes=False",
+   "bytes": 1681,
+   "sha256": "70e6852396a2a26091e49563985abfa8890f8c662f9173652af0801f539e2824"
+  },
+  "event_all": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/event_all.json",
+   "params": "T=E&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=E&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&DLF=data.json&chk_codes=False",
+   "bytes": 2893,
+   "sha256": "4742d800a3ef5d5f1cd3eea009b688c8ca25d50e3c82a7ad614f4dd019d2bc6c"
+  },
+  "time_event_1XXXXX": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/time_event_1XXXXX.json",
+   "params": "T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&E=1XXXXX",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&E=1XXXXX&DLF=data.json&chk_codes=False",
+   "bytes": 1687,
+   "sha256": "a2ef31012b2c65030e0a124e23b5a892897c01c614bf0345e49b19cd2ea6afdc"
+  },
+  "time_event_2XXXXX": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/time_event_2XXXXX.json",
+   "params": "T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&E=2XXXXX",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&E=2XXXXX&DLF=data.json&chk_codes=False",
+   "bytes": 1693,
+   "sha256": "db42256451570954a620f1817c4d45479d596e349806b2263cb83d3a4eafcbcb"
+  },
+  "time_event_3XXXXX": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/time_event_3XXXXX.json",
+   "params": "T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&E=3XXXXX",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&E=3XXXXX&DLF=data.json&chk_codes=False",
+   "bytes": 1669,
+   "sha256": "9cd3c96743a38eee28df7305d262879720a36d877c4ea47ce0c39f17d72ebcce"
+  },
+  "time_event_4XXXXX": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/time_event_4XXXXX.json",
+   "params": "T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&E=4XXXXX",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&E=4XXXXX&DLF=data.json&chk_codes=False",
+   "bytes": 1684,
+   "sha256": "153ddce7ea3b984707e906644656a32997894876c41966407705ef1c8b996a3a"
+  },
+  "time_event_5XXXXX": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/time_event_5XXXXX.json",
+   "params": "T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&E=5XXXXX",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&E=5XXXXX&DLF=data.json&chk_codes=False",
+   "bytes": 1681,
+   "sha256": "951b0901ef4bdef0e14b2b37645f129a8fcb367c54f2cf43fffea4acdd60f216"
+  },
+  "time_event_6XXXXX": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/time_event_6XXXXX.json",
+   "params": "T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&E=6XXXXX",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&E=6XXXXX&DLF=data.json&chk_codes=False",
+   "bytes": 1684,
+   "sha256": "b51855493685a020b2c11b335f2e68a0e60857ac7d5b0b1dfc4422f0a386f39e"
+  },
+  "time_event_7XXXXX": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/time_event_7XXXXX.json",
+   "params": "T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&E=7XXXXX",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&E=7XXXXX&DLF=data.json&chk_codes=False",
+   "bytes": 1153,
+   "sha256": "3a489210456fb13919c60df45da32d7387ed9be3a89a746fb0dce0f1ad479755"
+  },
+  "chart_T_1": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/chart_T_1.json",
+   "params": "T=1&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=1&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&DLF=data.json&chk_codes=False",
+   "bytes": 7607,
+   "sha256": "978b177f8d49d9c9d155fc3ebe542040d61b4f4c09ee714dbf6538a54c293159"
+  },
+  "time_ind_GP2AFH": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/time_ind_GP2AFH.json",
+   "params": "T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&GI=GP2AFH",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&GI=GP2AFH&DLF=data.json&chk_codes=False",
+   "bytes": 1684,
+   "sha256": "499aca3784d156b966e2da299ca37f7f5d9b289130f7410c229e8cc1f488ee48"
+  },
+  "time_ind_GP2MIN": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/time_ind_GP2MIN.json",
+   "params": "T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&GI=GP2MIN",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&GI=GP2MIN&DLF=data.json&chk_codes=False",
+   "bytes": 1673,
+   "sha256": "7b02e4d4d5282c627b0253b661f9b286e61a0db0436df104fcca4cc60b505f76"
+  },
+  "time_ind_GP2CON": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/time_ind_GP2CON.json",
+   "params": "T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&GI=GP2CON",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&GI=GP2CON&DLF=data.json&chk_codes=False",
+   "bytes": 1684,
+   "sha256": "7c9d781e5d68aa2e714cfcf19892f45ef603bf3990ef4659ef1532d2de993905"
+  },
+  "time_ind_GP2MFG": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/time_ind_GP2MFG.json",
+   "params": "T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&GI=GP2MFG",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&GI=GP2MFG&DLF=data.json&chk_codes=False",
+   "bytes": 1678,
+   "sha256": "321e123a4c369c18cf7819e5b33088460d7188c10381f8b86a861d7a77aeafa7"
+  },
+  "time_ind_SP2UTL": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/time_ind_SP2UTL.json",
+   "params": "T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&GI=SP2UTL",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&GI=SP2UTL&DLF=data.json&chk_codes=False",
+   "bytes": 1665,
+   "sha256": "f7673e5e48731276bed53a47eb2c7e7f7244c4631833d6202ca4cb5282050e73"
+  },
+  "time_ind_SP2WHT": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/time_ind_SP2WHT.json",
+   "params": "T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&GI=SP2WHT",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&GI=SP2WHT&DLF=data.json&chk_codes=False",
+   "bytes": 1675,
+   "sha256": "9c320371f58bd65f4d8a29d845aa7852b660dd2ec9eadb4905c1e1fdcf4f19ab"
+  },
+  "time_ind_SP2RET": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/time_ind_SP2RET.json",
+   "params": "T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&GI=SP2RET",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&GI=SP2RET&DLF=data.json&chk_codes=False",
+   "bytes": 1675,
+   "sha256": "dc0b7637fad59ef605d6ec6848652b155a14b36c45c37ab1d782b5255e657b7a"
+  },
+  "time_ind_SP2TRW": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/time_ind_SP2TRW.json",
+   "params": "T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&GI=SP2TRW",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&GI=SP2TRW&DLF=data.json&chk_codes=False",
+   "bytes": 1693,
+   "sha256": "9e3e94748b476561dc08661c9d7c6317f8c1affcdab9f024e874bb1bd9afce8b"
+  },
+  "time_ind_SP2INF": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/time_ind_SP2INF.json",
+   "params": "T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&GI=SP2INF",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&GI=SP2INF&DLF=data.json&chk_codes=False",
+   "bytes": 1667,
+   "sha256": "c3e243e8e97c07b1150246f3dd2ec24c45fbb421995e28c8a57aaecd69ab7245"
+  },
+  "time_ind_SP2FIN": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/time_ind_SP2FIN.json",
+   "params": "T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&GI=SP2FIN",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&GI=SP2FIN&DLF=data.json&chk_codes=False",
+   "bytes": 1657,
+   "sha256": "c57f55da822ddb77673449a77d085455fbb08553436b9cd7029bca78c147d11c"
+  },
+  "time_ind_SP2RRL": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/time_ind_SP2RRL.json",
+   "params": "T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&GI=SP2RRL",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&GI=SP2RRL&DLF=data.json&chk_codes=False",
+   "bytes": 1669,
+   "sha256": "da3daaab0ee5b73593b2cd7a8de2b0da054ebee12fb492636c2d67413bb6b85b"
+  },
+  "time_ind_SP2PST": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/time_ind_SP2PST.json",
+   "params": "T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&GI=SP2PST",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&GI=SP2PST&DLF=data.json&chk_codes=False",
+   "bytes": 1669,
+   "sha256": "386f0d8b1d10bb3d13020bc9d5cc89802568cc68870d3f5b3f493fc358b6b145"
+  },
+  "time_ind_SP2MCE": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/time_ind_SP2MCE.json",
+   "params": "T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&GI=SP2MCE",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&GI=SP2MCE&DLF=data.json&chk_codes=False",
+   "bytes": 1147,
+   "sha256": "1e36c733f266d610735a83e71e8c1e01920a2f55daddd0b9b0013abec1844ad7"
+  },
+  "time_ind_SP2ADW": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/time_ind_SP2ADW.json",
+   "params": "T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&GI=SP2ADW",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&GI=SP2ADW&DLF=data.json&chk_codes=False",
+   "bytes": 1681,
+   "sha256": "0cab8608565b2b675cd577dd0f9a33790352022fb83872e97d4448e142e33145"
+  },
+  "time_ind_SP2EDS": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/time_ind_SP2EDS.json",
+   "params": "T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&GI=SP2EDS",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&GI=SP2EDS&DLF=data.json&chk_codes=False",
+   "bytes": 1667,
+   "sha256": "86af93070e18ef02dca2cec97eb3599d3488776e66354a023bedfd6716f2e529"
+  },
+  "time_ind_SP2HSA": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/time_ind_SP2HSA.json",
+   "params": "T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&GI=SP2HSA",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&GI=SP2HSA&DLF=data.json&chk_codes=False",
+   "bytes": 1673,
+   "sha256": "e6f6d57ff70b129c16203b70a3058e5adaa4cbb3d606978997e42f98ff161a7a"
+  },
+  "time_ind_SP2AER": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/time_ind_SP2AER.json",
+   "params": "T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&GI=SP2AER",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&GI=SP2AER&DLF=data.json&chk_codes=False",
+   "bytes": 1671,
+   "sha256": "d789fdcf67ef2c883e777fb40bd4bf4a1b16ef557441fbbd0855d361fe4bcdbc"
+  },
+  "time_ind_SP2AFS": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/time_ind_SP2AFS.json",
+   "params": "T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&GI=SP2AFS",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&GI=SP2AFS&DLF=data.json&chk_codes=False",
+   "bytes": 1675,
+   "sha256": "cd93e944a5f0663d10f9f54bfcb22fbac1822b981d39fca034ac792fe378dd4d"
+  },
+  "time_ind_SP2OTS": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/time_ind_SP2OTS.json",
+   "params": "T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&GI=SP2OTS",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&GI=SP2OTS&DLF=data.json&chk_codes=False",
+   "bytes": 1673,
+   "sha256": "9110764b68a7752f7f036c2ee908c56be570b8cb4af6b4b8433ed6f6a3ac78d2"
+  },
+  "time_ind_SP2PAD": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/time_ind_SP2PAD.json",
+   "params": "T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&GI=SP2PAD",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&GI=SP2PAD&DLF=data.json&chk_codes=False",
+   "bytes": 1675,
+   "sha256": "b9a1161f97a91bc212e55b53440760fcdd4eb93126b31d2e47bd00c8f69c8f85"
+  },
+  "chart_T_O": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/chart_T_O.json",
+   "params": "T=O&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=O&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&DLF=data.json&chk_codes=False",
+   "bytes": 8963,
+   "sha256": "a672741dee104780fc981dfd8f774b07e9d7368b86982be8708b2582c6a957a9"
+  },
+  "time_occ_11XXXX": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/time_occ_11XXXX.json",
+   "params": "T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&O=11XXXX",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&O=11XXXX&DLF=data.json&chk_codes=False",
+   "bytes": 1678,
+   "sha256": "eede1ab3a12430a7d565d6075bfb975da449938ac4e5c258f78e464ff5b84e4c"
+  },
+  "time_occ_13XXXX": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/time_occ_13XXXX.json",
+   "params": "T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&O=13XXXX",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&O=13XXXX&DLF=data.json&chk_codes=False",
+   "bytes": 1661,
+   "sha256": "885a6a008537214f5d4823ea64273aa49df612cdf22000b93296787f5e1d6767"
+  },
+  "time_occ_15XXXX": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/time_occ_15XXXX.json",
+   "params": "T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&O=15XXXX",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&O=15XXXX&DLF=data.json&chk_codes=False",
+   "bytes": 1653,
+   "sha256": "dd3713bb0eb17fb81fada562e6db9e70fd5f6611607bcf09d18350452383c9e2"
+  },
+  "time_occ_17XXXX": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/time_occ_17XXXX.json",
+   "params": "T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&O=17XXXX",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&O=17XXXX&DLF=data.json&chk_codes=False",
+   "bytes": 1663,
+   "sha256": "9ca4f3af2506df0486922418d4a655c310f5b91bfe175a6feeca846abcfc0adc"
+  },
+  "time_occ_19XXXX": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/time_occ_19XXXX.json",
+   "params": "T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&O=19XXXX",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&O=19XXXX&DLF=data.json&chk_codes=False",
+   "bytes": 1659,
+   "sha256": "26cceec371b2fce74c3554d8f921e3c573bb9208ee2c9fbdbfa00a0231bd7261"
+  },
+  "time_occ_21XXXX": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/time_occ_21XXXX.json",
+   "params": "T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&O=21XXXX",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&O=21XXXX&DLF=data.json&chk_codes=False",
+   "bytes": 1659,
+   "sha256": "48d465f5a37c8088e400dc98bff5799cfaeb408608b28e8261b7562e192d0fde"
+  },
+  "time_occ_23XXXX": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/time_occ_23XXXX.json",
+   "params": "T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&O=23XXXX",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&O=23XXXX&DLF=data.json&chk_codes=False",
+   "bytes": 1404,
+   "sha256": "dc70cdc9125ac525fb6efe965236843f554c95132bc4058f5309abedd0007e1f"
+  },
+  "time_occ_25XXXX": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/time_occ_25XXXX.json",
+   "params": "T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&O=25XXXX",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&O=25XXXX&DLF=data.json&chk_codes=False",
+   "bytes": 1659,
+   "sha256": "829a609f40d28d3405c9c5cd193ac50f20350c3af92051955ab345eea3bdb35f"
+  },
+  "time_occ_27XXXX": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/time_occ_27XXXX.json",
+   "params": "T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&O=27XXXX",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&O=27XXXX&DLF=data.json&chk_codes=False",
+   "bytes": 1667,
+   "sha256": "6e7bf33774ee074ea99827e72cca91a8b03defea1fe3d68fa34001cad62cffff"
+  },
+  "time_occ_29XXXX": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/time_occ_29XXXX.json",
+   "params": "T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&O=29XXXX",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&O=29XXXX&DLF=data.json&chk_codes=False",
+   "bytes": 1669,
+   "sha256": "81c3c939e4bd73065aa9f80995f6e6d7730aedeb875cd95c232d4ec80a60e440"
+  },
+  "time_occ_31XXXX": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/time_occ_31XXXX.json",
+   "params": "T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&O=31XXXX",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&O=31XXXX&DLF=data.json&chk_codes=False",
+   "bytes": 1661,
+   "sha256": "14d5b0cacfc5b0c65ba454dc6bec973f4ba6113a74db69c212b34104bc8ccdfb"
+  },
+  "time_occ_33XXXX": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/time_occ_33XXXX.json",
+   "params": "T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&O=33XXXX",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&O=33XXXX&DLF=data.json&chk_codes=False",
+   "bytes": 1675,
+   "sha256": "d526048633e0fc5199b1b1091940302c5fc17d58e3c4aef867db16c20509fb53"
+  },
+  "time_occ_35XXXX": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/time_occ_35XXXX.json",
+   "params": "T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&O=35XXXX",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&O=35XXXX&DLF=data.json&chk_codes=False",
+   "bytes": 1671,
+   "sha256": "30055bd4419b67b36c79cc605888de2164d6f750b95e473f5dfaa0677b0b3740"
+  },
+  "time_occ_37XXXX": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/time_occ_37XXXX.json",
+   "params": "T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&O=37XXXX",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&O=37XXXX&DLF=data.json&chk_codes=False",
+   "bytes": 1679,
+   "sha256": "580f8ee2c89752f46aa4da27e14a4337f8b1642c41bf972560f908833e6aa011"
+  },
+  "time_occ_39XXXX": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/time_occ_39XXXX.json",
+   "params": "T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&O=39XXXX",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&O=39XXXX&DLF=data.json&chk_codes=False",
+   "bytes": 1669,
+   "sha256": "5ba603bd0226a4e120f32636cafcd9e3dc62f54ac47d9d596034fedb7c60825c"
+  },
+  "time_occ_41XXXX": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/time_occ_41XXXX.json",
+   "params": "T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&O=41XXXX",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&O=41XXXX&DLF=data.json&chk_codes=False",
+   "bytes": 1675,
+   "sha256": "b4a01f0f7d54871208005f8b816673c20fe20ffe00811d57d4c494ddd8fab41b"
+  },
+  "time_occ_43XXXX": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/time_occ_43XXXX.json",
+   "params": "T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&O=43XXXX",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&O=43XXXX&DLF=data.json&chk_codes=False",
+   "bytes": 1669,
+   "sha256": "af81560a39fe26c41abdcfcdf3f707eb4a0a57cf8b78f70ebba46b1da3afe5d7"
+  },
+  "time_occ_45XXXX": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/time_occ_45XXXX.json",
+   "params": "T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&O=45XXXX",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&O=45XXXX&DLF=data.json&chk_codes=False",
+   "bytes": 1673,
+   "sha256": "178f048d6642e3296f914c630e08da969c48b5379bc5089404a9acf2c62933ab"
+  },
+  "time_occ_47XXXX": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/time_occ_47XXXX.json",
+   "params": "T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&O=47XXXX",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&O=47XXXX&DLF=data.json&chk_codes=False",
+   "bytes": 1684,
+   "sha256": "68bafd5bfa228758a9d31937161f54ae6751512dfbd205376b554af892d6a484"
+  },
+  "time_occ_49XXXX": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/time_occ_49XXXX.json",
+   "params": "T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&O=49XXXX",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&O=49XXXX&DLF=data.json&chk_codes=False",
+   "bytes": 1681,
+   "sha256": "bf53a4023f5572b1f4d6f9039ef0bc1ee2ee6aa81bf02d27ab84ddb1c88c5c90"
+  },
+  "time_occ_51XXXX": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/time_occ_51XXXX.json",
+   "params": "T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&O=51XXXX",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&O=51XXXX&DLF=data.json&chk_codes=False",
+   "bytes": 1675,
+   "sha256": "898908f0e8142b8c7c6469ee51f69f63258dab09a4c8a1ac531738f0f0cfe206"
+  },
+  "time_occ_53XXXX": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/time_occ_53XXXX.json",
+   "params": "T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&O=53XXXX",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&O=53XXXX&DLF=data.json&chk_codes=False",
+   "bytes": 1693,
+   "sha256": "267a9267d633a628f74215b427ac29fd73d4494321def89e7397e6e47faa5932"
+  },
+  "time_occ_55XXXX": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/time_occ_55XXXX.json",
+   "params": "T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&O=55XXXX",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&O=55XXXX&DLF=data.json&chk_codes=False",
+   "bytes": 1667,
+   "sha256": "df1eb3ef601e07de1e79299d55548cafbc36efe741d3866330127ac54c1bb6ca"
+  },
+  "chart_T_S": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/chart_T_S.json",
+   "params": "T=S&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=S&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&DLF=data.json&chk_codes=False",
+   "bytes": 3527,
+   "sha256": "366c2acba0e4100478c107a9bb9a905f9d26e402c368c8f40a1502b98da3e77e"
+  },
+  "time_src_1XXXXX": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/time_src_1XXXXX.json",
+   "params": "T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&SO=1XXXXX",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&SO=1XXXXX&DLF=data.json&chk_codes=False",
+   "bytes": 1675,
+   "sha256": "bf5865261e4969c63b393fb454971b0fcd55d3a164d83eccfed4ff41fb29fb2a"
+  },
+  "time_src_2XXXXX": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/time_src_2XXXXX.json",
+   "params": "T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&SO=2XXXXX",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&SO=2XXXXX&DLF=data.json&chk_codes=False",
+   "bytes": 1669,
+   "sha256": "ea8bf1b573c979dc02a5d227d1f2882bbf45fcc122206b54da1d00c88879f14d"
+  },
+  "time_src_3XXXXX": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/time_src_3XXXXX.json",
+   "params": "T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&SO=3XXXXX",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&SO=3XXXXX&DLF=data.json&chk_codes=False",
+   "bytes": 1681,
+   "sha256": "a4ce3ddd3930223dc2f1989749ebcddf360dfe05db4d2f4d84672b24cfb531d1"
+  },
+  "time_src_4XXXXX": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/time_src_4XXXXX.json",
+   "params": "T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&SO=4XXXXX",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&SO=4XXXXX&DLF=data.json&chk_codes=False",
+   "bytes": 1671,
+   "sha256": "52f4acbf5e7730a26db7b4ce42af4eae8ec695505eae70e456df1c037603ea0e"
+  },
+  "time_src_5XXXXX": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/time_src_5XXXXX.json",
+   "params": "T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&SO=5XXXXX",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&SO=5XXXXX&DLF=data.json&chk_codes=False",
+   "bytes": 1687,
+   "sha256": "e11bbf6e4f7b244d88a9e642e5164f20ba484852275b7fe7c79add92671958b3"
+  },
+  "time_src_6XXXXX": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/time_src_6XXXXX.json",
+   "params": "T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&SO=6XXXXX",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&SO=6XXXXX&DLF=data.json&chk_codes=False",
+   "bytes": 1681,
+   "sha256": "3be2efce2a62d6e28ce3dfb4a90ae2731b714b71c03b0fe0a705717a072d081d"
+  },
+  "time_src_7XXXXX": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/time_src_7XXXXX.json",
+   "params": "T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&SO=7XXXXX",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&SO=7XXXXX&DLF=data.json&chk_codes=False",
+   "bytes": 1669,
+   "sha256": "f1425b642da9de0a1484569103a743831cf6684cf21f55a46a71808c713923ae"
+  },
+  "time_src_8XXXXX": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/time_src_8XXXXX.json",
+   "params": "T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&SO=8XXXXX",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&SO=8XXXXX&DLF=data.json&chk_codes=False",
+   "bytes": 1693,
+   "sha256": "921cb5710d0f08a1d8ba01b1985151c8255546ebcb371160e47b914fd848ae7f"
+  },
+  "time_src_9XXXXX": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/time_src_9XXXXX.json",
+   "params": "T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&SO=9XXXXX",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&SO=9XXXXX&DLF=data.json&chk_codes=False",
+   "bytes": 1669,
+   "sha256": "8c9e3598f15e3bc7e5823b6a81d12d408e05fe6064a16c12d3533716e63c3b87"
+  },
+  "t1_2011": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/t1_2011.json",
+   "params": "T=1&V=C&D=RANGE&Y1=2011&Y2=2011&S=N00",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=1&V=C&D=RANGE&Y1=2011&Y2=2011&S=N00&DLF=data.json&chk_codes=False",
+   "bytes": 7147,
+   "sha256": "f685899752caee87144f1496ca35c4d2d548bfd6cf98b89f46807b2fa7d22546"
+  },
+  "to_2011": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/to_2011.json",
+   "params": "T=O&V=C&D=RANGE&Y1=2011&Y2=2011&S=N00",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=O&V=C&D=RANGE&Y1=2011&Y2=2011&S=N00&DLF=data.json&chk_codes=False",
+   "bytes": 8902,
+   "sha256": "33c16c47bb45ab901ee7ecd6cdb8f85b62d0f42e46e136fb32b3fce15e71539a"
+  },
+  "t1_2012": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/t1_2012.json",
+   "params": "T=1&V=C&D=RANGE&Y1=2012&Y2=2012&S=N00",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=1&V=C&D=RANGE&Y1=2012&Y2=2012&S=N00&DLF=data.json&chk_codes=False",
+   "bytes": 7548,
+   "sha256": "b5c9e597e70198cc9f534ce5f0d4a5277ec9ed36d8e674001168b6a3bb80cec1"
+  },
+  "to_2012": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/to_2012.json",
+   "params": "T=O&V=C&D=RANGE&Y1=2012&Y2=2012&S=N00",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=O&V=C&D=RANGE&Y1=2012&Y2=2012&S=N00&DLF=data.json&chk_codes=False",
+   "bytes": 8900,
+   "sha256": "faded68ac86107b1260a6bd9d5dc973ead5ed13e3797226cdc771cdb18e40849"
+  },
+  "t1_2013": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/t1_2013.json",
+   "params": "T=1&V=C&D=RANGE&Y1=2013&Y2=2013&S=N00",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=1&V=C&D=RANGE&Y1=2013&Y2=2013&S=N00&DLF=data.json&chk_codes=False",
+   "bytes": 7548,
+   "sha256": "8b079c7bddccbd77429618dfbf0d76ffcd8bf124ad1d33bb88ee23bec64476f7"
+  },
+  "to_2013": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/to_2013.json",
+   "params": "T=O&V=C&D=RANGE&Y1=2013&Y2=2013&S=N00",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=O&V=C&D=RANGE&Y1=2013&Y2=2013&S=N00&DLF=data.json&chk_codes=False",
+   "bytes": 8904,
+   "sha256": "c8943cc2ee86e8d53d0774a0ad72665b263450fe3cd85bcf93439aa48f12b9ba"
+  },
+  "t1_2014": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/t1_2014.json",
+   "params": "T=1&V=C&D=RANGE&Y1=2014&Y2=2014&S=N00",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=1&V=C&D=RANGE&Y1=2014&Y2=2014&S=N00&DLF=data.json&chk_codes=False",
+   "bytes": 7548,
+   "sha256": "f4115feb987dd8d6fd51cb5297bd5945168cb0270ac72bfeb377f2ee9ce4ed30"
+  },
+  "to_2014": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/to_2014.json",
+   "params": "T=O&V=C&D=RANGE&Y1=2014&Y2=2014&S=N00",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=O&V=C&D=RANGE&Y1=2014&Y2=2014&S=N00&DLF=data.json&chk_codes=False",
+   "bytes": 8904,
+   "sha256": "4ad3ee5d48a3dce66e0dbe51de932de0b5ff2c8db804a4d0f50e6b144f2f5b9f"
+  },
+  "t1_2015": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/t1_2015.json",
+   "params": "T=1&V=C&D=RANGE&Y1=2015&Y2=2015&S=N00",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=1&V=C&D=RANGE&Y1=2015&Y2=2015&S=N00&DLF=data.json&chk_codes=False",
+   "bytes": 7145,
+   "sha256": "b02ad5d7615b28e92e0db9fc10b905dbb039bbdc801f1d31dd6464c47eb6fee6"
+  },
+  "to_2015": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/to_2015.json",
+   "params": "T=O&V=C&D=RANGE&Y1=2015&Y2=2015&S=N00",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=O&V=C&D=RANGE&Y1=2015&Y2=2015&S=N00&DLF=data.json&chk_codes=False",
+   "bytes": 8902,
+   "sha256": "9d61ce4b6ef4918429094f59b862696ca0e9df84e3475b0bf9ca06253113025c"
+  },
+  "t1_2016": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/t1_2016.json",
+   "params": "T=1&V=C&D=RANGE&Y1=2016&Y2=2016&S=N00",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=1&V=C&D=RANGE&Y1=2016&Y2=2016&S=N00&DLF=data.json&chk_codes=False",
+   "bytes": 7553,
+   "sha256": "f4750bcb15d26396593a2cb554c80dc5d23e1eb86fc2badd122f8f8dd8e2eaa4"
+  },
+  "to_2016": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/to_2016.json",
+   "params": "T=O&V=C&D=RANGE&Y1=2016&Y2=2016&S=N00",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=O&V=C&D=RANGE&Y1=2016&Y2=2016&S=N00&DLF=data.json&chk_codes=False",
+   "bytes": 8904,
+   "sha256": "c7d98316d720da96c1c041cfc4f6829955e819c1bca7f390135c713249dd2b8c"
+  },
+  "t1_2017": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/t1_2017.json",
+   "params": "T=1&V=C&D=RANGE&Y1=2017&Y2=2017&S=N00",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=1&V=C&D=RANGE&Y1=2017&Y2=2017&S=N00&DLF=data.json&chk_codes=False",
+   "bytes": 7553,
+   "sha256": "2abdc72f2c68a49b40660e70f7eecbb2a10c37d0eb57028cd63a64b40fc97644"
+  },
+  "to_2017": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/to_2017.json",
+   "params": "T=O&V=C&D=RANGE&Y1=2017&Y2=2017&S=N00",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=O&V=C&D=RANGE&Y1=2017&Y2=2017&S=N00&DLF=data.json&chk_codes=False",
+   "bytes": 8906,
+   "sha256": "f751203adf6b5db30032c5e774cb76479010f0fde3cd24cda8e326d4f1d0a0e2"
+  },
+  "t1_2018": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/t1_2018.json",
+   "params": "T=1&V=C&D=RANGE&Y1=2018&Y2=2018&S=N00",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=1&V=C&D=RANGE&Y1=2018&Y2=2018&S=N00&DLF=data.json&chk_codes=False",
+   "bytes": 7148,
+   "sha256": "d09d9216d3c7a66daa40a2e3ddd48911d398752c59c99903520c74bd86863968"
+  },
+  "to_2018": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/to_2018.json",
+   "params": "T=O&V=C&D=RANGE&Y1=2018&Y2=2018&S=N00",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=O&V=C&D=RANGE&Y1=2018&Y2=2018&S=N00&DLF=data.json&chk_codes=False",
+   "bytes": 8909,
+   "sha256": "f09e4a28409a5840570ac3aadbfcc818efe0a29e5767fadcab97a1e1faf52ab4"
+  },
+  "t1_2019": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/t1_2019.json",
+   "params": "T=1&V=C&D=RANGE&Y1=2019&Y2=2019&S=N00",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=1&V=C&D=RANGE&Y1=2019&Y2=2019&S=N00&DLF=data.json&chk_codes=False",
+   "bytes": 7148,
+   "sha256": "bc842ad1400e14f560d69c08a2973780b34b25f9606e93d3970777af7fb64c56"
+  },
+  "to_2019": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/to_2019.json",
+   "params": "T=O&V=C&D=RANGE&Y1=2019&Y2=2019&S=N00",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=O&V=C&D=RANGE&Y1=2019&Y2=2019&S=N00&DLF=data.json&chk_codes=False",
+   "bytes": 8907,
+   "sha256": "2e5896bf4c90b1b0b7d429c8da28f4839b4132044b36ff1f70c731b7015273db"
+  },
+  "t1_2020": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/t1_2020.json",
+   "params": "T=1&V=C&D=RANGE&Y1=2020&Y2=2020&S=N00",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=1&V=C&D=RANGE&Y1=2020&Y2=2020&S=N00&DLF=data.json&chk_codes=False",
+   "bytes": 6775,
+   "sha256": "f19363515ecf3deae9f51cdfc8fb76c164d765f5b93b61eb5f9edde1241795aa"
+  },
+  "to_2020": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/to_2020.json",
+   "params": "T=O&V=C&D=RANGE&Y1=2020&Y2=2020&S=N00",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=O&V=C&D=RANGE&Y1=2020&Y2=2020&S=N00&DLF=data.json&chk_codes=False",
+   "bytes": 8626,
+   "sha256": "3ed93dfa0be115b3520a29fc5b3c07f52135029b835d75a47ba7eeaed2991dba"
+  },
+  "t1_2021": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/t1_2021.json",
+   "params": "T=1&V=C&D=RANGE&Y1=2021&Y2=2021&S=N00",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=1&V=C&D=RANGE&Y1=2021&Y2=2021&S=N00&DLF=data.json&chk_codes=False",
+   "bytes": 6778,
+   "sha256": "4c3f6553419c1d002d091a81fa63f22b524a07342b48403de80cdcf938f6f9f6"
+  },
+  "to_2021": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/to_2021.json",
+   "params": "T=O&V=C&D=RANGE&Y1=2021&Y2=2021&S=N00",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=O&V=C&D=RANGE&Y1=2021&Y2=2021&S=N00&DLF=data.json&chk_codes=False",
+   "bytes": 8630,
+   "sha256": "cb693828f5b230d4bd7af1c947c608d40475e55dac46c792db96555c23575b20"
+  },
+  "t1_2022": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/t1_2022.json",
+   "params": "T=1&V=C&D=RANGE&Y1=2022&Y2=2022&S=N00",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=1&V=C&D=RANGE&Y1=2022&Y2=2022&S=N00&DLF=data.json&chk_codes=False",
+   "bytes": 7183,
+   "sha256": "be9bf37b344f96cbafd0e989354e6230e0d04c6f1f92c041c43be598ab2883ec"
+  },
+  "to_2022": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/to_2022.json",
+   "params": "T=O&V=C&D=RANGE&Y1=2022&Y2=2022&S=N00",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=O&V=C&D=RANGE&Y1=2022&Y2=2022&S=N00&DLF=data.json&chk_codes=False",
+   "bytes": 8635,
+   "sha256": "4f988f70a94859dcfa2cb650d69ba9179d11e2c495ebdb785054aa6fdc70b115"
+  },
+  "dim_sex": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/dim_sex.json",
+   "params": "T=GE&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=GE&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&DLF=data.json&chk_codes=False",
+   "bytes": 583,
+   "sha256": "ddde3bfb9d85b2eb8a727b21c3be6da6bfb58f7666d9050409096e3ef071a793"
+  },
+  "dim_age": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/dim_age.json",
+   "params": "T=A&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=A&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&DLF=data.json&chk_codes=False",
+   "bytes": 2328,
+   "sha256": "1dfef5ab1c0b726322704c029d80324ef74e1d2f1bebbfdf865bfc62cd7f8910"
+  },
+  "dim_worker_status": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/dim_worker_status.json",
+   "params": "T=W&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=W&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&DLF=data.json&chk_codes=False",
+   "bytes": 621,
+   "sha256": "3a787622857ca35e45f6762f5f79e0ff2411e9f6ec4e886c885786c21f08542b"
+  },
+  "dim_worker_activity": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/dim_worker_activity.json",
+   "params": "T=X&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=X&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&DLF=data.json&chk_codes=False",
+   "bytes": 2057,
+   "sha256": "590cd8fa7efdec3c7d46c230a59c02d7ea83d7df9b588ce26d4e0ccccfc17981"
+  },
+  "dim_worker_location": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/dim_worker_location.json",
+   "params": "T=Y&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=Y&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&DLF=data.json&chk_codes=False",
+   "bytes": 2128,
+   "sha256": "922745c33058feb241bac3c1e465a1bed37375c76179f84555ae40967564cf93"
+  },
+  "dim_race": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/dim_race.json",
+   "params": "T=R&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=R&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&DLF=data.json&chk_codes=False",
+   "bytes": 2387,
+   "sha256": "47705012c9641845e589f1862a0d4bf2f9eef80299ac48210c91b560e78de4a5"
+  },
+  "dim_ownership": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/dim_ownership.json",
+   "params": "T=H&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=H&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&DLF=data.json&chk_codes=False",
+   "bytes": 1124,
+   "sha256": "eeb063e27dfac1bc9db90d0395ddb93c530e8bee033765a98fbe60c68cc55ba5"
+  },
+  "dim_nature": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/dim_nature.json",
+   "params": "T=N&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=N&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&DLF=data.json&chk_codes=False",
+   "bytes": 2613,
+   "sha256": "b7631b60788db5a414f69ae8f3f0830ef6591716c501ac49f60a8b0abc1f782d"
+  },
+  "dim_part_of_body": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/dim_part_of_body.json",
+   "params": "T=PA&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=PA&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&DLF=data.json&chk_codes=False",
+   "bytes": 1831,
+   "sha256": "e9d2375168b8b391dc8e42639a13105edeeaa8384918742e954508d2d097cc49"
+  },
+  "dim_government_industry": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/dim_government_industry.json",
+   "params": "T=9&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=9&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&DLF=data.json&chk_codes=False",
+   "bytes": 6400,
+   "sha256": "834ec5ca5510c0b83504e8c0d6b0857ec3ea20e179804053d235891049f06081"
+  },
+  "dim_private_industry": {
+   "file": "论文流水线/_src/round019_blsfw/_cache/api/dim_private_industry.json",
+   "params": "T=1&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00",
+   "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=1&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&DLF=data.json&chk_codes=False",
+   "bytes": 7607,
+   "sha256": "978b177f8d49d9c9d155fc3ebe542040d61b4f4c09ee714dbf6538a54c293159"
+  }
+ },
+ "row_counts": {
+  "annual_year_panel": 12,
+  "time_bin_panel": 6,
+  "event_time_panel": 7,
+  "industry_time_panel": 20,
+  "occupation_time_panel": 23,
+  "source_time_panel": 9,
+  "year_coverage_panel": 12,
+  "dimension_coverage_panel": 11,
+  "bounds_panel": 236
+ },
+ "dimension_integrity": {
+  "sex": {
+   "groups": 2,
+   "sum": 59921,
+   "gap": 2,
+   "coverage_pct": 100.0
+  },
+  "age": {
+   "groups": 9,
+   "sum": 59907,
+   "gap": 16,
+   "coverage_pct": 99.97
+  },
+  "worker_status": {
+   "groups": 2,
+   "sum": 59923,
+   "gap": 0,
+   "coverage_pct": 100.0
+  },
+  "worker_activity": {
+   "groups": 7,
+   "sum": 54358,
+   "gap": 5565,
+   "coverage_pct": 90.71
+  },
+  "worker_location": {
+   "groups": 8,
+   "sum": 52134,
+   "gap": 7789,
+   "coverage_pct": 87.0
+  },
+  "race": {
+   "groups": 8,
+   "sum": 59923,
+   "gap": 0,
+   "coverage_pct": 100.0
+  },
+  "ownership": {
+   "groups": 4,
+   "sum": 59904,
+   "gap": 19,
+   "coverage_pct": 99.97
+  },
+  "nature": {
+   "groups": 9,
+   "sum": 43004,
+   "gap": 16919,
+   "coverage_pct": 71.77
+  },
+  "part_of_body": {
+   "groups": 7,
+   "sum": 59889,
+   "gap": 34,
+   "coverage_pct": 99.94
+  },
+  "government_industry": {
+   "groups": 17,
+   "sum": 4460,
+   "gap": 55463,
+   "coverage_pct": 7.44
+  },
+  "private_industry": {
+   "groups": 20,
+   "sum": 59016,
+   "gap": 907,
+   "coverage_pct": 98.49
+  }
+ },
+ "national_window_shares": {
+  "night_0000_0759": {
+   "n": 9560,
+   "pct": 18.27,
+   "lower_all": 15.95,
+   "upper_all": 28.63
+  },
+  "daytime_0800_1559": {
+   "n": 29697,
+   "pct": 56.75,
+   "lower_all": 49.56,
+   "upper_all": 62.23
+  },
+  "evening_1600_2359": {
+   "n": 13072,
+   "pct": 24.98,
+   "lower_all": 21.81,
+   "upper_all": 34.49
+  },
+  "late_evening_2000_2359": {
+   "n": 4507,
+   "pct": 8.61,
+   "lower_all": 7.52,
+   "upper_all": 20.19
+  }
+ },
+ "checks": {
+  "year_sum_59923": true,
+  "known_time_52329": true,
+  "missing_time_7594": true,
+  "event_chart_sum_59843": true,
+  "event_known_sum_52076": true,
+  "industry_chart_sum_59016": true,
+  "industry_known_sum_51406": true,
+  "occupation_chart_sum_59694": true,
+  "occupation_known_sum_51794": true,
+  "source_chart_sum_59923": true,
+  "source_known_sum_52277": true
+ }
+}

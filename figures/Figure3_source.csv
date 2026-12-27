@@ -1,0 +1,9 @@
+key,label,window,total,time_known,time_missing,missing_pct,pct_known,ci_low,ci_high,pct_all_lower,pct_all_upper,national_pct_known,national_lower,national_upper,diff_vs_national_pp,simultaneous_class,one_sided_vs_known,extreme_position
+construction_daytime,Construction,daytime_0800_1559,11732,10234,1498,12.77,71.85,70.97,72.71,62.67,75.44,56.75,49.56,62.23,15.1,above_simultaneous,above,above_robust
+falls_daytime,"Falls, slips, trips",daytime_0800_1559,9654,7888,1766,18.29,74.16,73.19,75.12,60.6,78.89,56.75,49.56,62.23,17.41,above_known_share_only,above,above_robust
+exposure_daytime,Exposure to harmful substances or environments,daytime_0800_1559,6529,4626,1903,29.15,62.19,60.79,63.58,44.06,73.21,56.75,49.56,62.23,5.44,crosses_known_share,crosses,crosses_national
+transportation_night,Transportation and warehousing,night_0000_0759,10526,9707,819,7.78,31.1,30.19,32.03,28.68,36.46,18.27,15.95,28.63,12.83,above_simultaneous,above,above_robust
+retail_late_evening,Retail trade,late_evening_2000_2359,3324,2886,438,13.18,16.08,14.78,17.46,13.96,27.14,8.61,7.52,20.19,7.47,above_known_share_only,above,above_robust
+accommodation_late_evening,Accommodation and food services,late_evening_2000_2359,2008,1653,355,17.68,24.62,22.61,26.76,20.27,37.95,8.61,7.52,20.19,16.01,above_simultaneous,above,above_robust
+violence_evening,Violence and other injuries by persons or animals,evening_1600_2359,9492,7751,1741,18.34,34.94,33.88,36.01,28.53,46.87,24.98,21.81,34.49,9.96,above_known_share_only,above,above_robust
+health_care_night,Health care and social assistance,night_0000_0759,1662,1325,337,20.28,18.94,16.92,21.14,15.1,35.38,18.27,15.95,28.63,0.67,crosses_known_share,crosses,crosses_national

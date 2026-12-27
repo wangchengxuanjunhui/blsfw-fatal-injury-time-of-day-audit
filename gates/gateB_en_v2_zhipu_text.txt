@@ -1,0 +1,40 @@
+### Q1. In one sentence, what is the paper's contribution?
+The paper's contribution is to conduct a comprehensive audit of the NIOSH Worker Health Charts' time-of-injury field, assessing its completeness, consistency, and coverage for fatal occupational injuries in the United States from 2011 to 2022.
+
+### Q2. How much better is the paper than the dumbest reasonable benchmark (e.g., reporting the raw distribution of time-allocated deaths without auditing unallocated time, coverage or denominators)? Does the main table give the comparison? Is the stated contribution substantive or only a data-quality checklist?
+The paper significantly improves upon the dumbest reasonable benchmark by providing a detailed audit of the data quality, including the analysis of unallocated time, coverage gaps, and the impact of these factors on the interpretation of the data. The main table does not explicitly provide a comparison with the benchmark, but the paper's analysis and discussion clearly demonstrate the limitations of the raw data without the audit. The stated contribution is substantive, as it provides valuable insights into the data quality and its implications for surveillance and prevention efforts.
+
+### Q3. Does the strength of the conclusions exceed the evidence? Point to specific sentences if yes.
+The strength of the conclusions does not exceed the evidence. The paper's conclusions are based on the evidence presented, and there are no claims made that go beyond the data and analysis provided. For example:
+- "The public time-of-injury charts support a national description only when the allocated-time denominator, unallocated time, simultaneous extreme bounds and coverage gaps are reported together."
+- "Counts and trends should not be read as time-specific risk, and recorded times were not validated for accuracy."
+
+### Q4. Would BMC Public Health accept this kind of paper (scope fit, study type, data type, method, geography)? Give a judgement: clear fit / borderline / not fit, with reasons.
+Judgement: clear fit
+Reasons:
+- Scope fit: The paper fits within the journal's scope as it focuses on the epidemiology of disease and public health, specifically the social determinants of health and the environmental, behavioral, and occupational correlates of health and disease.
+- Study type: The paper is a descriptive study that fits within the journal's acceptance criteria for observational studies.
+- Data type: The paper uses publicly available data, which is appropriate for an open-access journal.
+- Method: The paper employs a comprehensive audit approach, which is a suitable method for assessing data quality.
+- Geography: The paper focuses on the United States, which is within the journal's scope of international public health research.
+
+### Severity-Classified List of Issues
+
+- **P0: none**
+- **P1:**
+  - Title: Inconsistent reporting of unallocated time percentages
+  - Location: Table 2, Panel B
+  - Problem: The unallocated time percentages in Table 2, Panel B, do not match the percentages reported in the text and figures.
+  - Suggested fix: Correct the unallocated time percentages in Table 2, Panel B, to match the text and figures.
+
+- **P2:**
+  - Title: Inconsistent reporting of coverage gaps
+  - Location: Figure 2D
+  - Problem: The coverage gaps in Figure 2D are not clearly defined and do not match the text description.
+  - Suggested fix: Clarify the coverage gaps in Figure 2D and ensure they match the text description.
+
+### Overall Recommendation
+Accept
+
+### Final Line
+P0_REMAINS: no

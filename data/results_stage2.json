@@ -1,0 +1,6402 @@
+{
+ "generated": "2026-12-27",
+ "task": "B-17 / round-019 候选 2 阶段 2 主分析",
+ "source": "NIOSH WHC bls-fw (BLS CFOI 2011-2022)",
+ "stage1_corrigenda": [
+  {
+   "issue": "2011-2019 pooled missing count and denominator in the Stage 1 brief",
+   "stage1_value": "5,052 / 43,485 = 11.62%",
+   "recomputed_value": "5,252 / 44,483 = 11.81%",
+   "detail": "Summing the 2011-2019 annual rows gives 44,483 total deaths and 5,252 missing-time deaths. The 2020-2022 pooled figures (2,342 / 15,440 = 15.17%) are unchanged. Stage 1 main totals and the rest of the annual table are unaffected."
+  }
+ ],
+ "inputs": {
+  "build_meta": "build_meta.json",
+  "panels": [
+   "annual_year_panel.csv",
+   "time_bin_panel.csv",
+   "event_time_panel.csv",
+   "industry_time_panel.csv",
+   "occupation_time_panel.csv",
+   "source_time_panel.csv",
+   "year_coverage_panel.csv",
+   "dimension_coverage_panel.csv",
+   "bounds_panel.csv"
+  ],
+  "raw_cache_extra": [
+   "total_ind_*.json",
+   "total_occ_*.json",
+   "total_src_*.json",
+   "event_2016/2017/2020/2021/2022.json",
+   "ge_min_2020/2022.json",
+   "year_2023_range.json",
+   "year_2023_single.json",
+   "time_2023_single.json"
+  ]
+ },
+ "integrity": {
+  "year_total": 59923,
+  "time_known": 52329,
+  "time_missing": 7594,
+  "known_pct": 87.33,
+  "missing_pct": 12.67,
+  "missing_ci95_wilson": [
+   12.41,
+   12.94
+  ],
+  "time_dist_max_abs_diff_pp": 4e-06,
+  "year_2023_range_series": 12,
+  "year_2023_single_series": 12,
+  "time_2023_single_series": 0,
+  "panels": {
+   "annual_year_panel.csv": {
+    "rows": 12,
+    "bytes": 1739,
+    "sha256": "5c3ea65d74d9fe34862628c475107b604f1827c404a0a96221dc961a0065b1f1"
+   },
+   "time_bin_panel.csv": {
+    "rows": 6,
+    "bytes": 517,
+    "sha256": "af30875bdcdd8bf5ad5dd74c831a28fd8b4521ae22b85838e05248b4f5684819"
+   },
+   "event_time_panel.csv": {
+    "rows": 7,
+    "bytes": 1715,
+    "sha256": "dea2c19303626acd5ca11d7d2bb64a532fa8a89fb1227e66cb189c5dff522c02"
+   },
+   "industry_time_panel.csv": {
+    "rows": 20,
+    "bytes": 4106,
+    "sha256": "d33d1114c1d7c681f3ebaa08282633bbea0d32934e5646c3513e0cee27b1ab91"
+   },
+   "occupation_time_panel.csv": {
+    "rows": 23,
+    "bytes": 4700,
+    "sha256": "a3d0ffe188c36e04d38251c6d6b76fdc87609de3197230e84b48b5fd578d9283"
+   },
+   "source_time_panel.csv": {
+    "rows": 9,
+    "bytes": 2035,
+    "sha256": "1952e24c15845f300fea2416024433aaf783c74fcd195387cfdaf3c405e6b589"
+   },
+   "year_coverage_panel.csv": {
+    "rows": 12,
+    "bytes": 577,
+    "sha256": "506915ec7c4f0f09030e3be2b0e9511df5ffc5bfe068f2ccdf29a6c03ac68d9a"
+   },
+   "dimension_coverage_panel.csv": {
+    "rows": 11,
+    "bytes": 626,
+    "sha256": "3a247bb794883551b3988d25033cdcb68a3db3cdfb70ab016a878fffad9b2768"
+   },
+   "bounds_panel.csv": {
+    "rows": 236,
+    "bytes": 33668,
+    "sha256": "4162f4fcb4b3373078997ba687a8697c3c678767ea7d6e170f1d695f959ff69b"
+   }
+  },
+  "input_count": 116,
+  "input_bytes_total": 375484,
+  "raw_checks": {
+   "total_59923": true,
+   "known_52329": true,
+   "missing_7594": true,
+   "known_plus_missing": true,
+   "bins_sum_52329": true,
+   "annual_known_sum_52329": true,
+   "annual_missing_nonneg": true,
+   "event_sum_59843": true,
+   "event_known_sum_52076": true,
+   "industry_sum_59016": true,
+   "industry_known_sum_51406": true,
+   "occupation_sum_59694": true,
+   "occupation_known_sum_51794": true,
+   "source_sum_59923": true,
+   "source_known_sum_52277": true,
+   "bounds_rows_236": true,
+   "year_coverage_12": true,
+   "dimension_coverage_11": true,
+   "time_dist_matches_counts": true,
+   "year_2023_queries_return_12": true,
+   "time_2023_empty": true
+  }
+ },
+ "overall": {
+  "total": 59923,
+  "time_known": 52329,
+  "time_missing": 7594,
+  "known_pct": 87.33,
+  "missing_pct": 12.67,
+  "bins": [
+   {
+    "id": "I1X",
+    "short": "00:00-03:59",
+    "label": "12:00 midnight - 3:59 a.m.",
+    "n": 3491,
+    "pct_known": 6.67,
+    "ci95_wilson": [
+     6.46,
+     6.89
+    ],
+    "pct_all_lower": 5.83,
+    "pct_all_upper": 18.5
+   },
+   {
+    "id": "I2X",
+    "short": "04:00-07:59",
+    "label": "4:00 a.m. - 7:59 a.m.",
+    "n": 6069,
+    "pct_known": 11.6,
+    "ci95_wilson": [
+     11.33,
+     11.87
+    ],
+    "pct_all_lower": 10.13,
+    "pct_all_upper": 22.8
+   },
+   {
+    "id": "I3X",
+    "short": "08:00-11:59",
+    "label": "8:00 a.m. - 11:59 a.m.",
+    "n": 14728,
+    "pct_known": 28.15,
+    "ci95_wilson": [
+     27.76,
+     28.53
+    ],
+    "pct_all_lower": 24.58,
+    "pct_all_upper": 37.25
+   },
+   {
+    "id": "I4X",
+    "short": "12:00-15:59",
+    "label": "12:00 noon - 3:59 p.m.",
+    "n": 14969,
+    "pct_known": 28.61,
+    "ci95_wilson": [
+     28.22,
+     28.99
+    ],
+    "pct_all_lower": 24.98,
+    "pct_all_upper": 37.65
+   },
+   {
+    "id": "I5X",
+    "short": "16:00-19:59",
+    "label": "4:00 p.m. - 7:59 p.m.",
+    "n": 8565,
+    "pct_known": 16.37,
+    "ci95_wilson": [
+     16.05,
+     16.69
+    ],
+    "pct_all_lower": 14.29,
+    "pct_all_upper": 26.97
+   },
+   {
+    "id": "I6X",
+    "short": "20:00-23:59",
+    "label": "8:00 p.m. - 11:59 p.m.",
+    "n": 4507,
+    "pct_known": 8.61,
+    "ci95_wilson": [
+     8.38,
+     8.86
+    ],
+    "pct_all_lower": 7.52,
+    "pct_all_upper": 20.19
+   }
+  ],
+  "windows": {
+   "night_0000_0759": {
+    "n": 9560,
+    "pct_known": 18.27,
+    "ci95_wilson": [
+     17.94,
+     18.6
+    ],
+    "pct_all_lower": 15.95,
+    "pct_all_upper": 28.63
+   },
+   "daytime_0800_1559": {
+    "n": 29697,
+    "pct_known": 56.75,
+    "ci95_wilson": [
+     56.33,
+     57.17
+    ],
+    "pct_all_lower": 49.56,
+    "pct_all_upper": 62.23
+   },
+   "evening_1600_2359": {
+    "n": 13072,
+    "pct_known": 24.98,
+    "ci95_wilson": [
+     24.61,
+     25.35
+    ],
+    "pct_all_lower": 21.81,
+    "pct_all_upper": 34.49
+   },
+   "late_evening_2000_2359": {
+    "n": 4507,
+    "pct_known": 8.61,
+    "ci95_wilson": [
+     8.38,
+     8.86
+    ],
+    "pct_all_lower": 7.52,
+    "pct_all_upper": 20.19
+   }
+  }
+ },
+ "heterogeneity": {
+  "event": {
+   "n_known": 52076,
+   "groups": 7,
+   "test": {
+    "chi2": 3973.157,
+    "df": 30,
+    "p": 0.0,
+    "n": 52076,
+    "cramers_v": 0.1235,
+    "min_expected": 2.103,
+    "cells_expected_lt5": 3
+   },
+   "top_standardized_residuals": [
+    {
+     "code": "1XXXXX",
+     "label": "Violence and other injuries by persons or animals",
+     "bin": "I6X",
+     "observed": 1331,
+     "expected": 665.32,
+     "std_residual": 25.81
+    },
+    {
+     "code": "2XXXXX",
+     "label": "Transportation incidents",
+     "bin": "I2X",
+     "observed": 3685,
+     "expected": 2647.15,
+     "std_residual": 20.17
+    },
+    {
+     "code": "1XXXXX",
+     "label": "Violence and other injuries by persons or animals",
+     "bin": "I1X",
+     "observed": 912,
+     "expected": 509.33,
+     "std_residual": 17.84
+    },
+    {
+     "code": "4XXXXX",
+     "label": "Falls, slips, trips",
+     "bin": "I3X",
+     "observed": 3028,
+     "expected": 2225.26,
+     "std_residual": 17.02
+    },
+    {
+     "code": "4XXXXX",
+     "label": "Falls, slips, trips",
+     "bin": "I1X",
+     "observed": 152,
+     "expected": 518.33,
+     "std_residual": -16.09
+    },
+    {
+     "code": "4XXXXX",
+     "label": "Falls, slips, trips",
+     "bin": "I6X",
+     "observed": 285,
+     "expected": 677.08,
+     "std_residual": -15.07
+    },
+    {
+     "code": "4XXXXX",
+     "label": "Falls, slips, trips",
+     "bin": "I2X",
+     "observed": 500,
+     "expected": 911.7,
+     "std_residual": -13.64
+    },
+    {
+     "code": "6XXXXX",
+     "label": "Contact with objects and equipment",
+     "bin": "I1X",
+     "observed": 206,
+     "expected": 505.13,
+     "std_residual": -13.31
+    },
+    {
+     "code": "1XXXXX",
+     "label": "Violence and other injuries by persons or animals",
+     "bin": "I4X",
+     "observed": 1625,
+     "expected": 2224.86,
+     "std_residual": -12.72
+    },
+    {
+     "code": "1XXXXX",
+     "label": "Violence and other injuries by persons or animals",
+     "bin": "I3X",
+     "observed": 1629,
+     "expected": 2186.61,
+     "std_residual": -11.92
+    }
+   ]
+  },
+  "industry": {
+   "n_known": 51406,
+   "groups": 20,
+   "test": {
+    "chi2": 5588.347,
+    "df": 95,
+    "p": 0.0,
+    "n": 51406,
+    "cramers_v": 0.1475,
+    "min_expected": 0.526,
+    "cells_expected_lt5": 6
+   },
+   "top_standardized_residuals": [
+    {
+     "code": "SP2TRW",
+     "label": "Transportation and warehousing",
+     "bin": "I1X",
+     "observed": 1285,
+     "expected": 638.06,
+     "std_residual": 25.61
+    },
+    {
+     "code": "SP2AFS",
+     "label": "Accommodation and food services",
+     "bin": "I6X",
+     "observed": 407,
+     "expected": 139.43,
+     "std_residual": 22.66
+    },
+    {
+     "code": "SP2AFS",
+     "label": "Accommodation and food services",
+     "bin": "I1X",
+     "observed": 305,
+     "expected": 108.65,
+     "std_residual": 18.84
+    },
+    {
+     "code": "GP2CON",
+     "label": "Construction",
+     "bin": "I6X",
+     "observed": 317,
+     "expected": 863.22,
+     "std_residual": -18.59
+    },
+    {
+     "code": "SP2TRW",
+     "label": "Transportation and warehousing",
+     "bin": "I2X",
+     "observed": 1734,
+     "expected": 1125.99,
+     "std_residual": 18.12
+    },
+    {
+     "code": "GP2CON",
+     "label": "Construction",
+     "bin": "I1X",
+     "observed": 216,
+     "expected": 672.7,
+     "std_residual": -17.61
+    },
+    {
+     "code": "GP2CON",
+     "label": "Construction",
+     "bin": "I3X",
+     "observed": 3724,
+     "expected": 2901.02,
+     "std_residual": 15.28
+    },
+    {
+     "code": "SP2RET",
+     "label": "Retail trade",
+     "bin": "I6X",
+     "observed": 464,
+     "expected": 243.43,
+     "std_residual": 14.14
+    },
+    {
+     "code": "SP2TRW",
+     "label": "Transportation and warehousing",
+     "bin": "I4X",
+     "observed": 2105,
+     "expected": 2791.29,
+     "std_residual": -12.99
+    },
+    {
+     "code": "GP2AFH",
+     "label": "Agriculture, forestry, fishing and hunting",
+     "bin": "I1X",
+     "observed": 117,
+     "expected": 355.87,
+     "std_residual": -12.66
+    }
+   ]
+  },
+  "occupation": {
+   "n_known": 51794,
+   "groups": 23,
+   "test": {
+    "chi2": 5539.857,
+    "df": 110,
+    "p": 0.0,
+    "n": 51794,
+    "cramers_v": 0.1463,
+    "min_expected": 3.608,
+    "cells_expected_lt5": 3
+   },
+   "top_standardized_residuals": [
+    {
+     "code": "33XXXX",
+     "label": "Protective service",
+     "bin": "I1X",
+     "observed": 487,
+     "expected": 184.68,
+     "std_residual": 22.25
+    },
+    {
+     "code": "53XXXX",
+     "label": "Transportation and material moving",
+     "bin": "I1X",
+     "observed": 1648,
+     "expected": 1007.18,
+     "std_residual": 20.19
+    },
+    {
+     "code": "53XXXX",
+     "label": "Transportation and material moving",
+     "bin": "I2X",
+     "observed": 2606,
+     "expected": 1768.35,
+     "std_residual": 19.92
+    },
+    {
+     "code": "33XXXX",
+     "label": "Protective service",
+     "bin": "I6X",
+     "observed": 520,
+     "expected": 240.39,
+     "std_residual": 18.03
+    },
+    {
+     "code": "47XXXX",
+     "label": "Construction and extraction",
+     "bin": "I6X",
+     "observed": 334,
+     "expected": 844.74,
+     "std_residual": -17.57
+    },
+    {
+     "code": "47XXXX",
+     "label": "Construction and extraction",
+     "bin": "I1X",
+     "observed": 249,
+     "expected": 648.98,
+     "std_residual": -15.7
+    },
+    {
+     "code": "47XXXX",
+     "label": "Construction and extraction",
+     "bin": "I3X",
+     "observed": 3571,
+     "expected": 2798.54,
+     "std_residual": 14.6
+    },
+    {
+     "code": "41XXXX",
+     "label": "Sales and related",
+     "bin": "I6X",
+     "observed": 406,
+     "expected": 200.34,
+     "std_residual": 14.53
+    },
+    {
+     "code": "35XXXX",
+     "label": "Food preparation and serving related",
+     "bin": "I6X",
+     "observed": 180,
+     "expected": 64.82,
+     "std_residual": 14.31
+    },
+    {
+     "code": "33XXXX",
+     "label": "Protective service",
+     "bin": "I3X",
+     "observed": 408,
+     "expected": 796.39,
+     "std_residual": -13.76
+    }
+   ]
+  },
+  "source": {
+   "n_known": 52277,
+   "groups": 9,
+   "test": {
+    "chi2": 3005.808,
+    "df": 40,
+    "p": 0.0,
+    "n": 52277,
+    "cramers_v": 0.1072,
+    "min_expected": 54.963,
+    "cells_expected_lt5": 0
+   },
+   "top_standardized_residuals": [
+    {
+     "code": "5XXXXX",
+     "label": "Persons, plants, animals, and minerals",
+     "bin": "I6X",
+     "observed": 1411,
+     "expected": 842.31,
+     "std_residual": 19.59
+    },
+    {
+     "code": "8XXXXX",
+     "label": "Vehicles",
+     "bin": "I2X",
+     "observed": 3813,
+     "expected": 2828.47,
+     "std_residual": 18.51
+    },
+    {
+     "code": "6XXXXX",
+     "label": "Structures and surfaces",
+     "bin": "I3X",
+     "observed": 2169,
+     "expected": 1666.15,
+     "std_residual": 12.32
+    },
+    {
+     "code": "6XXXXX",
+     "label": "Structures and surfaces",
+     "bin": "I1X",
+     "observed": 163,
+     "expected": 392.1,
+     "std_residual": -11.57
+    },
+    {
+     "code": "5XXXXX",
+     "label": "Persons, plants, animals, and minerals",
+     "bin": "I1X",
+     "observed": 930,
+     "expected": 650.21,
+     "std_residual": 10.97
+    },
+    {
+     "code": "6XXXXX",
+     "label": "Structures and surfaces",
+     "bin": "I2X",
+     "observed": 416,
+     "expected": 685.44,
+     "std_residual": -10.29
+    },
+    {
+     "code": "7XXXXX",
+     "label": "Tools, instruments, and equipment",
+     "bin": "I1X",
+     "observed": 12,
+     "expected": 125.77,
+     "std_residual": -10.14
+    },
+    {
+     "code": "7XXXXX",
+     "label": "Tools, instruments, and equipment",
+     "bin": "I2X",
+     "observed": 70,
+     "expected": 219.87,
+     "std_residual": -10.11
+    },
+    {
+     "code": "6XXXXX",
+     "label": "Structures and surfaces",
+     "bin": "I6X",
+     "observed": 281,
+     "expected": 507.95,
+     "std_residual": -10.07
+    },
+    {
+     "code": "7XXXXX",
+     "label": "Tools, instruments, and equipment",
+     "bin": "I3X",
+     "observed": 760,
+     "expected": 534.44,
+     "std_residual": 9.76
+    }
+   ]
+  }
+ },
+ "missingness": {
+  "annual_trend": {
+   "slope": 0.5765,
+   "se": 0.0624,
+   "t": 9.235,
+   "p": 3.28116e-06,
+   "ci95": [
+    0.4374,
+    0.7156
+   ],
+   "n": 12,
+   "r2": 0.895
+  },
+  "year_test_known_vs_missing": {
+   "chi2": 235.711,
+   "df": 11,
+   "p": 2.72273e-44,
+   "n": 59923,
+   "cramers_v": 0.0627,
+   "min_expected": 581.054,
+   "cells_expected_lt5": 0
+  },
+  "period_2011_2019": {
+   "total": 44483,
+   "time_known": 39231,
+   "time_missing": 5252,
+   "missing_pct": 11.81,
+   "missing_ci95": [
+    11.51,
+    12.11
+   ]
+  },
+  "period_2020_2022": {
+   "total": 15440,
+   "time_known": 13098,
+   "time_missing": 2342,
+   "missing_pct": 15.17,
+   "missing_ci95": [
+    14.61,
+    15.74
+   ]
+  },
+  "period_diff_2020_2022_minus_2011_2019": {
+   "p1": 15.17,
+   "p2": 11.81,
+   "diff_pp": 3.36,
+   "se_pp": 0.33,
+   "ci95": [
+    2.72,
+    4.0
+   ],
+   "z": 10.289,
+   "p": 7.90274e-25
+  },
+  "period_test_known_vs_missing": {
+   "chi2": 117.037,
+   "df": 1,
+   "p": 2.81758e-27,
+   "n": 59923,
+   "cramers_v": 0.0442,
+   "min_expected": 1956.7,
+   "cells_expected_lt5": 0
+  },
+  "by_dimension": {
+   "event": {
+    "test_known_vs_missing": {
+     "chi2": 4090.588,
+     "df": 6,
+     "p": 0.0,
+     "n": 59843,
+     "cramers_v": 0.2614,
+     "min_expected": 18.3,
+     "cells_expected_lt5": 0
+    },
+    "n_total": 59843,
+    "n_known": 52076,
+    "n_missing": 7767,
+    "missing_pct": 12.98,
+    "min_missing_total100": {
+     "code": "2XXXXX",
+     "label": "Transportation incidents",
+     "total": 23951,
+     "time_known": 22903,
+     "time_missing": 1048,
+     "missing_pct": 4.38,
+     "known_pct": 95.62
+    },
+    "max_missing_total100": {
+     "code": "7XXXXX",
+     "label": "Overexertion and bodily reaction",
+     "total": 141,
+     "time_known": 32,
+     "time_missing": 109,
+     "missing_pct": 77.3,
+     "known_pct": 22.7
+    },
+    "max_minus_min_pp": 72.92,
+    "max_over_min_ratio": 17.65,
+    "top5_missing_total100": [
+     {
+      "code": "7XXXXX",
+      "label": "Overexertion and bodily reaction",
+      "total": 141,
+      "time_known": 32,
+      "time_missing": 109,
+      "missing_pct": 77.3,
+      "known_pct": 22.7
+     },
+     {
+      "code": "5XXXXX",
+      "label": "Exposure to harmful substances or environments",
+      "total": 6529,
+      "time_known": 4626,
+      "time_missing": 1903,
+      "missing_pct": 29.15,
+      "known_pct": 70.85
+     },
+     {
+      "code": "1XXXXX",
+      "label": "Violence and other injuries by persons or animals",
+      "total": 9492,
+      "time_known": 7751,
+      "time_missing": 1741,
+      "missing_pct": 18.34,
+      "known_pct": 81.66
+     },
+     {
+      "code": "4XXXXX",
+      "label": "Falls, slips, trips",
+      "total": 9654,
+      "time_known": 7888,
+      "time_missing": 1766,
+      "missing_pct": 18.29,
+      "known_pct": 81.71
+     },
+     {
+      "code": "3XXXXX",
+      "label": "Fires and explosions",
+      "total": 1352,
+      "time_known": 1189,
+      "time_missing": 163,
+      "missing_pct": 12.06,
+      "known_pct": 87.94
+     }
+    ],
+    "bottom5_missing_total100": [
+     {
+      "code": "2XXXXX",
+      "label": "Transportation incidents",
+      "total": 23951,
+      "time_known": 22903,
+      "time_missing": 1048,
+      "missing_pct": 4.38,
+      "known_pct": 95.62
+     },
+     {
+      "code": "6XXXXX",
+      "label": "Contact with objects and equipment",
+      "total": 8724,
+      "time_known": 7687,
+      "time_missing": 1037,
+      "missing_pct": 11.89,
+      "known_pct": 88.11
+     },
+     {
+      "code": "3XXXXX",
+      "label": "Fires and explosions",
+      "total": 1352,
+      "time_known": 1189,
+      "time_missing": 163,
+      "missing_pct": 12.06,
+      "known_pct": 87.94
+     },
+     {
+      "code": "4XXXXX",
+      "label": "Falls, slips, trips",
+      "total": 9654,
+      "time_known": 7888,
+      "time_missing": 1766,
+      "missing_pct": 18.29,
+      "known_pct": 81.71
+     },
+     {
+      "code": "1XXXXX",
+      "label": "Violence and other injuries by persons or animals",
+      "total": 9492,
+      "time_known": 7751,
+      "time_missing": 1741,
+      "missing_pct": 18.34,
+      "known_pct": 81.66
+     }
+    ],
+    "small_groups_total_lt100": [],
+    "spearman_missing_vs_daytime": {
+     "rho": 0.3929,
+     "p": 0.383317,
+     "n": 7
+    },
+    "groups_detail": [
+     {
+      "code": "1XXXXX",
+      "label": "Violence and other injuries by persons or animals",
+      "total": 9492,
+      "time_known": 7751,
+      "time_missing": 1741,
+      "missing_pct": 18.34,
+      "known_pct": 81.66
+     },
+     {
+      "code": "2XXXXX",
+      "label": "Transportation incidents",
+      "total": 23951,
+      "time_known": 22903,
+      "time_missing": 1048,
+      "missing_pct": 4.38,
+      "known_pct": 95.62
+     },
+     {
+      "code": "3XXXXX",
+      "label": "Fires and explosions",
+      "total": 1352,
+      "time_known": 1189,
+      "time_missing": 163,
+      "missing_pct": 12.06,
+      "known_pct": 87.94
+     },
+     {
+      "code": "4XXXXX",
+      "label": "Falls, slips, trips",
+      "total": 9654,
+      "time_known": 7888,
+      "time_missing": 1766,
+      "missing_pct": 18.29,
+      "known_pct": 81.71
+     },
+     {
+      "code": "5XXXXX",
+      "label": "Exposure to harmful substances or environments",
+      "total": 6529,
+      "time_known": 4626,
+      "time_missing": 1903,
+      "missing_pct": 29.15,
+      "known_pct": 70.85
+     },
+     {
+      "code": "6XXXXX",
+      "label": "Contact with objects and equipment",
+      "total": 8724,
+      "time_known": 7687,
+      "time_missing": 1037,
+      "missing_pct": 11.89,
+      "known_pct": 88.11
+     },
+     {
+      "code": "7XXXXX",
+      "label": "Overexertion and bodily reaction",
+      "total": 141,
+      "time_known": 32,
+      "time_missing": 109,
+      "missing_pct": 77.3,
+      "known_pct": 22.7
+     }
+    ]
+   },
+   "industry": {
+    "test_known_vs_missing": {
+     "chi2": 796.077,
+     "df": 19,
+     "p": 1.46602e-156,
+     "n": 59016,
+     "cramers_v": 0.1161,
+     "min_expected": 1.934,
+     "cells_expected_lt5": 1
+    },
+    "n_total": 59016,
+    "n_known": 51406,
+    "n_missing": 7610,
+    "missing_pct": 12.89,
+    "min_missing_total100": {
+     "code": "SP2TRW",
+     "label": "Transportation and warehousing",
+     "total": 10526,
+     "time_known": 9707,
+     "time_missing": 819,
+     "missing_pct": 7.78,
+     "known_pct": 92.22
+    },
+    "max_missing_total100": {
+     "code": "SP2FIN",
+     "label": "Finance and insurance",
+     "total": 290,
+     "time_known": 213,
+     "time_missing": 77,
+     "missing_pct": 26.55,
+     "known_pct": 73.45
+    },
+    "max_minus_min_pp": 18.77,
+    "max_over_min_ratio": 3.41,
+    "top5_missing_total100": [
+     {
+      "code": "SP2FIN",
+      "label": "Finance and insurance",
+      "total": 290,
+      "time_known": 213,
+      "time_missing": 77,
+      "missing_pct": 26.55,
+      "known_pct": 73.45
+     },
+     {
+      "code": "SP2RRL",
+      "label": "Real estate and rental and leasing",
+      "total": 915,
+      "time_known": 729,
+      "time_missing": 186,
+      "missing_pct": 20.33,
+      "known_pct": 79.67
+     },
+     {
+      "code": "SP2HSA",
+      "label": "Health care and social assistance",
+      "total": 1662,
+      "time_known": 1325,
+      "time_missing": 337,
+      "missing_pct": 20.28,
+      "known_pct": 79.72
+     },
+     {
+      "code": "SP2OTS",
+      "label": "Other services",
+      "total": 2450,
+      "time_known": 1979,
+      "time_missing": 471,
+      "missing_pct": 19.22,
+      "known_pct": 80.78
+     },
+     {
+      "code": "SP2EDS",
+      "label": "Educational services",
+      "total": 941,
+      "time_known": 762,
+      "time_missing": 179,
+      "missing_pct": 19.02,
+      "known_pct": 80.98
+     }
+    ],
+    "bottom5_missing_total100": [
+     {
+      "code": "SP2TRW",
+      "label": "Transportation and warehousing",
+      "total": 10526,
+      "time_known": 9707,
+      "time_missing": 819,
+      "missing_pct": 7.78,
+      "known_pct": 92.22
+     },
+     {
+      "code": "GP2MIN",
+      "label": "Mining",
+      "total": 1539,
+      "time_known": 1418,
+      "time_missing": 121,
+      "missing_pct": 7.86,
+      "known_pct": 92.14
+     },
+     {
+      "code": "SP2WHT",
+      "label": "Wholesale trade",
+      "total": 2199,
+      "time_known": 1993,
+      "time_missing": 206,
+      "missing_pct": 9.37,
+      "known_pct": 90.63
+     },
+     {
+      "code": "SP2PAD",
+      "label": "Public administration",
+      "total": 2526,
+      "time_known": 2249,
+      "time_missing": 277,
+      "missing_pct": 10.97,
+      "known_pct": 89.03
+     },
+     {
+      "code": "SP2ADW",
+      "label": "Administrative and waste services",
+      "total": 5285,
+      "time_known": 4690,
+      "time_missing": 595,
+      "missing_pct": 11.26,
+      "known_pct": 88.74
+     }
+    ],
+    "small_groups_total_lt100": [
+     {
+      "code": "SP2MCE",
+      "label": "Management of companies and enterprises",
+      "total": 15,
+      "time_known": 8,
+      "time_missing": 7,
+      "missing_pct": 46.67,
+      "known_pct": 53.33
+     }
+    ],
+    "spearman_missing_vs_daytime": {
+     "rho": 0.3649,
+     "p": 0.124497,
+     "n": 19
+    },
+    "groups_detail": [
+     {
+      "code": "GP2AFH",
+      "label": "Agriculture, forestry, fishing and hunting",
+      "total": 6467,
+      "time_known": 5414,
+      "time_missing": 1053,
+      "missing_pct": 16.28,
+      "known_pct": 83.72
+     },
+     {
+      "code": "GP2MIN",
+      "label": "Mining",
+      "total": 1539,
+      "time_known": 1418,
+      "time_missing": 121,
+      "missing_pct": 7.86,
+      "known_pct": 92.14
+     },
+     {
+      "code": "GP2CON",
+      "label": "Construction",
+      "total": 11732,
+      "time_known": 10234,
+      "time_missing": 1498,
+      "missing_pct": 12.77,
+      "known_pct": 87.23
+     },
+     {
+      "code": "GP2MFG",
+      "label": "Manufacturing",
+      "total": 4104,
+      "time_known": 3630,
+      "time_missing": 474,
+      "missing_pct": 11.55,
+      "known_pct": 88.45
+     },
+     {
+      "code": "SP2UTL",
+      "label": "Utilities",
+      "total": 509,
+      "time_known": 420,
+      "time_missing": 89,
+      "missing_pct": 17.49,
+      "known_pct": 82.51
+     },
+     {
+      "code": "SP2WHT",
+      "label": "Wholesale trade",
+      "total": 2199,
+      "time_known": 1993,
+      "time_missing": 206,
+      "missing_pct": 9.37,
+      "known_pct": 90.63
+     },
+     {
+      "code": "SP2RET",
+      "label": "Retail trade",
+      "total": 3324,
+      "time_known": 2886,
+      "time_missing": 438,
+      "missing_pct": 13.18,
+      "known_pct": 86.82
+     },
+     {
+      "code": "SP2TRW",
+      "label": "Transportation and warehousing",
+      "total": 10526,
+      "time_known": 9707,
+      "time_missing": 819,
+      "missing_pct": 7.78,
+      "known_pct": 92.22
+     },
+     {
+      "code": "SP2INF",
+      "label": "Information",
+      "total": 495,
+      "time_known": 421,
+      "time_missing": 74,
+      "missing_pct": 14.95,
+      "known_pct": 85.05
+     },
+     {
+      "code": "SP2FIN",
+      "label": "Finance and insurance",
+      "total": 290,
+      "time_known": 213,
+      "time_missing": 77,
+      "missing_pct": 26.55,
+      "known_pct": 73.45
+     },
+     {
+      "code": "SP2RRL",
+      "label": "Real estate and rental and leasing",
+      "total": 915,
+      "time_known": 729,
+      "time_missing": 186,
+      "missing_pct": 20.33,
+      "known_pct": 79.67
+     },
+     {
+      "code": "SP2PST",
+      "label": "Professional and technical services",
+      "total": 960,
+      "time_known": 796,
+      "time_missing": 164,
+      "missing_pct": 17.08,
+      "known_pct": 82.92
+     },
+     {
+      "code": "SP2MCE",
+      "label": "Management of companies and enterprises",
+      "total": 15,
+      "time_known": 8,
+      "time_missing": 7,
+      "missing_pct": 46.67,
+      "known_pct": 53.33
+     },
+     {
+      "code": "SP2ADW",
+      "label": "Administrative and waste services",
+      "total": 5285,
+      "time_known": 4690,
+      "time_missing": 595,
+      "missing_pct": 11.26,
+      "known_pct": 88.74
+     },
+     {
+      "code": "SP2EDS",
+      "label": "Educational services",
+      "total": 941,
+      "time_known": 762,
+      "time_missing": 179,
+      "missing_pct": 19.02,
+      "known_pct": 80.98
+     },
+     {
+      "code": "SP2HSA",
+      "label": "Health care and social assistance",
+      "total": 1662,
+      "time_known": 1325,
+      "time_missing": 337,
+      "missing_pct": 20.28,
+      "known_pct": 79.72
+     },
+     {
+      "code": "SP2AER",
+      "label": "Arts, entertainment, and recreation",
+      "total": 1069,
+      "time_known": 879,
+      "time_missing": 190,
+      "missing_pct": 17.77,
+      "known_pct": 82.23
+     },
+     {
+      "code": "SP2AFS",
+      "label": "Accommodation and food services",
+      "total": 2008,
+      "time_known": 1653,
+      "time_missing": 355,
+      "missing_pct": 17.68,
+      "known_pct": 82.32
+     },
+     {
+      "code": "SP2OTS",
+      "label": "Other services",
+      "total": 2450,
+      "time_known": 1979,
+      "time_missing": 471,
+      "missing_pct": 19.22,
+      "known_pct": 80.78
+     },
+     {
+      "code": "SP2PAD",
+      "label": "Public administration",
+      "total": 2526,
+      "time_known": 2249,
+      "time_missing": 277,
+      "missing_pct": 10.97,
+      "known_pct": 89.03
+     }
+    ]
+   },
+   "occupation": {
+    "test_known_vs_missing": {
+     "chi2": 1891.042,
+     "df": 22,
+     "p": 0.0,
+     "n": 59694,
+     "cramers_v": 0.178,
+     "min_expected": 17.072,
+     "cells_expected_lt5": 0
+    },
+    "n_total": 59694,
+    "n_known": 51794,
+    "n_missing": 7900,
+    "missing_pct": 13.23,
+    "min_missing_total100": {
+     "code": "53XXXX",
+     "label": "Transportation and material moving",
+     "total": 16562,
+     "time_known": 15352,
+     "time_missing": 1210,
+     "missing_pct": 7.31,
+     "known_pct": 92.69
+    },
+    "max_missing_total100": {
+     "code": "15XXXX",
+     "label": "Computer and mathematical",
+     "total": 129,
+     "time_known": 55,
+     "time_missing": 74,
+     "missing_pct": 57.36,
+     "known_pct": 42.64
+    },
+    "max_minus_min_pp": 50.05,
+    "max_over_min_ratio": 7.85,
+    "top5_missing_total100": [
+     {
+      "code": "15XXXX",
+      "label": "Computer and mathematical",
+      "total": 129,
+      "time_known": 55,
+      "time_missing": 74,
+      "missing_pct": 57.36,
+      "known_pct": 42.64
+     },
+     {
+      "code": "23XXXX",
+      "label": "Legal",
+      "total": 134,
+      "time_known": 67,
+      "time_missing": 67,
+      "missing_pct": 50.0,
+      "known_pct": 50.0
+     },
+     {
+      "code": "19XXXX",
+      "label": "Life, physical, and social science",
+      "total": 206,
+      "time_known": 112,
+      "time_missing": 94,
+      "missing_pct": 45.63,
+      "known_pct": 54.37
+     },
+     {
+      "code": "31XXXX",
+      "label": "Healthcare support",
+      "total": 332,
+      "time_known": 212,
+      "time_missing": 120,
+      "missing_pct": 36.14,
+      "known_pct": 63.86
+     },
+     {
+      "code": "25XXXX",
+      "label": "Education, training, and library",
+      "total": 298,
+      "time_known": 206,
+      "time_missing": 92,
+      "missing_pct": 30.87,
+      "known_pct": 69.13
+     }
+    ],
+    "bottom5_missing_total100": [
+     {
+      "code": "53XXXX",
+      "label": "Transportation and material moving",
+      "total": 16562,
+      "time_known": 15352,
+      "time_missing": 1210,
+      "missing_pct": 7.31,
+      "known_pct": 92.69
+     },
+     {
+      "code": "33XXXX",
+      "label": "Protective service",
+      "total": 3102,
+      "time_known": 2815,
+      "time_missing": 287,
+      "missing_pct": 9.25,
+      "known_pct": 90.75
+     },
+     {
+      "code": "47XXXX",
+      "label": "Construction and extraction",
+      "total": 11326,
+      "time_known": 9892,
+      "time_missing": 1434,
+      "missing_pct": 12.66,
+      "known_pct": 87.34
+     },
+     {
+      "code": "37XXXX",
+      "label": "Building and grounds cleaning and maintenance",
+      "total": 3667,
+      "time_known": 3179,
+      "time_missing": 488,
+      "missing_pct": 13.31,
+      "known_pct": 86.69
+     },
+     {
+      "code": "45XXXX",
+      "label": "Farming, fishing, and forestry",
+      "total": 3108,
+      "time_known": 2689,
+      "time_missing": 419,
+      "missing_pct": 13.48,
+      "known_pct": 86.52
+     }
+    ],
+    "small_groups_total_lt100": [],
+    "spearman_missing_vs_daytime": {
+     "rho": 0.2806,
+     "p": 0.19461,
+     "n": 23
+    },
+    "groups_detail": [
+     {
+      "code": "11XXXX",
+      "label": "Management",
+      "total": 4705,
+      "time_known": 3789,
+      "time_missing": 916,
+      "missing_pct": 19.47,
+      "known_pct": 80.53
+     },
+     {
+      "code": "13XXXX",
+      "label": "Business and financial operations",
+      "total": 337,
+      "time_known": 250,
+      "time_missing": 87,
+      "missing_pct": 25.82,
+      "known_pct": 74.18
+     },
+     {
+      "code": "15XXXX",
+      "label": "Computer and mathematical",
+      "total": 129,
+      "time_known": 55,
+      "time_missing": 74,
+      "missing_pct": 57.36,
+      "known_pct": 42.64
+     },
+     {
+      "code": "17XXXX",
+      "label": "Architecture and engineering",
+      "total": 420,
+      "time_known": 342,
+      "time_missing": 78,
+      "missing_pct": 18.57,
+      "known_pct": 81.43
+     },
+     {
+      "code": "19XXXX",
+      "label": "Life, physical, and social science",
+      "total": 206,
+      "time_known": 112,
+      "time_missing": 94,
+      "missing_pct": 45.63,
+      "known_pct": 54.37
+     },
+     {
+      "code": "21XXXX",
+      "label": "Community and social services",
+      "total": 346,
+      "time_known": 246,
+      "time_missing": 100,
+      "missing_pct": 28.9,
+      "known_pct": 71.1
+     },
+     {
+      "code": "23XXXX",
+      "label": "Legal",
+      "total": 134,
+      "time_known": 67,
+      "time_missing": 67,
+      "missing_pct": 50.0,
+      "known_pct": 50.0
+     },
+     {
+      "code": "25XXXX",
+      "label": "Education, training, and library",
+      "total": 298,
+      "time_known": 206,
+      "time_missing": 92,
+      "missing_pct": 30.87,
+      "known_pct": 69.13
+     },
+     {
+      "code": "27XXXX",
+      "label": "Arts, design, entertainment, sports, and media",
+      "total": 611,
+      "time_known": 479,
+      "time_missing": 132,
+      "missing_pct": 21.6,
+      "known_pct": 78.4
+     },
+     {
+      "code": "29XXXX",
+      "label": "Healthcare practitioners and technical",
+      "total": 701,
+      "time_known": 545,
+      "time_missing": 156,
+      "missing_pct": 22.25,
+      "known_pct": 77.75
+     },
+     {
+      "code": "31XXXX",
+      "label": "Healthcare support",
+      "total": 332,
+      "time_known": 212,
+      "time_missing": 120,
+      "missing_pct": 36.14,
+      "known_pct": 63.86
+     },
+     {
+      "code": "33XXXX",
+      "label": "Protective service",
+      "total": 3102,
+      "time_known": 2815,
+      "time_missing": 287,
+      "missing_pct": 9.25,
+      "known_pct": 90.75
+     },
+     {
+      "code": "35XXXX",
+      "label": "Food preparation and serving related",
+      "total": 969,
+      "time_known": 759,
+      "time_missing": 210,
+      "missing_pct": 21.67,
+      "known_pct": 78.33
+     },
+     {
+      "code": "37XXXX",
+      "label": "Building and grounds cleaning and maintenance",
+      "total": 3667,
+      "time_known": 3179,
+      "time_missing": 488,
+      "missing_pct": 13.31,
+      "known_pct": 86.69
+     },
+     {
+      "code": "39XXXX",
+      "label": "Personal care and service",
+      "total": 729,
+      "time_known": 565,
+      "time_missing": 164,
+      "missing_pct": 22.5,
+      "known_pct": 77.5
+     },
+     {
+      "code": "41XXXX",
+      "label": "Sales and related",
+      "total": 2731,
+      "time_known": 2346,
+      "time_missing": 385,
+      "missing_pct": 14.1,
+      "known_pct": 85.9
+     },
+     {
+      "code": "43XXXX",
+      "label": "Office and administrative support",
+      "total": 1023,
+      "time_known": 870,
+      "time_missing": 153,
+      "missing_pct": 14.96,
+      "known_pct": 85.04
+     },
+     {
+      "code": "45XXXX",
+      "label": "Farming, fishing, and forestry",
+      "total": 3108,
+      "time_known": 2689,
+      "time_missing": 419,
+      "missing_pct": 13.48,
+      "known_pct": 86.52
+     },
+     {
+      "code": "47XXXX",
+      "label": "Construction and extraction",
+      "total": 11326,
+      "time_known": 9892,
+      "time_missing": 1434,
+      "missing_pct": 12.66,
+      "known_pct": 87.34
+     },
+     {
+      "code": "49XXXX",
+      "label": "Installation, maintenance, and repair",
+      "total": 4911,
+      "time_known": 4193,
+      "time_missing": 718,
+      "missing_pct": 14.62,
+      "known_pct": 85.38
+     },
+     {
+      "code": "51XXXX",
+      "label": "Production",
+      "total": 2759,
+      "time_known": 2369,
+      "time_missing": 390,
+      "missing_pct": 14.14,
+      "known_pct": 85.86
+     },
+     {
+      "code": "53XXXX",
+      "label": "Transportation and material moving",
+      "total": 16562,
+      "time_known": 15352,
+      "time_missing": 1210,
+      "missing_pct": 7.31,
+      "known_pct": 92.69
+     },
+     {
+      "code": "55XXXX",
+      "label": "Military specific",
+      "total": 588,
+      "time_known": 462,
+      "time_missing": 126,
+      "missing_pct": 21.43,
+      "known_pct": 78.57
+     }
+    ]
+   },
+   "source": {
+    "test_known_vs_missing": {
+     "chi2": 4309.932,
+     "df": 8,
+     "p": 0.0,
+     "n": 59923,
+     "cramers_v": 0.2682,
+     "min_expected": 125.938,
+     "cells_expected_lt5": 0
+    },
+    "n_total": 59923,
+    "n_known": 52277,
+    "n_missing": 7646,
+    "missing_pct": 12.76,
+    "min_missing_total100": {
+     "code": "8XXXXX",
+     "label": "Vehicles",
+     "total": 25706,
+     "time_known": 24404,
+     "time_missing": 1302,
+     "missing_pct": 5.06,
+     "known_pct": 94.94
+    },
+    "max_missing_total100": {
+     "code": "1XXXXX",
+     "label": "Chemicals and chemical products",
+     "total": 3877,
+     "time_known": 2406,
+     "time_missing": 1471,
+     "missing_pct": 37.94,
+     "known_pct": 62.06
+    },
+    "max_minus_min_pp": 32.88,
+    "max_over_min_ratio": 7.5,
+    "top5_missing_total100": [
+     {
+      "code": "1XXXXX",
+      "label": "Chemicals and chemical products",
+      "total": 3877,
+      "time_known": 2406,
+      "time_missing": 1471,
+      "missing_pct": 37.94,
+      "known_pct": 62.06
+     },
+     {
+      "code": "9XXXXX",
+      "label": "Other sources",
+      "total": 1293,
+      "time_known": 938,
+      "time_missing": 355,
+      "missing_pct": 27.46,
+      "known_pct": 72.54
+     },
+     {
+      "code": "5XXXXX",
+      "label": "Persons, plants, animals, and minerals",
+      "total": 11896,
+      "time_known": 9807,
+      "time_missing": 2089,
+      "missing_pct": 17.56,
+      "known_pct": 82.44
+     },
+     {
+      "code": "6XXXXX",
+      "label": "Structures and surfaces",
+      "total": 7143,
+      "time_known": 5914,
+      "time_missing": 1229,
+      "missing_pct": 17.21,
+      "known_pct": 82.79
+     },
+     {
+      "code": "7XXXXX",
+      "label": "Tools, instruments, and equipment",
+      "total": 2291,
+      "time_known": 1897,
+      "time_missing": 394,
+      "missing_pct": 17.2,
+      "known_pct": 82.8
+     }
+    ],
+    "bottom5_missing_total100": [
+     {
+      "code": "8XXXXX",
+      "label": "Vehicles",
+      "total": 25706,
+      "time_known": 24404,
+      "time_missing": 1302,
+      "missing_pct": 5.06,
+      "known_pct": 94.94
+     },
+     {
+      "code": "3XXXXX",
+      "label": "Machinery",
+      "total": 4373,
+      "time_known": 3964,
+      "time_missing": 409,
+      "missing_pct": 9.35,
+      "known_pct": 90.65
+     },
+     {
+      "code": "4XXXXX",
+      "label": "Parts and materials",
+      "total": 2357,
+      "time_known": 2118,
+      "time_missing": 239,
+      "missing_pct": 10.14,
+      "known_pct": 89.86
+     },
+     {
+      "code": "2XXXXX",
+      "label": "Containers, furniture, and fixtures",
+      "total": 987,
+      "time_known": 829,
+      "time_missing": 158,
+      "missing_pct": 16.01,
+      "known_pct": 83.99
+     },
+     {
+      "code": "7XXXXX",
+      "label": "Tools, instruments, and equipment",
+      "total": 2291,
+      "time_known": 1897,
+      "time_missing": 394,
+      "missing_pct": 17.2,
+      "known_pct": 82.8
+     }
+    ],
+    "small_groups_total_lt100": [],
+    "spearman_missing_vs_daytime": {
+     "rho": -0.2333,
+     "p": 0.545699,
+     "n": 9
+    },
+    "groups_detail": [
+     {
+      "code": "1XXXXX",
+      "label": "Chemicals and chemical products",
+      "total": 3877,
+      "time_known": 2406,
+      "time_missing": 1471,
+      "missing_pct": 37.94,
+      "known_pct": 62.06
+     },
+     {
+      "code": "2XXXXX",
+      "label": "Containers, furniture, and fixtures",
+      "total": 987,
+      "time_known": 829,
+      "time_missing": 158,
+      "missing_pct": 16.01,
+      "known_pct": 83.99
+     },
+     {
+      "code": "3XXXXX",
+      "label": "Machinery",
+      "total": 4373,
+      "time_known": 3964,
+      "time_missing": 409,
+      "missing_pct": 9.35,
+      "known_pct": 90.65
+     },
+     {
+      "code": "4XXXXX",
+      "label": "Parts and materials",
+      "total": 2357,
+      "time_known": 2118,
+      "time_missing": 239,
+      "missing_pct": 10.14,
+      "known_pct": 89.86
+     },
+     {
+      "code": "5XXXXX",
+      "label": "Persons, plants, animals, and minerals",
+      "total": 11896,
+      "time_known": 9807,
+      "time_missing": 2089,
+      "missing_pct": 17.56,
+      "known_pct": 82.44
+     },
+     {
+      "code": "6XXXXX",
+      "label": "Structures and surfaces",
+      "total": 7143,
+      "time_known": 5914,
+      "time_missing": 1229,
+      "missing_pct": 17.21,
+      "known_pct": 82.79
+     },
+     {
+      "code": "7XXXXX",
+      "label": "Tools, instruments, and equipment",
+      "total": 2291,
+      "time_known": 1897,
+      "time_missing": 394,
+      "missing_pct": 17.2,
+      "known_pct": 82.8
+     },
+     {
+      "code": "8XXXXX",
+      "label": "Vehicles",
+      "total": 25706,
+      "time_known": 24404,
+      "time_missing": 1302,
+      "missing_pct": 5.06,
+      "known_pct": 94.94
+     },
+     {
+      "code": "9XXXXX",
+      "label": "Other sources",
+      "total": 1293,
+      "time_known": 938,
+      "time_missing": 355,
+      "missing_pct": 27.46,
+      "known_pct": 72.54
+     }
+    ]
+   }
+  }
+ },
+ "key_bounds": {
+  "construction_daytime": {
+   "dimension": "industry",
+   "code": "GP2CON",
+   "label": "Construction",
+   "window": "daytime_0800_1559",
+   "national_share_pct": 56.75,
+   "total": 11732,
+   "time_known": 10234,
+   "time_missing": 1498,
+   "missing_pct": 12.77,
+   "n_known_window": 7353,
+   "pct_known_window": 71.85,
+   "ci95_wilson": [
+    70.97,
+    72.71
+   ],
+   "pct_all_lower": 62.67,
+   "pct_all_upper": 75.44,
+   "diff_vs_national_pp": 15.1,
+   "extreme_position": "above_robust",
+   "robust_above_national": true,
+   "robust_below_national": false
+  },
+  "falls_daytime": {
+   "dimension": "event",
+   "code": "4XXXXX",
+   "label": "Falls, slips, trips",
+   "window": "daytime_0800_1559",
+   "national_share_pct": 56.75,
+   "total": 9654,
+   "time_known": 7888,
+   "time_missing": 1766,
+   "missing_pct": 18.29,
+   "n_known_window": 5850,
+   "pct_known_window": 74.16,
+   "ci95_wilson": [
+    73.19,
+    75.12
+   ],
+   "pct_all_lower": 60.6,
+   "pct_all_upper": 78.89,
+   "diff_vs_national_pp": 17.41,
+   "extreme_position": "above_robust",
+   "robust_above_national": true,
+   "robust_below_national": false
+  },
+  "exposure_daytime": {
+   "dimension": "event",
+   "code": "5XXXXX",
+   "label": "Exposure to harmful substances or environments",
+   "window": "daytime_0800_1559",
+   "national_share_pct": 56.75,
+   "total": 6529,
+   "time_known": 4626,
+   "time_missing": 1903,
+   "missing_pct": 29.15,
+   "n_known_window": 2877,
+   "pct_known_window": 62.19,
+   "ci95_wilson": [
+    60.79,
+    63.58
+   ],
+   "pct_all_lower": 44.06,
+   "pct_all_upper": 73.21,
+   "diff_vs_national_pp": 5.44,
+   "extreme_position": "crosses_national",
+   "robust_above_national": false,
+   "robust_below_national": false
+  },
+  "transportation_night": {
+   "dimension": "industry",
+   "code": "SP2TRW",
+   "label": "Transportation and warehousing",
+   "window": "night_0000_0759",
+   "national_share_pct": 18.27,
+   "total": 10526,
+   "time_known": 9707,
+   "time_missing": 819,
+   "missing_pct": 7.78,
+   "n_known_window": 3019,
+   "pct_known_window": 31.1,
+   "ci95_wilson": [
+    30.19,
+    32.03
+   ],
+   "pct_all_lower": 28.68,
+   "pct_all_upper": 36.46,
+   "diff_vs_national_pp": 12.83,
+   "extreme_position": "above_robust",
+   "robust_above_national": true,
+   "robust_below_national": false
+  },
+  "retail_late_evening": {
+   "dimension": "industry",
+   "code": "SP2RET",
+   "label": "Retail trade",
+   "window": "late_evening_2000_2359",
+   "national_share_pct": 8.61,
+   "total": 3324,
+   "time_known": 2886,
+   "time_missing": 438,
+   "missing_pct": 13.18,
+   "n_known_window": 464,
+   "pct_known_window": 16.08,
+   "ci95_wilson": [
+    14.78,
+    17.46
+   ],
+   "pct_all_lower": 13.96,
+   "pct_all_upper": 27.14,
+   "diff_vs_national_pp": 7.47,
+   "extreme_position": "above_robust",
+   "robust_above_national": true,
+   "robust_below_national": false
+  },
+  "accommodation_late_evening": {
+   "dimension": "industry",
+   "code": "SP2AFS",
+   "label": "Accommodation and food services",
+   "window": "late_evening_2000_2359",
+   "national_share_pct": 8.61,
+   "total": 2008,
+   "time_known": 1653,
+   "time_missing": 355,
+   "missing_pct": 17.68,
+   "n_known_window": 407,
+   "pct_known_window": 24.62,
+   "ci95_wilson": [
+    22.61,
+    26.76
+   ],
+   "pct_all_lower": 20.27,
+   "pct_all_upper": 37.95,
+   "diff_vs_national_pp": 16.01,
+   "extreme_position": "above_robust",
+   "robust_above_national": true,
+   "robust_below_national": false
+  },
+  "violence_evening": {
+   "dimension": "event",
+   "code": "1XXXXX",
+   "label": "Violence and other injuries by persons or animals",
+   "window": "evening_1600_2359",
+   "national_share_pct": 24.98,
+   "total": 9492,
+   "time_known": 7751,
+   "time_missing": 1741,
+   "missing_pct": 18.34,
+   "n_known_window": 2708,
+   "pct_known_window": 34.94,
+   "ci95_wilson": [
+    33.88,
+    36.01
+   ],
+   "pct_all_lower": 28.53,
+   "pct_all_upper": 46.87,
+   "diff_vs_national_pp": 9.96,
+   "extreme_position": "above_robust",
+   "robust_above_national": true,
+   "robust_below_national": false
+  },
+  "health_care_night": {
+   "dimension": "industry",
+   "code": "SP2HSA",
+   "label": "Health care and social assistance",
+   "window": "night_0000_0759",
+   "national_share_pct": 18.27,
+   "total": 1662,
+   "time_known": 1325,
+   "time_missing": 337,
+   "missing_pct": 20.28,
+   "n_known_window": 251,
+   "pct_known_window": 18.94,
+   "ci95_wilson": [
+    16.92,
+    21.14
+   ],
+   "pct_all_lower": 15.1,
+   "pct_all_upper": 35.38,
+   "diff_vs_national_pp": 0.67,
+   "extreme_position": "crosses_national",
+   "robust_above_national": false,
+   "robust_below_national": false
+  }
+ },
+ "bounds_summary": {
+  "event|night_0000_0759": {
+   "above_robust": 2,
+   "below_robust": 0,
+   "crosses_national": 5,
+   "unknown": 0
+  },
+  "event|daytime_0800_1559": {
+   "above_robust": 2,
+   "below_robust": 2,
+   "crosses_national": 3,
+   "unknown": 0
+  },
+  "event|evening_1600_2359": {
+   "above_robust": 1,
+   "below_robust": 0,
+   "crosses_national": 6,
+   "unknown": 0
+  },
+  "event|late_evening_2000_2359": {
+   "above_robust": 1,
+   "below_robust": 0,
+   "crosses_national": 6,
+   "unknown": 0
+  },
+  "industry|night_0000_0759": {
+   "above_robust": 6,
+   "below_robust": 0,
+   "crosses_national": 14,
+   "unknown": 0
+  },
+  "industry|daytime_0800_1559": {
+   "above_robust": 4,
+   "below_robust": 5,
+   "crosses_national": 11,
+   "unknown": 0
+  },
+  "industry|evening_1600_2359": {
+   "above_robust": 4,
+   "below_robust": 0,
+   "crosses_national": 16,
+   "unknown": 0
+  },
+  "industry|late_evening_2000_2359": {
+   "above_robust": 5,
+   "below_robust": 0,
+   "crosses_national": 15,
+   "unknown": 0
+  },
+  "occupation|night_0000_0759": {
+   "above_robust": 2,
+   "below_robust": 0,
+   "crosses_national": 21,
+   "unknown": 0
+  },
+  "occupation|daytime_0800_1559": {
+   "above_robust": 3,
+   "below_robust": 6,
+   "crosses_national": 14,
+   "unknown": 0
+  },
+  "occupation|evening_1600_2359": {
+   "above_robust": 6,
+   "below_robust": 0,
+   "crosses_national": 17,
+   "unknown": 0
+  },
+  "occupation|late_evening_2000_2359": {
+   "above_robust": 6,
+   "below_robust": 0,
+   "crosses_national": 17,
+   "unknown": 0
+  },
+  "source|night_0000_0759": {
+   "above_robust": 1,
+   "below_robust": 1,
+   "crosses_national": 7,
+   "unknown": 0
+  },
+  "source|daytime_0800_1559": {
+   "above_robust": 4,
+   "below_robust": 1,
+   "crosses_national": 4,
+   "unknown": 0
+  },
+  "source|evening_1600_2359": {
+   "above_robust": 1,
+   "below_robust": 0,
+   "crosses_national": 8,
+   "unknown": 0
+  },
+  "source|late_evening_2000_2359": {
+   "above_robust": 1,
+   "below_robust": 0,
+   "crosses_national": 8,
+   "unknown": 0
+  }
+ },
+ "temporal": {
+  "periods": {
+   "2011_2019": {
+    "n_known": 39231,
+    "bins": {
+     "I1X": 2585,
+     "I2X": 4555,
+     "I3X": 11070,
+     "I4X": 11293,
+     "I5X": 6404,
+     "I6X": 3324
+    },
+    "pct": {
+     "I1X": 6.59,
+     "I2X": 11.61,
+     "I3X": 28.22,
+     "I4X": 28.79,
+     "I5X": 16.32,
+     "I6X": 8.47
+    },
+    "night_0000_0759_pct": 18.2,
+    "daytime_0800_1559_pct": 57.0,
+    "evening_1600_2359_pct": 24.8,
+    "late_evening_2000_2359_pct": 8.47
+   },
+   "2020": {
+    "n_known": 4070,
+    "bins": {
+     "I1X": 273,
+     "I2X": 476,
+     "I3X": 1146,
+     "I4X": 1169,
+     "I5X": 658,
+     "I6X": 348
+    },
+    "pct": {
+     "I1X": 6.71,
+     "I2X": 11.7,
+     "I3X": 28.16,
+     "I4X": 28.72,
+     "I5X": 16.17,
+     "I6X": 8.55
+    },
+    "night_0000_0759_pct": 18.4,
+    "daytime_0800_1559_pct": 56.88,
+    "evening_1600_2359_pct": 24.72,
+    "late_evening_2000_2359_pct": 8.55
+   },
+   "2021_2022": {
+    "n_known": 9028,
+    "bins": {
+     "I1X": 633,
+     "I2X": 1038,
+     "I3X": 2512,
+     "I4X": 2507,
+     "I5X": 1503,
+     "I6X": 835
+    },
+    "pct": {
+     "I1X": 7.01,
+     "I2X": 11.5,
+     "I3X": 27.82,
+     "I4X": 27.77,
+     "I5X": 16.65,
+     "I6X": 9.25
+    },
+    "night_0000_0759_pct": 18.51,
+    "daytime_0800_1559_pct": 55.59,
+    "evening_1600_2359_pct": 25.9,
+    "late_evening_2000_2359_pct": 9.25
+   },
+   "2020_2022": {
+    "n_known": 13098,
+    "bins": {
+     "I1X": 906,
+     "I2X": 1514,
+     "I3X": 3658,
+     "I4X": 3676,
+     "I5X": 2161,
+     "I6X": 1183
+    },
+    "pct": {
+     "I1X": 6.92,
+     "I2X": 11.56,
+     "I3X": 27.93,
+     "I4X": 28.07,
+     "I5X": 16.5,
+     "I6X": 9.03
+    },
+    "night_0000_0759_pct": 18.48,
+    "daytime_0800_1559_pct": 55.99,
+    "evening_1600_2359_pct": 25.53,
+    "late_evening_2000_2359_pct": 9.03
+   }
+  },
+  "period_tests": {
+   "2011_2019_vs_2020_2022": {
+    "chi2": 7.426,
+    "df": 5,
+    "p": 0.190804,
+    "n": 52329,
+    "cramers_v": 0.0119,
+    "min_expected": 873.801,
+    "cells_expected_lt5": 0
+   },
+   "2011_2019_vs_2020": {
+    "chi2": 0.193,
+    "df": 5,
+    "p": 0.999191,
+    "n": 43301,
+    "cramers_v": 0.0021,
+    "min_expected": 268.633,
+    "cells_expected_lt5": 0
+   },
+   "2011_2019_vs_2021_2022": {
+    "chi2": 10.701,
+    "df": 5,
+    "p": 0.0576419,
+    "n": 48259,
+    "cramers_v": 0.0149,
+    "min_expected": 602.004,
+    "cells_expected_lt5": 0
+   }
+  },
+  "period_daytime_diff_2020_2022_minus_2011_2019": {
+   "p1": 55.99,
+   "p2": 57.0,
+   "diff_pp": -1.01,
+   "se_pp": 0.5,
+   "ci95": [
+    -1.99,
+    -0.03
+   ],
+   "z": -2.018,
+   "p": 0.0436129
+  },
+  "annual_trends": {
+   "daytime_share": {
+    "slope": -0.0742,
+    "se": 0.0594,
+    "t": -1.249,
+    "p": 0.240096,
+    "ci95": [
+     -0.2066,
+     0.0582
+    ],
+    "n": 12,
+    "r2": 0.135
+   },
+   "night_share": {
+    "slope": 0.03,
+    "se": 0.0568,
+    "t": 0.529,
+    "p": 0.608579,
+    "ci95": [
+     -0.0966,
+     0.1566
+    ],
+    "n": 12,
+    "r2": 0.0272
+   },
+   "evening_share": {
+    "slope": 0.0442,
+    "se": 0.0576,
+    "t": 0.768,
+    "p": 0.460432,
+    "ci95": [
+     -0.0841,
+     0.1726
+    ],
+    "n": 12,
+    "r2": 0.0557
+   },
+   "late_evening_share": {
+    "slope": 0.03,
+    "se": 0.0378,
+    "t": 0.793,
+    "p": 0.44626,
+    "ci95": [
+     -0.0543,
+     0.1143
+    ],
+    "n": 12,
+    "r2": 0.0591
+   }
+  },
+  "yearly": [
+   {
+    "year": 2011,
+    "total": 4693,
+    "time_known": 4306,
+    "time_missing": 387,
+    "missing_pct": 8.25,
+    "bins": {
+     "I1X": 295,
+     "I2X": 472,
+     "I3X": 1220,
+     "I4X": 1216,
+     "I5X": 722,
+     "I6X": 381
+    },
+    "pct": {
+     "I1X": 6.85,
+     "I2X": 10.96,
+     "I3X": 28.33,
+     "I4X": 28.24,
+     "I5X": 16.77,
+     "I6X": 8.85
+    },
+    "daytime_pct": 56.57,
+    "night_pct": 17.81,
+    "evening_pct": 25.62,
+    "late_evening_pct": 8.85
+   },
+   {
+    "year": 2012,
+    "total": 4628,
+    "time_known": 4109,
+    "time_missing": 519,
+    "missing_pct": 11.21,
+    "bins": {
+     "I1X": 326,
+     "I2X": 476,
+     "I3X": 1144,
+     "I4X": 1160,
+     "I5X": 647,
+     "I6X": 356
+    },
+    "pct": {
+     "I1X": 7.93,
+     "I2X": 11.58,
+     "I3X": 27.84,
+     "I4X": 28.23,
+     "I5X": 15.75,
+     "I6X": 8.66
+    },
+    "daytime_pct": 56.07,
+    "night_pct": 19.52,
+    "evening_pct": 24.41,
+    "late_evening_pct": 8.66
+   },
+   {
+    "year": 2013,
+    "total": 4585,
+    "time_known": 4099,
+    "time_missing": 486,
+    "missing_pct": 10.6,
+    "bins": {
+     "I1X": 273,
+     "I2X": 455,
+     "I3X": 1194,
+     "I4X": 1154,
+     "I5X": 683,
+     "I6X": 340
+    },
+    "pct": {
+     "I1X": 6.66,
+     "I2X": 11.1,
+     "I3X": 29.13,
+     "I4X": 28.15,
+     "I5X": 16.66,
+     "I6X": 8.29
+    },
+    "daytime_pct": 57.28,
+    "night_pct": 17.76,
+    "evening_pct": 24.96,
+    "late_evening_pct": 8.29
+   },
+   {
+    "year": 2014,
+    "total": 4821,
+    "time_known": 4286,
+    "time_missing": 535,
+    "missing_pct": 11.1,
+    "bins": {
+     "I1X": 269,
+     "I2X": 497,
+     "I3X": 1181,
+     "I4X": 1270,
+     "I5X": 700,
+     "I6X": 369
+    },
+    "pct": {
+     "I1X": 6.28,
+     "I2X": 11.6,
+     "I3X": 27.55,
+     "I4X": 29.63,
+     "I5X": 16.33,
+     "I6X": 8.61
+    },
+    "daytime_pct": 57.19,
+    "night_pct": 17.87,
+    "evening_pct": 24.94,
+    "late_evening_pct": 8.61
+   },
+   {
+    "year": 2015,
+    "total": 4836,
+    "time_known": 4304,
+    "time_missing": 532,
+    "missing_pct": 11.0,
+    "bins": {
+     "I1X": 251,
+     "I2X": 497,
+     "I3X": 1215,
+     "I4X": 1248,
+     "I5X": 715,
+     "I6X": 378
+    },
+    "pct": {
+     "I1X": 5.83,
+     "I2X": 11.55,
+     "I3X": 28.23,
+     "I4X": 29.0,
+     "I5X": 16.61,
+     "I6X": 8.78
+    },
+    "daytime_pct": 57.23,
+    "night_pct": 17.38,
+    "evening_pct": 25.39,
+    "late_evening_pct": 8.78
+   },
+   {
+    "year": 2016,
+    "total": 5190,
+    "time_known": 4533,
+    "time_missing": 657,
+    "missing_pct": 12.66,
+    "bins": {
+     "I1X": 309,
+     "I2X": 546,
+     "I3X": 1270,
+     "I4X": 1338,
+     "I5X": 706,
+     "I6X": 364
+    },
+    "pct": {
+     "I1X": 6.82,
+     "I2X": 12.05,
+     "I3X": 28.02,
+     "I4X": 29.52,
+     "I5X": 15.57,
+     "I6X": 8.03
+    },
+    "daytime_pct": 57.53,
+    "night_pct": 18.86,
+    "evening_pct": 23.6,
+    "late_evening_pct": 8.03
+   },
+   {
+    "year": 2017,
+    "total": 5147,
+    "time_known": 4436,
+    "time_missing": 711,
+    "missing_pct": 13.81,
+    "bins": {
+     "I1X": 263,
+     "I2X": 524,
+     "I3X": 1290,
+     "I4X": 1243,
+     "I5X": 726,
+     "I6X": 390
+    },
+    "pct": {
+     "I1X": 5.93,
+     "I2X": 11.81,
+     "I3X": 29.08,
+     "I4X": 28.02,
+     "I5X": 16.37,
+     "I6X": 8.79
+    },
+    "daytime_pct": 57.1,
+    "night_pct": 17.74,
+    "evening_pct": 25.16,
+    "late_evening_pct": 8.79
+   },
+   {
+    "year": 2018,
+    "total": 5250,
+    "time_known": 4548,
+    "time_missing": 702,
+    "missing_pct": 13.37,
+    "bins": {
+     "I1X": 282,
+     "I2X": 559,
+     "I3X": 1282,
+     "I4X": 1318,
+     "I5X": 735,
+     "I6X": 372
+    },
+    "pct": {
+     "I1X": 6.2,
+     "I2X": 12.29,
+     "I3X": 28.19,
+     "I4X": 28.98,
+     "I5X": 16.16,
+     "I6X": 8.18
+    },
+    "daytime_pct": 57.17,
+    "night_pct": 18.49,
+    "evening_pct": 24.34,
+    "late_evening_pct": 8.18
+   },
+   {
+    "year": 2019,
+    "total": 5333,
+    "time_known": 4610,
+    "time_missing": 723,
+    "missing_pct": 13.56,
+    "bins": {
+     "I1X": 317,
+     "I2X": 529,
+     "I3X": 1274,
+     "I4X": 1346,
+     "I5X": 770,
+     "I6X": 374
+    },
+    "pct": {
+     "I1X": 6.88,
+     "I2X": 11.48,
+     "I3X": 27.64,
+     "I4X": 29.2,
+     "I5X": 16.7,
+     "I6X": 8.11
+    },
+    "daytime_pct": 56.83,
+    "night_pct": 18.35,
+    "evening_pct": 24.82,
+    "late_evening_pct": 8.11
+   },
+   {
+    "year": 2020,
+    "total": 4764,
+    "time_known": 4070,
+    "time_missing": 694,
+    "missing_pct": 14.57,
+    "bins": {
+     "I1X": 273,
+     "I2X": 476,
+     "I3X": 1146,
+     "I4X": 1169,
+     "I5X": 658,
+     "I6X": 348
+    },
+    "pct": {
+     "I1X": 6.71,
+     "I2X": 11.7,
+     "I3X": 28.16,
+     "I4X": 28.72,
+     "I5X": 16.17,
+     "I6X": 8.55
+    },
+    "daytime_pct": 56.88,
+    "night_pct": 18.4,
+    "evening_pct": 24.72,
+    "late_evening_pct": 8.55
+   },
+   {
+    "year": 2021,
+    "total": 5190,
+    "time_known": 4367,
+    "time_missing": 823,
+    "missing_pct": 15.86,
+    "bins": {
+     "I1X": 301,
+     "I2X": 476,
+     "I3X": 1210,
+     "I4X": 1252,
+     "I5X": 744,
+     "I6X": 384
+    },
+    "pct": {
+     "I1X": 6.89,
+     "I2X": 10.9,
+     "I3X": 27.71,
+     "I4X": 28.67,
+     "I5X": 17.04,
+     "I6X": 8.79
+    },
+    "daytime_pct": 56.38,
+    "night_pct": 17.79,
+    "evening_pct": 25.83,
+    "late_evening_pct": 8.79
+   },
+   {
+    "year": 2022,
+    "total": 5486,
+    "time_known": 4661,
+    "time_missing": 825,
+    "missing_pct": 15.04,
+    "bins": {
+     "I1X": 332,
+     "I2X": 562,
+     "I3X": 1302,
+     "I4X": 1255,
+     "I5X": 759,
+     "I6X": 451
+    },
+    "pct": {
+     "I1X": 7.12,
+     "I2X": 12.06,
+     "I3X": 27.93,
+     "I4X": 26.93,
+     "I5X": 16.28,
+     "I6X": 9.68
+    },
+    "daytime_pct": 54.86,
+    "night_pct": 19.18,
+    "evening_pct": 25.96,
+    "late_evening_pct": 9.68
+   }
+  ],
+  "max_late_evening_year": {
+   "year": 2022,
+   "pct": 9.68
+  },
+  "max_night_year": {
+   "year": 2012,
+   "pct": 19.52
+  },
+  "year_2011": {
+   "year": 2011,
+   "total": 4693,
+   "time_known": 4306,
+   "missing_pct": 8.25,
+   "pct": {
+    "I1X": 6.85,
+    "I2X": 10.96,
+    "I3X": 28.33,
+    "I4X": 28.24,
+    "I5X": 16.77,
+    "I6X": 8.85
+   }
+  },
+  "year_2022": {
+   "year": 2022,
+   "total": 5486,
+   "time_known": 4661,
+   "missing_pct": 15.04,
+   "pct": {
+    "I1X": 7.12,
+    "I2X": 12.06,
+    "I3X": 27.93,
+    "I4X": 26.93,
+    "I5X": 16.28,
+    "I6X": 9.68
+   }
+  }
+ },
+ "measurement_audit": {
+  "cross_chart": {
+   "event": {
+    "chart_sum": 59843,
+    "gap_vs_total": 80,
+    "coverage_pct": 99.87,
+    "known_sum": 52076,
+    "known_residual_vs_overall": 253,
+    "known_residual_pct": 0.48,
+    "known_coverage_pct": 99.52
+   },
+   "industry": {
+    "chart_sum": 59016,
+    "gap_vs_total": 907,
+    "coverage_pct": 98.49,
+    "known_sum": 51406,
+    "known_residual_vs_overall": 923,
+    "known_residual_pct": 1.76,
+    "known_coverage_pct": 98.24
+   },
+   "occupation": {
+    "chart_sum": 59694,
+    "gap_vs_total": 229,
+    "coverage_pct": 99.62,
+    "known_sum": 51794,
+    "known_residual_vs_overall": 535,
+    "known_residual_pct": 1.02,
+    "known_coverage_pct": 98.98
+   },
+   "source": {
+    "chart_sum": 59923,
+    "gap_vs_total": 0,
+    "coverage_pct": 100.0,
+    "known_sum": 52277,
+    "known_residual_vs_overall": 52,
+    "known_residual_pct": 0.1,
+    "known_coverage_pct": 99.9
+   }
+  },
+  "year_coverage": {
+   "2011_2019": {
+    "national_total": 44483,
+    "industry": {
+     "gap_total": 23,
+     "gap_min": 0,
+     "gap_max": 8,
+     "gap_by_year": {
+      "2011": 1,
+      "2012": 3,
+      "2013": 0,
+      "2014": 0,
+      "2015": 0,
+      "2016": 2,
+      "2017": 4,
+      "2018": 5,
+      "2019": 8
+     },
+     "coverage_mean_pct": 99.95,
+     "coverage_min_pct": 99.85,
+     "coverage_max_pct": 100.0
+    },
+    "occupation": {
+     "gap_total": 27,
+     "gap_min": 0,
+     "gap_max": 9,
+     "gap_by_year": {
+      "2011": 1,
+      "2012": 4,
+      "2013": 1,
+      "2014": 0,
+      "2015": 2,
+      "2016": 3,
+      "2017": 3,
+      "2018": 4,
+      "2019": 9
+     },
+     "coverage_mean_pct": 99.94,
+     "coverage_min_pct": 99.83,
+     "coverage_max_pct": 100.0
+    }
+   },
+   "2020_2022": {
+    "national_total": 15440,
+    "industry": {
+     "gap_total": 884,
+     "gap_min": 266,
+     "gap_max": 316,
+     "gap_by_year": {
+      "2020": 266,
+      "2021": 302,
+      "2022": 316
+     },
+     "coverage_mean_pct": 94.28,
+     "coverage_min_pct": 94.18,
+     "coverage_max_pct": 94.42,
+     "gap_share_of_deaths_pct": 5.73
+    },
+    "occupation": {
+     "gap_total": 202,
+     "gap_min": 65,
+     "gap_max": 71,
+     "gap_by_year": {
+      "2020": 65,
+      "2021": 71,
+      "2022": 66
+     },
+     "coverage_mean_pct": 98.69,
+     "coverage_min_pct": 98.63,
+     "coverage_max_pct": 98.8,
+     "gap_share_of_deaths_pct": 1.31
+    }
+   },
+   "jump_2019_to_2020": {
+    "industry": {
+     "2019": 8,
+     "2020": 266
+    },
+    "occupation": {
+     "2019": 9,
+     "2020": 65
+    }
+   }
+  },
+  "filtered_gender_chart": {
+   "industry": {
+    "chart_total": 59016,
+    "filtered_total": 58416,
+    "diff_total": -600,
+    "diff_pct_total": -1.02,
+    "n_groups": 20,
+    "n_groups_differing": 8,
+    "n_groups_lower": 8,
+    "n_groups_higher": 0,
+    "max_abs_diff": {
+     "code": "GP2MIN",
+     "label": "Mining",
+     "chart_total": 1539,
+     "filtered_total": 1120,
+     "diff": -419,
+     "diff_pct_of_chart": -27.23
+    },
+    "detail": [
+     {
+      "code": "GP2AFH",
+      "label": "Agriculture, forestry, fishing and hunting",
+      "chart_total": 6467,
+      "filtered_total": 6467,
+      "diff": 0,
+      "diff_pct_of_chart": 0.0
+     },
+     {
+      "code": "GP2MIN",
+      "label": "Mining",
+      "chart_total": 1539,
+      "filtered_total": 1120,
+      "diff": -419,
+      "diff_pct_of_chart": -27.23
+     },
+     {
+      "code": "GP2CON",
+      "label": "Construction",
+      "chart_total": 11732,
+      "filtered_total": 11732,
+      "diff": 0,
+      "diff_pct_of_chart": 0.0
+     },
+     {
+      "code": "GP2MFG",
+      "label": "Manufacturing",
+      "chart_total": 4104,
+      "filtered_total": 4104,
+      "diff": 0,
+      "diff_pct_of_chart": 0.0
+     },
+     {
+      "code": "SP2UTL",
+      "label": "Utilities",
+      "chart_total": 509,
+      "filtered_total": 470,
+      "diff": -39,
+      "diff_pct_of_chart": -7.66
+     },
+     {
+      "code": "SP2WHT",
+      "label": "Wholesale trade",
+      "chart_total": 2199,
+      "filtered_total": 2199,
+      "diff": 0,
+      "diff_pct_of_chart": 0.0
+     },
+     {
+      "code": "SP2RET",
+      "label": "Retail trade",
+      "chart_total": 3324,
+      "filtered_total": 3324,
+      "diff": 0,
+      "diff_pct_of_chart": 0.0
+     },
+     {
+      "code": "SP2TRW",
+      "label": "Transportation and warehousing",
+      "chart_total": 10526,
+      "filtered_total": 10526,
+      "diff": 0,
+      "diff_pct_of_chart": 0.0
+     },
+     {
+      "code": "SP2INF",
+      "label": "Information",
+      "chart_total": 495,
+      "filtered_total": 463,
+      "diff": -32,
+      "diff_pct_of_chart": -6.46
+     },
+     {
+      "code": "SP2FIN",
+      "label": "Finance and insurance",
+      "chart_total": 290,
+      "filtered_total": 273,
+      "diff": -17,
+      "diff_pct_of_chart": -5.86
+     },
+     {
+      "code": "SP2RRL",
+      "label": "Real estate and rental and leasing",
+      "chart_total": 915,
+      "filtered_total": 825,
+      "diff": -90,
+      "diff_pct_of_chart": -9.84
+     },
+     {
+      "code": "SP2PST",
+      "label": "Professional and technical services",
+      "chart_total": 960,
+      "filtered_total": 960,
+      "diff": 0,
+      "diff_pct_of_chart": 0.0
+     },
+     {
+      "code": "SP2MCE",
+      "label": "Management of companies and enterprises",
+      "chart_total": 15,
+      "filtered_total": 14,
+      "diff": -1,
+      "diff_pct_of_chart": -6.67
+     },
+     {
+      "code": "SP2ADW",
+      "label": "Administrative and waste services",
+      "chart_total": 5285,
+      "filtered_total": 5285,
+      "diff": 0,
+      "diff_pct_of_chart": 0.0
+     },
+     {
+      "code": "SP2EDS",
+      "label": "Educational services",
+      "chart_total": 941,
+      "filtered_total": 941,
+      "diff": 0,
+      "diff_pct_of_chart": 0.0
+     },
+     {
+      "code": "SP2HSA",
+      "label": "Health care and social assistance",
+      "chart_total": 1662,
+      "filtered_total": 1661,
+      "diff": -1,
+      "diff_pct_of_chart": -0.06
+     },
+     {
+      "code": "SP2AER",
+      "label": "Arts, entertainment, and recreation",
+      "chart_total": 1069,
+      "filtered_total": 1069,
+      "diff": 0,
+      "diff_pct_of_chart": 0.0
+     },
+     {
+      "code": "SP2AFS",
+      "label": "Accommodation and food services",
+      "chart_total": 2008,
+      "filtered_total": 2007,
+      "diff": -1,
+      "diff_pct_of_chart": -0.05
+     },
+     {
+      "code": "SP2OTS",
+      "label": "Other services",
+      "chart_total": 2450,
+      "filtered_total": 2450,
+      "diff": 0,
+      "diff_pct_of_chart": 0.0
+     },
+     {
+      "code": "SP2PAD",
+      "label": "Public administration",
+      "chart_total": 2526,
+      "filtered_total": 2526,
+      "diff": 0,
+      "diff_pct_of_chart": 0.0
+     }
+    ]
+   },
+   "occupation": {
+    "chart_total": 59694,
+    "filtered_total": 59554,
+    "diff_total": -140,
+    "diff_pct_total": -0.23,
+    "n_groups": 23,
+    "n_groups_differing": 10,
+    "n_groups_lower": 10,
+    "n_groups_higher": 0,
+    "max_abs_diff": {
+     "code": "17XXXX",
+     "label": "Architecture and engineering",
+     "chart_total": 420,
+     "filtered_total": 383,
+     "diff": -37,
+     "diff_pct_of_chart": -8.81
+    },
+    "detail": [
+     {
+      "code": "11XXXX",
+      "label": "Management",
+      "chart_total": 4705,
+      "filtered_total": 4705,
+      "diff": 0,
+      "diff_pct_of_chart": 0.0
+     },
+     {
+      "code": "13XXXX",
+      "label": "Business and financial operations",
+      "chart_total": 337,
+      "filtered_total": 310,
+      "diff": -27,
+      "diff_pct_of_chart": -8.01
+     },
+     {
+      "code": "15XXXX",
+      "label": "Computer and mathematical",
+      "chart_total": 129,
+      "filtered_total": 114,
+      "diff": -15,
+      "diff_pct_of_chart": -11.63
+     },
+     {
+      "code": "17XXXX",
+      "label": "Architecture and engineering",
+      "chart_total": 420,
+      "filtered_total": 383,
+      "diff": -37,
+      "diff_pct_of_chart": -8.81
+     },
+     {
+      "code": "19XXXX",
+      "label": "Life, physical, and social science",
+      "chart_total": 206,
+      "filtered_total": 202,
+      "diff": -4,
+      "diff_pct_of_chart": -1.94
+     },
+     {
+      "code": "21XXXX",
+      "label": "Community and social services",
+      "chart_total": 346,
+      "filtered_total": 346,
+      "diff": 0,
+      "diff_pct_of_chart": 0.0
+     },
+     {
+      "code": "23XXXX",
+      "label": "Legal",
+      "chart_total": 134,
+      "filtered_total": 110,
+      "diff": -24,
+      "diff_pct_of_chart": -17.91
+     },
+     {
+      "code": "25XXXX",
+      "label": "Education, training, and library",
+      "chart_total": 298,
+      "filtered_total": 269,
+      "diff": -29,
+      "diff_pct_of_chart": -9.73
+     },
+     {
+      "code": "27XXXX",
+      "label": "Arts, design, entertainment, sports, and media",
+      "chart_total": 611,
+      "filtered_total": 611,
+      "diff": 0,
+      "diff_pct_of_chart": 0.0
+     },
+     {
+      "code": "29XXXX",
+      "label": "Healthcare practitioners and technical",
+      "chart_total": 701,
+      "filtered_total": 701,
+      "diff": 0,
+      "diff_pct_of_chart": 0.0
+     },
+     {
+      "code": "31XXXX",
+      "label": "Healthcare support",
+      "chart_total": 332,
+      "filtered_total": 332,
+      "diff": 0,
+      "diff_pct_of_chart": 0.0
+     },
+     {
+      "code": "33XXXX",
+      "label": "Protective service",
+      "chart_total": 3102,
+      "filtered_total": 3102,
+      "diff": 0,
+      "diff_pct_of_chart": 0.0
+     },
+     {
+      "code": "35XXXX",
+      "label": "Food preparation and serving related",
+      "chart_total": 969,
+      "filtered_total": 968,
+      "diff": -1,
+      "diff_pct_of_chart": -0.1
+     },
+     {
+      "code": "37XXXX",
+      "label": "Building and grounds cleaning and maintenance",
+      "chart_total": 3667,
+      "filtered_total": 3667,
+      "diff": 0,
+      "diff_pct_of_chart": 0.0
+     },
+     {
+      "code": "39XXXX",
+      "label": "Personal care and service",
+      "chart_total": 729,
+      "filtered_total": 729,
+      "diff": 0,
+      "diff_pct_of_chart": 0.0
+     },
+     {
+      "code": "41XXXX",
+      "label": "Sales and related",
+      "chart_total": 2731,
+      "filtered_total": 2731,
+      "diff": 0,
+      "diff_pct_of_chart": 0.0
+     },
+     {
+      "code": "43XXXX",
+      "label": "Office and administrative support",
+      "chart_total": 1023,
+      "filtered_total": 1023,
+      "diff": 0,
+      "diff_pct_of_chart": 0.0
+     },
+     {
+      "code": "45XXXX",
+      "label": "Farming, fishing, and forestry",
+      "chart_total": 3108,
+      "filtered_total": 3108,
+      "diff": 0,
+      "diff_pct_of_chart": 0.0
+     },
+     {
+      "code": "47XXXX",
+      "label": "Construction and extraction",
+      "chart_total": 11326,
+      "filtered_total": 11326,
+      "diff": 0,
+      "diff_pct_of_chart": 0.0
+     },
+     {
+      "code": "49XXXX",
+      "label": "Installation, maintenance, and repair",
+      "chart_total": 4911,
+      "filtered_total": 4910,
+      "diff": -1,
+      "diff_pct_of_chart": -0.02
+     },
+     {
+      "code": "51XXXX",
+      "label": "Production",
+      "chart_total": 2759,
+      "filtered_total": 2759,
+      "diff": 0,
+      "diff_pct_of_chart": 0.0
+     },
+     {
+      "code": "53XXXX",
+      "label": "Transportation and material moving",
+      "chart_total": 16562,
+      "filtered_total": 16561,
+      "diff": -1,
+      "diff_pct_of_chart": -0.01
+     },
+     {
+      "code": "55XXXX",
+      "label": "Military specific",
+      "chart_total": 588,
+      "filtered_total": 587,
+      "diff": -1,
+      "diff_pct_of_chart": -0.17
+     }
+    ]
+   },
+   "source": {
+    "chart_total": 59923,
+    "filtered_total": 59426,
+    "diff_total": -497,
+    "diff_pct_total": -0.83,
+    "n_groups": 9,
+    "n_groups_differing": 6,
+    "n_groups_lower": 6,
+    "n_groups_higher": 0,
+    "max_abs_diff": {
+     "code": "4XXXXX",
+     "label": "Parts and materials",
+     "chart_total": 2357,
+     "filtered_total": 2134,
+     "diff": -223,
+     "diff_pct_of_chart": -9.46
+    },
+    "detail": [
+     {
+      "code": "1XXXXX",
+      "label": "Chemicals and chemical products",
+      "chart_total": 3877,
+      "filtered_total": 3876,
+      "diff": -1,
+      "diff_pct_of_chart": -0.03
+     },
+     {
+      "code": "2XXXXX",
+      "label": "Containers, furniture, and fixtures",
+      "chart_total": 987,
+      "filtered_total": 917,
+      "diff": -70,
+      "diff_pct_of_chart": -7.09
+     },
+     {
+      "code": "3XXXXX",
+      "label": "Machinery",
+      "chart_total": 4373,
+      "filtered_total": 4373,
+      "diff": 0,
+      "diff_pct_of_chart": 0.0
+     },
+     {
+      "code": "4XXXXX",
+      "label": "Parts and materials",
+      "chart_total": 2357,
+      "filtered_total": 2134,
+      "diff": -223,
+      "diff_pct_of_chart": -9.46
+     },
+     {
+      "code": "5XXXXX",
+      "label": "Persons, plants, animals, and minerals",
+      "chart_total": 11896,
+      "filtered_total": 11896,
+      "diff": 0,
+      "diff_pct_of_chart": 0.0
+     },
+     {
+      "code": "6XXXXX",
+      "label": "Structures and surfaces",
+      "chart_total": 7143,
+      "filtered_total": 7143,
+      "diff": 0,
+      "diff_pct_of_chart": 0.0
+     },
+     {
+      "code": "7XXXXX",
+      "label": "Tools, instruments, and equipment",
+      "chart_total": 2291,
+      "filtered_total": 2090,
+      "diff": -201,
+      "diff_pct_of_chart": -8.77
+     },
+     {
+      "code": "8XXXXX",
+      "label": "Vehicles",
+      "chart_total": 25706,
+      "filtered_total": 25705,
+      "diff": -1,
+      "diff_pct_of_chart": -0.0
+     },
+     {
+      "code": "9XXXXX",
+      "label": "Other sources",
+      "chart_total": 1293,
+      "filtered_total": 1292,
+      "diff": -1,
+      "diff_pct_of_chart": -0.08
+     }
+    ]
+   },
+   "mining_special": {
+    "T1_mining": 1539,
+    "TGE_mining_total": 1120,
+    "empty_years": [
+     "2020",
+     "2022"
+    ],
+    "note": "T=GE filtered mining returns only 1,120 vs T=1 1,539 and empty series in 2020 and 2022"
+   }
+  },
+  "dimension_coverage": {
+   "sex": {
+    "groups": 2,
+    "sum": 59921,
+    "gap_vs_total": 2,
+    "coverage_pct": 100.0,
+    "note": "T=GE sex"
+   },
+   "age": {
+    "groups": 9,
+    "sum": 59907,
+    "gap_vs_total": 16,
+    "coverage_pct": 99.97,
+    "note": "T=A age"
+   },
+   "worker_status": {
+    "groups": 2,
+    "sum": 59923,
+    "gap_vs_total": 0,
+    "coverage_pct": 100.0,
+    "note": "T=W worker status"
+   },
+   "worker_activity": {
+    "groups": 7,
+    "sum": 54358,
+    "gap_vs_total": 5565,
+    "coverage_pct": 90.71,
+    "note": "T=X worker activity"
+   },
+   "worker_location": {
+    "groups": 8,
+    "sum": 52134,
+    "gap_vs_total": 7789,
+    "coverage_pct": 87.0,
+    "note": "T=Y worker location"
+   },
+   "race": {
+    "groups": 8,
+    "sum": 59923,
+    "gap_vs_total": 0,
+    "coverage_pct": 100.0,
+    "note": "T=R race"
+   },
+   "ownership": {
+    "groups": 4,
+    "sum": 59904,
+    "gap_vs_total": 19,
+    "coverage_pct": 99.97,
+    "note": "T=H ownership"
+   },
+   "nature": {
+    "groups": 9,
+    "sum": 43004,
+    "gap_vs_total": 16919,
+    "coverage_pct": 71.77,
+    "note": "T=N nature of injury"
+   },
+   "part_of_body": {
+    "groups": 7,
+    "sum": 59889,
+    "gap_vs_total": 34,
+    "coverage_pct": 99.94,
+    "note": "T=PA part of body"
+   },
+   "government_industry": {
+    "groups": 17,
+    "sum": 4460,
+    "gap_vs_total": 55463,
+    "coverage_pct": 7.44,
+    "note": "T=9 government industry, not additive with T=1"
+   },
+   "private_industry": {
+    "groups": 20,
+    "sum": 59016,
+    "gap_vs_total": 907,
+    "coverage_pct": 98.49,
+    "note": "T=1 private industry chart, same as industry table"
+   }
+  },
+  "notes": [
+   "T=GE filtered sex chart is not used as denominator because it does not reproduce T=1, T=O or T=S chart totals and has empty mining series in 2020 and 2022.",
+   "Event and industry filters cannot be combined in the public chart API, so event-by-industry crosses are unavailable.",
+   "T=I filters are limited to E, GI, O, PI and SO; sex, age, status, activity and location did not change T=I results in stage 1 probes."
+  ]
+ },
+ "robustness": {
+  "event_denominators": {
+   "overall_known": 52329,
+   "event_known_sum": 52076,
+   "residual": 253,
+   "rows": [
+    {
+     "code": "1XXXXX",
+     "label": "Violence and other injuries by persons or animals",
+     "event_known": 7751,
+     "reallocated_extra": 37.657,
+     "windows": {
+      "night_0000_0759": {
+       "n": 1789,
+       "pct_event_known_within_event": 23.08,
+       "pct_reallocated_within_event": 23.06,
+       "pct_contribution_overall_known": 3.42,
+       "pct_contribution_after_reallocation": 3.43
+      },
+      "daytime_0800_1559": {
+       "n": 3254,
+       "pct_event_known_within_event": 41.98,
+       "pct_reallocated_within_event": 42.05,
+       "pct_contribution_overall_known": 6.22,
+       "pct_contribution_after_reallocation": 6.26
+      },
+      "evening_1600_2359": {
+       "n": 2708,
+       "pct_event_known_within_event": 34.94,
+       "pct_reallocated_within_event": 34.89,
+       "pct_contribution_overall_known": 5.17,
+       "pct_contribution_after_reallocation": 5.19
+      },
+      "late_evening_2000_2359": {
+       "n": 1331,
+       "pct_event_known_within_event": 17.17,
+       "pct_reallocated_within_event": 17.13,
+       "pct_contribution_overall_known": 2.54,
+       "pct_contribution_after_reallocation": 2.55
+      }
+     }
+    },
+    {
+     "code": "2XXXXX",
+     "label": "Transportation incidents",
+     "event_known": 22903,
+     "reallocated_extra": 111.269,
+     "windows": {
+      "night_0000_0759": {
+       "n": 5576,
+       "pct_event_known_within_event": 24.35,
+       "pct_reallocated_within_event": 24.32,
+       "pct_contribution_overall_known": 10.66,
+       "pct_contribution_after_reallocation": 10.69
+      },
+      "daytime_0800_1559": {
+       "n": 11605,
+       "pct_event_known_within_event": 50.67,
+       "pct_reallocated_within_event": 50.7,
+       "pct_contribution_overall_known": 22.18,
+       "pct_contribution_after_reallocation": 22.3
+      },
+      "evening_1600_2359": {
+       "n": 5722,
+       "pct_event_known_within_event": 24.98,
+       "pct_reallocated_within_event": 24.98,
+       "pct_contribution_overall_known": 10.93,
+       "pct_contribution_after_reallocation": 10.99
+      },
+      "late_evening_2000_2359": {
+       "n": 2005,
+       "pct_event_known_within_event": 8.75,
+       "pct_reallocated_within_event": 8.75,
+       "pct_contribution_overall_known": 3.83,
+       "pct_contribution_after_reallocation": 3.85
+      }
+     }
+    },
+    {
+     "code": "3XXXXX",
+     "label": "Fires and explosions",
+     "event_known": 1189,
+     "reallocated_extra": 5.776,
+     "windows": {
+      "night_0000_0759": {
+       "n": 150,
+       "pct_event_known_within_event": 12.62,
+       "pct_reallocated_within_event": 12.64,
+       "pct_contribution_overall_known": 0.29,
+       "pct_contribution_after_reallocation": 0.29
+      },
+      "daytime_0800_1559": {
+       "n": 716,
+       "pct_event_known_within_event": 60.22,
+       "pct_reallocated_within_event": 60.2,
+       "pct_contribution_overall_known": 1.37,
+       "pct_contribution_after_reallocation": 1.37
+      },
+      "evening_1600_2359": {
+       "n": 323,
+       "pct_event_known_within_event": 27.17,
+       "pct_reallocated_within_event": 27.16,
+       "pct_contribution_overall_known": 0.62,
+       "pct_contribution_after_reallocation": 0.62
+      },
+      "late_evening_2000_2359": {
+       "n": 98,
+       "pct_event_known_within_event": 8.24,
+       "pct_reallocated_within_event": 8.24,
+       "pct_contribution_overall_known": 0.19,
+       "pct_contribution_after_reallocation": 0.19
+      }
+     }
+    },
+    {
+     "code": "4XXXXX",
+     "label": "Falls, slips, trips",
+     "event_known": 7888,
+     "reallocated_extra": 38.322,
+     "windows": {
+      "night_0000_0759": {
+       "n": 652,
+       "pct_event_known_within_event": 8.27,
+       "pct_reallocated_within_event": 8.31,
+       "pct_contribution_overall_known": 1.25,
+       "pct_contribution_after_reallocation": 1.26
+      },
+      "daytime_0800_1559": {
+       "n": 5850,
+       "pct_event_known_within_event": 74.16,
+       "pct_reallocated_within_event": 74.08,
+       "pct_contribution_overall_known": 11.18,
+       "pct_contribution_after_reallocation": 11.22
+      },
+      "evening_1600_2359": {
+       "n": 1386,
+       "pct_event_known_within_event": 17.57,
+       "pct_reallocated_within_event": 17.61,
+       "pct_contribution_overall_known": 2.65,
+       "pct_contribution_after_reallocation": 2.67
+      },
+      "late_evening_2000_2359": {
+       "n": 285,
+       "pct_event_known_within_event": 3.61,
+       "pct_reallocated_within_event": 3.64,
+       "pct_contribution_overall_known": 0.54,
+       "pct_contribution_after_reallocation": 0.55
+      }
+     }
+    },
+    {
+     "code": "5XXXXX",
+     "label": "Exposure to harmful substances or environments",
+     "event_known": 4626,
+     "reallocated_extra": 22.474,
+     "windows": {
+      "night_0000_0759": {
+       "n": 481,
+       "pct_event_known_within_event": 10.4,
+       "pct_reallocated_within_event": 10.44,
+       "pct_contribution_overall_known": 0.92,
+       "pct_contribution_after_reallocation": 0.93
+      },
+      "daytime_0800_1559": {
+       "n": 2877,
+       "pct_event_known_within_event": 62.19,
+       "pct_reallocated_within_event": 62.17,
+       "pct_contribution_overall_known": 5.5,
+       "pct_contribution_after_reallocation": 5.52
+      },
+      "evening_1600_2359": {
+       "n": 1268,
+       "pct_event_known_within_event": 27.41,
+       "pct_reallocated_within_event": 27.4,
+       "pct_contribution_overall_known": 2.42,
+       "pct_contribution_after_reallocation": 2.43
+      },
+      "late_evening_2000_2359": {
+       "n": 371,
+       "pct_event_known_within_event": 8.02,
+       "pct_reallocated_within_event": 8.02,
+       "pct_contribution_overall_known": 0.71,
+       "pct_contribution_after_reallocation": 0.71
+      }
+     }
+    },
+    {
+     "code": "6XXXXX",
+     "label": "Contact with objects and equipment",
+     "event_known": 7687,
+     "reallocated_extra": 37.346,
+     "windows": {
+      "night_0000_0759": {
+       "n": 792,
+       "pct_event_known_within_event": 10.3,
+       "pct_reallocated_within_event": 10.34,
+       "pct_contribution_overall_known": 1.51,
+       "pct_contribution_after_reallocation": 1.53
+      },
+      "daytime_0800_1559": {
+       "n": 5307,
+       "pct_event_known_within_event": 69.04,
+       "pct_reallocated_within_event": 68.98,
+       "pct_contribution_overall_known": 10.14,
+       "pct_contribution_after_reallocation": 10.18
+      },
+      "evening_1600_2359": {
+       "n": 1588,
+       "pct_event_known_within_event": 20.66,
+       "pct_reallocated_within_event": 20.68,
+       "pct_contribution_overall_known": 3.03,
+       "pct_contribution_after_reallocation": 3.05
+      },
+      "late_evening_2000_2359": {
+       "n": 379,
+       "pct_event_known_within_event": 4.93,
+       "pct_reallocated_within_event": 4.95,
+       "pct_contribution_overall_known": 0.72,
+       "pct_contribution_after_reallocation": 0.73
+      }
+     }
+    },
+    {
+     "code": "7XXXXX",
+     "label": "Overexertion and bodily reaction",
+     "event_known": 32,
+     "reallocated_extra": 0.155,
+     "windows": {
+      "night_0000_0759": {
+       "n": 1,
+       "pct_event_known_within_event": 3.12,
+       "pct_reallocated_within_event": 3.2,
+       "pct_contribution_overall_known": 0.0,
+       "pct_contribution_after_reallocation": 0.0
+      },
+      "daytime_0800_1559": {
+       "n": 30,
+       "pct_event_known_within_event": 93.75,
+       "pct_reallocated_within_event": 93.57,
+       "pct_contribution_overall_known": 0.06,
+       "pct_contribution_after_reallocation": 0.06
+      },
+      "evening_1600_2359": {
+       "n": 1,
+       "pct_event_known_within_event": 3.12,
+       "pct_reallocated_within_event": 3.23,
+       "pct_contribution_overall_known": 0.0,
+       "pct_contribution_after_reallocation": 0.0
+      },
+      "late_evening_2000_2359": {
+       "n": 1,
+       "pct_event_known_within_event": 3.12,
+       "pct_reallocated_within_event": 3.15,
+       "pct_contribution_overall_known": 0.0,
+       "pct_contribution_after_reallocation": 0.0
+      }
+     }
+    }
+   ],
+   "max_abs_diff_within_event_vs_reallocated_pp": 0.18,
+   "max_abs_diff_contribution_pre_vs_post_reallocation_pp": 0.12,
+   "contribution_sum_pre_reallocation_pct": 99.52,
+   "contribution_sum_post_reallocation_pct": 100.0
+  },
+  "chart_total_denominator_ranking": {
+   "event": {
+    "n_groups_total100": 7,
+    "spearman_known_vs_chart_total": {
+     "rho": 0.1071,
+     "p": 0.819151
+    },
+    "top5_known_daytime": [
+     {
+      "code": "7XXXXX",
+      "label": "Overexertion and bodily reaction",
+      "value": 93.75
+     },
+     {
+      "code": "4XXXXX",
+      "label": "Falls, slips, trips",
+      "value": 74.16
+     },
+     {
+      "code": "6XXXXX",
+      "label": "Contact with objects and equipment",
+      "value": 69.04
+     },
+     {
+      "code": "5XXXXX",
+      "label": "Exposure to harmful substances or environments",
+      "value": 62.19
+     },
+     {
+      "code": "3XXXXX",
+      "label": "Fires and explosions",
+      "value": 60.22
+     }
+    ],
+    "top5_chart_total_daytime_lower": [
+     {
+      "code": "6XXXXX",
+      "label": "Contact with objects and equipment",
+      "value": 60.83
+     },
+     {
+      "code": "4XXXXX",
+      "label": "Falls, slips, trips",
+      "value": 60.6
+     },
+     {
+      "code": "3XXXXX",
+      "label": "Fires and explosions",
+      "value": 52.96
+     },
+     {
+      "code": "2XXXXX",
+      "label": "Transportation incidents",
+      "value": 48.45
+     },
+     {
+      "code": "5XXXXX",
+      "label": "Exposure to harmful substances or environments",
+      "value": 44.06
+     }
+    ],
+    "top5_overlap": 4,
+    "rows_with_denominators": [
+     {
+      "code": "1XXXXX",
+      "label": "Violence and other injuries by persons or animals",
+      "total": 9492,
+      "time_known": 7751,
+      "day_n": 3254,
+      "pct_known_day": 41.98,
+      "pct_chart_total_lower": 34.28,
+      "pct_chart_total_upper": 52.62
+     },
+     {
+      "code": "2XXXXX",
+      "label": "Transportation incidents",
+      "total": 23951,
+      "time_known": 22903,
+      "day_n": 11605,
+      "pct_known_day": 50.67,
+      "pct_chart_total_lower": 48.45,
+      "pct_chart_total_upper": 52.83
+     },
+     {
+      "code": "3XXXXX",
+      "label": "Fires and explosions",
+      "total": 1352,
+      "time_known": 1189,
+      "day_n": 716,
+      "pct_known_day": 60.22,
+      "pct_chart_total_lower": 52.96,
+      "pct_chart_total_upper": 65.01
+     },
+     {
+      "code": "4XXXXX",
+      "label": "Falls, slips, trips",
+      "total": 9654,
+      "time_known": 7888,
+      "day_n": 5850,
+      "pct_known_day": 74.16,
+      "pct_chart_total_lower": 60.6,
+      "pct_chart_total_upper": 78.89
+     },
+     {
+      "code": "5XXXXX",
+      "label": "Exposure to harmful substances or environments",
+      "total": 6529,
+      "time_known": 4626,
+      "day_n": 2877,
+      "pct_known_day": 62.19,
+      "pct_chart_total_lower": 44.06,
+      "pct_chart_total_upper": 73.21
+     },
+     {
+      "code": "6XXXXX",
+      "label": "Contact with objects and equipment",
+      "total": 8724,
+      "time_known": 7687,
+      "day_n": 5307,
+      "pct_known_day": 69.04,
+      "pct_chart_total_lower": 60.83,
+      "pct_chart_total_upper": 72.72
+     },
+     {
+      "code": "7XXXXX",
+      "label": "Overexertion and bodily reaction",
+      "total": 141,
+      "time_known": 32,
+      "day_n": 30,
+      "pct_known_day": 93.75,
+      "pct_chart_total_lower": 21.28,
+      "pct_chart_total_upper": 98.58
+     }
+    ]
+   },
+   "industry": {
+    "n_groups_total100": 19,
+    "spearman_known_vs_chart_total": {
+     "rho": 0.9439,
+     "p": 1.334e-09
+    },
+    "top5_known_daytime": [
+     {
+      "code": "SP2FIN",
+      "label": "Finance and insurance",
+      "value": 77.46
+     },
+     {
+      "code": "SP2UTL",
+      "label": "Utilities",
+      "value": 75.0
+     },
+     {
+      "code": "GP2CON",
+      "label": "Construction",
+      "value": 71.85
+     },
+     {
+      "code": "SP2RRL",
+      "label": "Real estate and rental and leasing",
+      "value": 67.22
+     },
+     {
+      "code": "SP2EDS",
+      "label": "Educational services",
+      "value": 67.19
+     }
+    ],
+    "top5_chart_total_daytime_lower": [
+     {
+      "code": "GP2CON",
+      "label": "Construction",
+      "value": 62.67
+     },
+     {
+      "code": "SP2UTL",
+      "label": "Utilities",
+      "value": 61.89
+     },
+     {
+      "code": "SP2ADW",
+      "label": "Administrative and waste services",
+      "value": 59.0
+     },
+     {
+      "code": "SP2FIN",
+      "label": "Finance and insurance",
+      "value": 56.9
+     },
+     {
+      "code": "SP2WHT",
+      "label": "Wholesale trade",
+      "value": 56.16
+     }
+    ],
+    "top5_overlap": 3,
+    "rows_with_denominators": [
+     {
+      "code": "GP2AFH",
+      "label": "Agriculture, forestry, fishing and hunting",
+      "total": 6467,
+      "time_known": 5414,
+      "day_n": 3282,
+      "pct_known_day": 60.62,
+      "pct_chart_total_lower": 50.75,
+      "pct_chart_total_upper": 67.03
+     },
+     {
+      "code": "GP2MIN",
+      "label": "Mining",
+      "total": 1539,
+      "time_known": 1418,
+      "day_n": 750,
+      "pct_known_day": 52.89,
+      "pct_chart_total_lower": 48.73,
+      "pct_chart_total_upper": 56.6
+     },
+     {
+      "code": "GP2CON",
+      "label": "Construction",
+      "total": 11732,
+      "time_known": 10234,
+      "day_n": 7353,
+      "pct_known_day": 71.85,
+      "pct_chart_total_lower": 62.67,
+      "pct_chart_total_upper": 75.44
+     },
+     {
+      "code": "GP2MFG",
+      "label": "Manufacturing",
+      "total": 4104,
+      "time_known": 3630,
+      "day_n": 2064,
+      "pct_known_day": 56.86,
+      "pct_chart_total_lower": 50.29,
+      "pct_chart_total_upper": 61.84
+     },
+     {
+      "code": "SP2UTL",
+      "label": "Utilities",
+      "total": 509,
+      "time_known": 420,
+      "day_n": 315,
+      "pct_known_day": 75.0,
+      "pct_chart_total_lower": 61.89,
+      "pct_chart_total_upper": 79.37
+     },
+     {
+      "code": "SP2WHT",
+      "label": "Wholesale trade",
+      "total": 2199,
+      "time_known": 1993,
+      "day_n": 1235,
+      "pct_known_day": 61.97,
+      "pct_chart_total_lower": 56.16,
+      "pct_chart_total_upper": 65.53
+     },
+     {
+      "code": "SP2RET",
+      "label": "Retail trade",
+      "total": 3324,
+      "time_known": 2886,
+      "day_n": 1352,
+      "pct_known_day": 46.85,
+      "pct_chart_total_lower": 40.67,
+      "pct_chart_total_upper": 53.85
+     },
+     {
+      "code": "SP2TRW",
+      "label": "Transportation and warehousing",
+      "total": 10526,
+      "time_known": 9707,
+      "day_n": 4219,
+      "pct_known_day": 43.46,
+      "pct_chart_total_lower": 40.08,
+      "pct_chart_total_upper": 47.86
+     },
+     {
+      "code": "SP2INF",
+      "label": "Information",
+      "total": 495,
+      "time_known": 421,
+      "day_n": 209,
+      "pct_known_day": 49.64,
+      "pct_chart_total_lower": 42.22,
+      "pct_chart_total_upper": 57.17
+     },
+     {
+      "code": "SP2FIN",
+      "label": "Finance and insurance",
+      "total": 290,
+      "time_known": 213,
+      "day_n": 165,
+      "pct_known_day": 77.46,
+      "pct_chart_total_lower": 56.9,
+      "pct_chart_total_upper": 83.45
+     },
+     {
+      "code": "SP2RRL",
+      "label": "Real estate and rental and leasing",
+      "total": 915,
+      "time_known": 729,
+      "day_n": 490,
+      "pct_known_day": 67.22,
+      "pct_chart_total_lower": 53.55,
+      "pct_chart_total_upper": 73.88
+     },
+     {
+      "code": "SP2PST",
+      "label": "Professional and technical services",
+      "total": 960,
+      "time_known": 796,
+      "day_n": 527,
+      "pct_known_day": 66.21,
+      "pct_chart_total_lower": 54.9,
+      "pct_chart_total_upper": 71.98
+     },
+     {
+      "code": "SP2ADW",
+      "label": "Administrative and waste services",
+      "total": 5285,
+      "time_known": 4690,
+      "day_n": 3118,
+      "pct_known_day": 66.48,
+      "pct_chart_total_lower": 59.0,
+      "pct_chart_total_upper": 70.26
+     },
+     {
+      "code": "SP2EDS",
+      "label": "Educational services",
+      "total": 941,
+      "time_known": 762,
+      "day_n": 512,
+      "pct_known_day": 67.19,
+      "pct_chart_total_lower": 54.41,
+      "pct_chart_total_upper": 73.43
+     },
+     {
+      "code": "SP2HSA",
+      "label": "Health care and social assistance",
+      "total": 1662,
+      "time_known": 1325,
+      "day_n": 689,
+      "pct_known_day": 52.0,
+      "pct_chart_total_lower": 41.46,
+      "pct_chart_total_upper": 61.73
+     },
+     {
+      "code": "SP2AER",
+      "label": "Arts, entertainment, and recreation",
+      "total": 1069,
+      "time_known": 879,
+      "day_n": 454,
+      "pct_known_day": 51.65,
+      "pct_chart_total_lower": 42.47,
+      "pct_chart_total_upper": 60.24
+     },
+     {
+      "code": "SP2AFS",
+      "label": "Accommodation and food services",
+      "total": 2008,
+      "time_known": 1653,
+      "day_n": 484,
+      "pct_known_day": 29.28,
+      "pct_chart_total_lower": 24.1,
+      "pct_chart_total_upper": 41.78
+     },
+     {
+      "code": "SP2OTS",
+      "label": "Other services",
+      "total": 2450,
+      "time_known": 1979,
+      "day_n": 1224,
+      "pct_known_day": 61.85,
+      "pct_chart_total_lower": 49.96,
+      "pct_chart_total_upper": 69.18
+     },
+     {
+      "code": "SP2PAD",
+      "label": "Public administration",
+      "total": 2526,
+      "time_known": 2249,
+      "day_n": 907,
+      "pct_known_day": 40.33,
+      "pct_chart_total_lower": 35.91,
+      "pct_chart_total_upper": 46.87
+     }
+    ]
+   },
+   "occupation": {
+    "n_groups_total100": 23,
+    "spearman_known_vs_chart_total": {
+     "rho": 0.6028,
+     "p": 0.00233324
+    },
+    "top5_known_daytime": [
+     {
+      "code": "23XXXX",
+      "label": "Legal",
+      "value": 82.09
+     },
+     {
+      "code": "37XXXX",
+      "label": "Building and grounds cleaning and maintenance",
+      "value": 74.14
+     },
+     {
+      "code": "15XXXX",
+      "label": "Computer and mathematical",
+      "value": 72.73
+     },
+     {
+      "code": "47XXXX",
+      "label": "Construction and extraction",
+      "value": 71.08
+     },
+     {
+      "code": "17XXXX",
+      "label": "Architecture and engineering",
+      "value": 69.88
+     }
+    ],
+    "top5_chart_total_daytime_lower": [
+     {
+      "code": "37XXXX",
+      "label": "Building and grounds cleaning and maintenance",
+      "value": 64.28
+     },
+     {
+      "code": "47XXXX",
+      "label": "Construction and extraction",
+      "value": 62.08
+     },
+     {
+      "code": "17XXXX",
+      "label": "Architecture and engineering",
+      "value": 56.9
+     },
+     {
+      "code": "49XXXX",
+      "label": "Installation, maintenance, and repair",
+      "value": 55.67
+     },
+     {
+      "code": "45XXXX",
+      "label": "Farming, fishing, and forestry",
+      "value": 55.24
+     }
+    ],
+    "top5_overlap": 3,
+    "rows_with_denominators": [
+     {
+      "code": "11XXXX",
+      "label": "Management",
+      "total": 4705,
+      "time_known": 3789,
+      "day_n": 2160,
+      "pct_known_day": 57.01,
+      "pct_chart_total_lower": 45.91,
+      "pct_chart_total_upper": 65.38
+     },
+     {
+      "code": "13XXXX",
+      "label": "Business and financial operations",
+      "total": 337,
+      "time_known": 250,
+      "day_n": 168,
+      "pct_known_day": 67.2,
+      "pct_chart_total_lower": 49.85,
+      "pct_chart_total_upper": 75.67
+     },
+     {
+      "code": "15XXXX",
+      "label": "Computer and mathematical",
+      "total": 129,
+      "time_known": 55,
+      "day_n": 40,
+      "pct_known_day": 72.73,
+      "pct_chart_total_lower": 31.01,
+      "pct_chart_total_upper": 88.37
+     },
+     {
+      "code": "17XXXX",
+      "label": "Architecture and engineering",
+      "total": 420,
+      "time_known": 342,
+      "day_n": 239,
+      "pct_known_day": 69.88,
+      "pct_chart_total_lower": 56.9,
+      "pct_chart_total_upper": 75.48
+     },
+     {
+      "code": "19XXXX",
+      "label": "Life, physical, and social science",
+      "total": 206,
+      "time_known": 112,
+      "day_n": 73,
+      "pct_known_day": 65.18,
+      "pct_chart_total_lower": 35.44,
+      "pct_chart_total_upper": 81.07
+     },
+     {
+      "code": "21XXXX",
+      "label": "Community and social services",
+      "total": 346,
+      "time_known": 246,
+      "day_n": 161,
+      "pct_known_day": 65.45,
+      "pct_chart_total_lower": 46.53,
+      "pct_chart_total_upper": 75.43
+     },
+     {
+      "code": "23XXXX",
+      "label": "Legal",
+      "total": 134,
+      "time_known": 67,
+      "day_n": 55,
+      "pct_known_day": 82.09,
+      "pct_chart_total_lower": 41.04,
+      "pct_chart_total_upper": 91.04
+     },
+     {
+      "code": "25XXXX",
+      "label": "Education, training, and library",
+      "total": 298,
+      "time_known": 206,
+      "day_n": 143,
+      "pct_known_day": 69.42,
+      "pct_chart_total_lower": 47.99,
+      "pct_chart_total_upper": 78.86
+     },
+     {
+      "code": "27XXXX",
+      "label": "Arts, design, entertainment, sports, and media",
+      "total": 611,
+      "time_known": 479,
+      "day_n": 195,
+      "pct_known_day": 40.71,
+      "pct_chart_total_lower": 31.91,
+      "pct_chart_total_upper": 53.52
+     },
+     {
+      "code": "29XXXX",
+      "label": "Healthcare practitioners and technical",
+      "total": 701,
+      "time_known": 545,
+      "day_n": 259,
+      "pct_known_day": 47.52,
+      "pct_chart_total_lower": 36.95,
+      "pct_chart_total_upper": 59.2
+     },
+     {
+      "code": "31XXXX",
+      "label": "Healthcare support",
+      "total": 332,
+      "time_known": 212,
+      "day_n": 123,
+      "pct_known_day": 58.02,
+      "pct_chart_total_lower": 37.05,
+      "pct_chart_total_upper": 73.19
+     },
+     {
+      "code": "33XXXX",
+      "label": "Protective service",
+      "total": 3102,
+      "time_known": 2815,
+      "day_n": 937,
+      "pct_known_day": 33.29,
+      "pct_chart_total_lower": 30.21,
+      "pct_chart_total_upper": 39.46
+     },
+     {
+      "code": "35XXXX",
+      "label": "Food preparation and serving related",
+      "total": 969,
+      "time_known": 759,
+      "day_n": 239,
+      "pct_known_day": 31.49,
+      "pct_chart_total_lower": 24.66,
+      "pct_chart_total_upper": 46.34
+     },
+     {
+      "code": "37XXXX",
+      "label": "Building and grounds cleaning and maintenance",
+      "total": 3667,
+      "time_known": 3179,
+      "day_n": 2357,
+      "pct_known_day": 74.14,
+      "pct_chart_total_lower": 64.28,
+      "pct_chart_total_upper": 77.58
+     },
+     {
+      "code": "39XXXX",
+      "label": "Personal care and service",
+      "total": 729,
+      "time_known": 565,
+      "day_n": 326,
+      "pct_known_day": 57.7,
+      "pct_chart_total_lower": 44.72,
+      "pct_chart_total_upper": 67.22
+     },
+     {
+      "code": "41XXXX",
+      "label": "Sales and related",
+      "total": 2731,
+      "time_known": 2346,
+      "day_n": 1089,
+      "pct_known_day": 46.42,
+      "pct_chart_total_lower": 39.88,
+      "pct_chart_total_upper": 53.97
+     },
+     {
+      "code": "43XXXX",
+      "label": "Office and administrative support",
+      "total": 1023,
+      "time_known": 870,
+      "day_n": 514,
+      "pct_known_day": 59.08,
+      "pct_chart_total_lower": 50.24,
+      "pct_chart_total_upper": 65.2
+     },
+     {
+      "code": "45XXXX",
+      "label": "Farming, fishing, and forestry",
+      "total": 3108,
+      "time_known": 2689,
+      "day_n": 1717,
+      "pct_known_day": 63.85,
+      "pct_chart_total_lower": 55.24,
+      "pct_chart_total_upper": 68.73
+     },
+     {
+      "code": "47XXXX",
+      "label": "Construction and extraction",
+      "total": 11326,
+      "time_known": 9892,
+      "day_n": 7031,
+      "pct_known_day": 71.08,
+      "pct_chart_total_lower": 62.08,
+      "pct_chart_total_upper": 74.74
+     },
+     {
+      "code": "49XXXX",
+      "label": "Installation, maintenance, and repair",
+      "total": 4911,
+      "time_known": 4193,
+      "day_n": 2734,
+      "pct_known_day": 65.2,
+      "pct_chart_total_lower": 55.67,
+      "pct_chart_total_upper": 70.29
+     },
+     {
+      "code": "51XXXX",
+      "label": "Production",
+      "total": 2759,
+      "time_known": 2369,
+      "day_n": 1364,
+      "pct_known_day": 57.58,
+      "pct_chart_total_lower": 49.44,
+      "pct_chart_total_upper": 63.57
+     },
+     {
+      "code": "53XXXX",
+      "label": "Transportation and material moving",
+      "total": 16562,
+      "time_known": 15352,
+      "day_n": 7428,
+      "pct_known_day": 48.38,
+      "pct_chart_total_lower": 44.85,
+      "pct_chart_total_upper": 52.16
+     },
+     {
+      "code": "55XXXX",
+      "label": "Military specific",
+      "total": 588,
+      "time_known": 462,
+      "day_n": 190,
+      "pct_known_day": 41.13,
+      "pct_chart_total_lower": 32.31,
+      "pct_chart_total_upper": 53.74
+     }
+    ]
+   },
+   "source": {
+    "n_groups_total100": 9,
+    "spearman_known_vs_chart_total": {
+     "rho": 0.9,
+     "p": 0.000943062
+    },
+    "top5_known_daytime": [
+     {
+      "code": "7XXXXX",
+      "label": "Tools, instruments, and equipment",
+      "value": 80.5
+     },
+     {
+      "code": "4XXXXX",
+      "label": "Parts and materials",
+      "value": 71.25
+     },
+     {
+      "code": "6XXXXX",
+      "label": "Structures and surfaces",
+      "value": 70.66
+     },
+     {
+      "code": "3XXXXX",
+      "label": "Machinery",
+      "value": 67.61
+     },
+     {
+      "code": "2XXXXX",
+      "label": "Containers, furniture, and fixtures",
+      "value": 67.31
+     }
+    ],
+    "top5_chart_total_daytime_lower": [
+     {
+      "code": "7XXXXX",
+      "label": "Tools, instruments, and equipment",
+      "value": 66.65
+     },
+     {
+      "code": "4XXXXX",
+      "label": "Parts and materials",
+      "value": 64.02
+     },
+     {
+      "code": "3XXXXX",
+      "label": "Machinery",
+      "value": 61.29
+     },
+     {
+      "code": "6XXXXX",
+      "label": "Structures and surfaces",
+      "value": 58.5
+     },
+     {
+      "code": "2XXXXX",
+      "label": "Containers, furniture, and fixtures",
+      "value": 56.53
+     }
+    ],
+    "top5_overlap": 5,
+    "rows_with_denominators": [
+     {
+      "code": "1XXXXX",
+      "label": "Chemicals and chemical products",
+      "total": 3877,
+      "time_known": 2406,
+      "day_n": 1256,
+      "pct_known_day": 52.2,
+      "pct_chart_total_lower": 32.4,
+      "pct_chart_total_upper": 70.34
+     },
+     {
+      "code": "2XXXXX",
+      "label": "Containers, furniture, and fixtures",
+      "total": 987,
+      "time_known": 829,
+      "day_n": 558,
+      "pct_known_day": 67.31,
+      "pct_chart_total_lower": 56.53,
+      "pct_chart_total_upper": 72.54
+     },
+     {
+      "code": "3XXXXX",
+      "label": "Machinery",
+      "total": 4373,
+      "time_known": 3964,
+      "day_n": 2680,
+      "pct_known_day": 67.61,
+      "pct_chart_total_lower": 61.29,
+      "pct_chart_total_upper": 70.64
+     },
+     {
+      "code": "4XXXXX",
+      "label": "Parts and materials",
+      "total": 2357,
+      "time_known": 2118,
+      "day_n": 1509,
+      "pct_known_day": 71.25,
+      "pct_chart_total_lower": 64.02,
+      "pct_chart_total_upper": 74.16
+     },
+     {
+      "code": "5XXXXX",
+      "label": "Persons, plants, animals, and minerals",
+      "total": 11896,
+      "time_known": 9807,
+      "day_n": 4829,
+      "pct_known_day": 49.24,
+      "pct_chart_total_lower": 40.59,
+      "pct_chart_total_upper": 58.15
+     },
+     {
+      "code": "6XXXXX",
+      "label": "Structures and surfaces",
+      "total": 7143,
+      "time_known": 5914,
+      "day_n": 4179,
+      "pct_known_day": 70.66,
+      "pct_chart_total_lower": 58.5,
+      "pct_chart_total_upper": 75.71
+     },
+     {
+      "code": "7XXXXX",
+      "label": "Tools, instruments, and equipment",
+      "total": 2291,
+      "time_known": 1897,
+      "day_n": 1527,
+      "pct_known_day": 80.5,
+      "pct_chart_total_lower": 66.65,
+      "pct_chart_total_upper": 83.85
+     },
+     {
+      "code": "8XXXXX",
+      "label": "Vehicles",
+      "total": 25706,
+      "time_known": 24404,
+      "day_n": 12570,
+      "pct_known_day": 51.51,
+      "pct_chart_total_lower": 48.9,
+      "pct_chart_total_upper": 53.96
+     },
+     {
+      "code": "9XXXXX",
+      "label": "Other sources",
+      "total": 1293,
+      "time_known": 938,
+      "day_n": 589,
+      "pct_known_day": 62.79,
+      "pct_chart_total_lower": 45.55,
+      "pct_chart_total_upper": 73.01
+     }
+    ]
+   }
+  },
+  "exclude_high_missing": {
+   "event_remove_overexertion_and_exposure": {
+    "removed": [
+     "7XXXXX",
+     "5XXXXX"
+    ],
+    "n_groups": 5,
+    "n_known": 47418,
+    "test": {
+     "chi2": 3637.451,
+     "df": 20,
+     "p": 0.0,
+     "n": 47418,
+     "cramers_v": 0.1385,
+     "min_expected": 80.766,
+     "cells_expected_lt5": 0
+    },
+    "codes": [
+     "1XXXXX",
+     "2XXXXX",
+     "3XXXXX",
+     "4XXXXX",
+     "6XXXXX"
+    ]
+   },
+   "event_remove_missing_gt30": {
+    "removed": [
+     "7XXXXX"
+    ],
+    "n_groups": 6,
+    "n_known": 52044,
+    "test": {
+     "chi2": 3954.104,
+     "df": 25,
+     "p": 0.0,
+     "n": 52044,
+     "cramers_v": 0.1233,
+     "min_expected": 78.156,
+     "cells_expected_lt5": 0
+    },
+    "codes": [
+     "1XXXXX",
+     "2XXXXX",
+     "3XXXXX",
+     "4XXXXX",
+     "5XXXXX",
+     "6XXXXX"
+    ]
+   },
+   "occupation_remove_missing_gt30": {
+    "removed": [
+     "15XXXX",
+     "19XXXX",
+     "23XXXX",
+     "25XXXX",
+     "31XXXX"
+    ],
+    "n_groups": 18,
+    "n_known": 51142,
+    "test": {
+     "chi2": 5408.653,
+     "df": 85,
+     "p": 0.0,
+     "n": 51142,
+     "cramers_v": 0.1454,
+     "min_expected": 16.268,
+     "cells_expected_lt5": 0
+    },
+    "codes": [
+     "11XXXX",
+     "13XXXX",
+     "17XXXX",
+     "21XXXX",
+     "27XXXX",
+     "29XXXX",
+     "33XXXX",
+     "35XXXX",
+     "37XXXX",
+     "39XXXX",
+     "41XXXX",
+     "43XXXX",
+     "45XXXX",
+     "47XXXX",
+     "49XXXX",
+     "51XXXX",
+     "53XXXX",
+     "55XXXX"
+    ]
+   },
+   "industry_missing_gt30_count_total100": 0,
+   "industry_small_lt100_missing_gt30_groups": [
+    {
+     "code": "SP2MCE",
+     "label": "Management of companies and enterprises",
+     "total": 15,
+     "missing_pct": 46.67
+    }
+   ],
+   "source_missing_gt30_count": 1
+  },
+  "merge_small_occupations": {
+   "threshold_total_lt": 200,
+   "merged_codes": [
+    "15XXXX",
+    "23XXXX"
+   ],
+   "merged_group": {
+    "code": "OTHER_SMALL",
+    "label": "Other small occupations (total <200)",
+    "total": 263,
+    "time_known": 122,
+    "time_missing": 141,
+    "missing_pct": 53.61,
+    "day_n": 95,
+    "day_pct": 77.87
+   },
+   "n_groups_after": 22,
+   "n_known_after": 51794,
+   "test": {
+    "chi2": 5514.029,
+    "df": 105,
+    "p": 0.0,
+    "n": 51794,
+    "cramers_v": 0.1459,
+    "min_expected": 7.348,
+    "cells_expected_lt5": 0
+   },
+   "top5_daytime_after": [
+    {
+     "code": "OTHER_SMALL",
+     "label": "Other small occupations (total <200)",
+     "value": 77.87
+    },
+    {
+     "code": "37XXXX",
+     "label": "Building and grounds cleaning and maintenance",
+     "value": 74.14
+    },
+    {
+     "code": "47XXXX",
+     "label": "Construction and extraction",
+     "value": 71.08
+    },
+    {
+     "code": "17XXXX",
+     "label": "Architecture and engineering",
+     "value": 69.88
+    },
+    {
+     "code": "25XXXX",
+     "label": "Education, training, and library",
+     "value": 69.42
+    }
+   ]
+  },
+  "sample_thresholds": {
+   "event": {
+    "100": {
+     "n_eligible": 7,
+     "top5_daytime": [
+      {
+       "code": "7XXXXX",
+       "label": "Overexertion and bodily reaction",
+       "value": 93.75
+      },
+      {
+       "code": "4XXXXX",
+       "label": "Falls, slips, trips",
+       "value": 74.16
+      },
+      {
+       "code": "6XXXXX",
+       "label": "Contact with objects and equipment",
+       "value": 69.04
+      },
+      {
+       "code": "5XXXXX",
+       "label": "Exposure to harmful substances or environments",
+       "value": 62.19
+      },
+      {
+       "code": "3XXXXX",
+       "label": "Fires and explosions",
+       "value": 60.22
+      }
+     ],
+     "top5_missing": [
+      {
+       "code": "7XXXXX",
+       "label": "Overexertion and bodily reaction",
+       "value": 77.3
+      },
+      {
+       "code": "5XXXXX",
+       "label": "Exposure to harmful substances or environments",
+       "value": 29.15
+      },
+      {
+       "code": "1XXXXX",
+       "label": "Violence and other injuries by persons or animals",
+       "value": 18.34
+      },
+      {
+       "code": "4XXXXX",
+       "label": "Falls, slips, trips",
+       "value": 18.29
+      },
+      {
+       "code": "3XXXXX",
+       "label": "Fires and explosions",
+       "value": 12.06
+      }
+     ],
+     "day_time_changed_vs_100": false,
+     "missing_changed_vs_100": false
+    },
+    "500": {
+     "n_eligible": 6,
+     "top5_daytime": [
+      {
+       "code": "4XXXXX",
+       "label": "Falls, slips, trips",
+       "value": 74.16
+      },
+      {
+       "code": "6XXXXX",
+       "label": "Contact with objects and equipment",
+       "value": 69.04
+      },
+      {
+       "code": "5XXXXX",
+       "label": "Exposure to harmful substances or environments",
+       "value": 62.19
+      },
+      {
+       "code": "3XXXXX",
+       "label": "Fires and explosions",
+       "value": 60.22
+      },
+      {
+       "code": "2XXXXX",
+       "label": "Transportation incidents",
+       "value": 50.67
+      }
+     ],
+     "top5_missing": [
+      {
+       "code": "5XXXXX",
+       "label": "Exposure to harmful substances or environments",
+       "value": 29.15
+      },
+      {
+       "code": "1XXXXX",
+       "label": "Violence and other injuries by persons or animals",
+       "value": 18.34
+      },
+      {
+       "code": "4XXXXX",
+       "label": "Falls, slips, trips",
+       "value": 18.29
+      },
+      {
+       "code": "3XXXXX",
+       "label": "Fires and explosions",
+       "value": 12.06
+      },
+      {
+       "code": "6XXXXX",
+       "label": "Contact with objects and equipment",
+       "value": 11.89
+      }
+     ],
+     "day_time_changed_vs_100": true,
+     "missing_changed_vs_100": true
+    }
+   },
+   "industry": {
+    "100": {
+     "n_eligible": 19,
+     "top5_daytime": [
+      {
+       "code": "SP2FIN",
+       "label": "Finance and insurance",
+       "value": 77.46
+      },
+      {
+       "code": "SP2UTL",
+       "label": "Utilities",
+       "value": 75.0
+      },
+      {
+       "code": "GP2CON",
+       "label": "Construction",
+       "value": 71.85
+      },
+      {
+       "code": "SP2RRL",
+       "label": "Real estate and rental and leasing",
+       "value": 67.22
+      },
+      {
+       "code": "SP2EDS",
+       "label": "Educational services",
+       "value": 67.19
+      }
+     ],
+     "top5_missing": [
+      {
+       "code": "SP2FIN",
+       "label": "Finance and insurance",
+       "value": 26.55
+      },
+      {
+       "code": "SP2RRL",
+       "label": "Real estate and rental and leasing",
+       "value": 20.33
+      },
+      {
+       "code": "SP2HSA",
+       "label": "Health care and social assistance",
+       "value": 20.28
+      },
+      {
+       "code": "SP2OTS",
+       "label": "Other services",
+       "value": 19.22
+      },
+      {
+       "code": "SP2EDS",
+       "label": "Educational services",
+       "value": 19.02
+      }
+     ],
+     "day_time_changed_vs_100": false,
+     "missing_changed_vs_100": false
+    },
+    "500": {
+     "n_eligible": 17,
+     "top5_daytime": [
+      {
+       "code": "SP2UTL",
+       "label": "Utilities",
+       "value": 75.0
+      },
+      {
+       "code": "GP2CON",
+       "label": "Construction",
+       "value": 71.85
+      },
+      {
+       "code": "SP2RRL",
+       "label": "Real estate and rental and leasing",
+       "value": 67.22
+      },
+      {
+       "code": "SP2EDS",
+       "label": "Educational services",
+       "value": 67.19
+      },
+      {
+       "code": "SP2ADW",
+       "label": "Administrative and waste services",
+       "value": 66.48
+      }
+     ],
+     "top5_missing": [
+      {
+       "code": "SP2RRL",
+       "label": "Real estate and rental and leasing",
+       "value": 20.33
+      },
+      {
+       "code": "SP2HSA",
+       "label": "Health care and social assistance",
+       "value": 20.28
+      },
+      {
+       "code": "SP2OTS",
+       "label": "Other services",
+       "value": 19.22
+      },
+      {
+       "code": "SP2EDS",
+       "label": "Educational services",
+       "value": 19.02
+      },
+      {
+       "code": "SP2AER",
+       "label": "Arts, entertainment, and recreation",
+       "value": 17.77
+      }
+     ],
+     "day_time_changed_vs_100": true,
+     "missing_changed_vs_100": true
+    }
+   },
+   "occupation": {
+    "100": {
+     "n_eligible": 23,
+     "top5_daytime": [
+      {
+       "code": "23XXXX",
+       "label": "Legal",
+       "value": 82.09
+      },
+      {
+       "code": "37XXXX",
+       "label": "Building and grounds cleaning and maintenance",
+       "value": 74.14
+      },
+      {
+       "code": "15XXXX",
+       "label": "Computer and mathematical",
+       "value": 72.73
+      },
+      {
+       "code": "47XXXX",
+       "label": "Construction and extraction",
+       "value": 71.08
+      },
+      {
+       "code": "17XXXX",
+       "label": "Architecture and engineering",
+       "value": 69.88
+      }
+     ],
+     "top5_missing": [
+      {
+       "code": "15XXXX",
+       "label": "Computer and mathematical",
+       "value": 57.36
+      },
+      {
+       "code": "23XXXX",
+       "label": "Legal",
+       "value": 50.0
+      },
+      {
+       "code": "19XXXX",
+       "label": "Life, physical, and social science",
+       "value": 45.63
+      },
+      {
+       "code": "31XXXX",
+       "label": "Healthcare support",
+       "value": 36.14
+      },
+      {
+       "code": "25XXXX",
+       "label": "Education, training, and library",
+       "value": 30.87
+      }
+     ],
+     "day_time_changed_vs_100": false,
+     "missing_changed_vs_100": false
+    },
+    "500": {
+     "n_eligible": 15,
+     "top5_daytime": [
+      {
+       "code": "37XXXX",
+       "label": "Building and grounds cleaning and maintenance",
+       "value": 74.14
+      },
+      {
+       "code": "47XXXX",
+       "label": "Construction and extraction",
+       "value": 71.08
+      },
+      {
+       "code": "49XXXX",
+       "label": "Installation, maintenance, and repair",
+       "value": 65.2
+      },
+      {
+       "code": "45XXXX",
+       "label": "Farming, fishing, and forestry",
+       "value": 63.85
+      },
+      {
+       "code": "43XXXX",
+       "label": "Office and administrative support",
+       "value": 59.08
+      }
+     ],
+     "top5_missing": [
+      {
+       "code": "39XXXX",
+       "label": "Personal care and service",
+       "value": 22.5
+      },
+      {
+       "code": "29XXXX",
+       "label": "Healthcare practitioners and technical",
+       "value": 22.25
+      },
+      {
+       "code": "35XXXX",
+       "label": "Food preparation and serving related",
+       "value": 21.67
+      },
+      {
+       "code": "27XXXX",
+       "label": "Arts, design, entertainment, sports, and media",
+       "value": 21.6
+      },
+      {
+       "code": "55XXXX",
+       "label": "Military specific",
+       "value": 21.43
+      }
+     ],
+     "day_time_changed_vs_100": true,
+     "missing_changed_vs_100": true
+    }
+   },
+   "source": {
+    "100": {
+     "n_eligible": 9,
+     "top5_daytime": [
+      {
+       "code": "7XXXXX",
+       "label": "Tools, instruments, and equipment",
+       "value": 80.5
+      },
+      {
+       "code": "4XXXXX",
+       "label": "Parts and materials",
+       "value": 71.25
+      },
+      {
+       "code": "6XXXXX",
+       "label": "Structures and surfaces",
+       "value": 70.66
+      },
+      {
+       "code": "3XXXXX",
+       "label": "Machinery",
+       "value": 67.61
+      },
+      {
+       "code": "2XXXXX",
+       "label": "Containers, furniture, and fixtures",
+       "value": 67.31
+      }
+     ],
+     "top5_missing": [
+      {
+       "code": "1XXXXX",
+       "label": "Chemicals and chemical products",
+       "value": 37.94
+      },
+      {
+       "code": "9XXXXX",
+       "label": "Other sources",
+       "value": 27.46
+      },
+      {
+       "code": "5XXXXX",
+       "label": "Persons, plants, animals, and minerals",
+       "value": 17.56
+      },
+      {
+       "code": "6XXXXX",
+       "label": "Structures and surfaces",
+       "value": 17.21
+      },
+      {
+       "code": "7XXXXX",
+       "label": "Tools, instruments, and equipment",
+       "value": 17.2
+      }
+     ],
+     "day_time_changed_vs_100": false,
+     "missing_changed_vs_100": false
+    },
+    "500": {
+     "n_eligible": 9,
+     "top5_daytime": [
+      {
+       "code": "7XXXXX",
+       "label": "Tools, instruments, and equipment",
+       "value": 80.5
+      },
+      {
+       "code": "4XXXXX",
+       "label": "Parts and materials",
+       "value": 71.25
+      },
+      {
+       "code": "6XXXXX",
+       "label": "Structures and surfaces",
+       "value": 70.66
+      },
+      {
+       "code": "3XXXXX",
+       "label": "Machinery",
+       "value": 67.61
+      },
+      {
+       "code": "2XXXXX",
+       "label": "Containers, furniture, and fixtures",
+       "value": 67.31
+      }
+     ],
+     "top5_missing": [
+      {
+       "code": "1XXXXX",
+       "label": "Chemicals and chemical products",
+       "value": 37.94
+      },
+      {
+       "code": "9XXXXX",
+       "label": "Other sources",
+       "value": 27.46
+      },
+      {
+       "code": "5XXXXX",
+       "label": "Persons, plants, animals, and minerals",
+       "value": 17.56
+      },
+      {
+       "code": "6XXXXX",
+       "label": "Structures and surfaces",
+       "value": 17.21
+      },
+      {
+       "code": "7XXXXX",
+       "label": "Tools, instruments, and equipment",
+       "value": 17.2
+      }
+     ],
+     "day_time_changed_vs_100": false,
+     "missing_changed_vs_100": false
+    }
+   }
+  },
+  "trend_excluding_2020": {
+   "2011_2022": {
+    "n": 12,
+    "daytime_share": {
+     "slope": -0.0742,
+     "se": 0.0594,
+     "t": -1.249,
+     "p": 0.240096,
+     "ci95": [
+      -0.2066,
+      0.0582
+     ],
+     "n": 12,
+     "r2": 0.135
+    },
+    "missing_share": {
+     "slope": 0.5765,
+     "se": 0.0624,
+     "t": 9.235,
+     "p": 3.28116e-06,
+     "ci95": [
+      0.4374,
+      0.7156
+     ],
+     "n": 12,
+     "r2": 0.895
+    }
+   },
+   "2011_2019": {
+    "n": 9,
+    "daytime_share": {
+     "slope": 0.072,
+     "se": 0.0547,
+     "t": 1.317,
+     "p": 0.229225,
+     "ci95": [
+      -0.0572,
+      0.2012
+     ],
+     "n": 9,
+     "r2": 0.1986
+    },
+    "missing_share": {
+     "slope": 0.595,
+     "se": 0.1044,
+     "t": 5.7,
+     "p": 0.000735013,
+     "ci95": [
+      0.3482,
+      0.8418
+     ],
+     "n": 9,
+     "r2": 0.8228
+    }
+   },
+   "2011_2022_exclude_2020": {
+    "n": 11,
+    "daytime_share": {
+     "slope": -0.0855,
+     "se": 0.0646,
+     "t": -1.323,
+     "p": 0.218591,
+     "ci95": [
+      -0.2317,
+      0.0607
+     ],
+     "n": 11,
+     "r2": 0.1627
+    },
+    "missing_share": {
+     "slope": 0.5775,
+     "se": 0.0691,
+     "t": 8.357,
+     "p": 1.55944e-05,
+     "ci95": [
+      0.4212,
+      0.7339
+     ],
+     "n": 11,
+     "r2": 0.8858
+    }
+   },
+   "2011_2019_plus_2021_2022": {
+    "n": 11,
+    "daytime_share": {
+     "slope": -0.0855,
+     "se": 0.0646,
+     "t": -1.323,
+     "p": 0.218591,
+     "ci95": [
+      -0.2317,
+      0.0607
+     ],
+     "n": 11,
+     "r2": 0.1627
+    },
+    "missing_share": {
+     "slope": 0.5775,
+     "se": 0.0691,
+     "t": 8.357,
+     "p": 1.55944e-05,
+     "ci95": [
+      0.4212,
+      0.7339
+     ],
+     "n": 11,
+     "r2": 0.8858
+    }
+   }
+  },
+  "key_bounds_summary": {
+   "robust_above": [
+    "construction_daytime",
+    "falls_daytime",
+    "transportation_night",
+    "retail_late_evening",
+    "accommodation_late_evening",
+    "violence_evening"
+   ],
+   "robust_below": [],
+   "crosses_national": [
+    "exposure_daytime",
+    "health_care_night"
+   ]
+  },
+  "structural_limitations": {
+   "event_x_industry_unavailable": true,
+   "filter_chart_not_denominator": true,
+   "T_I_filter_limits": [
+    "E",
+    "GI",
+    "O",
+    "PI",
+    "SO"
+   ]
+  },
+  "delivered_scenarios": 8
+ },
+ "external_validation": {
+  "bls_annual": {
+   "n_pairs": 12,
+   "n_match": 12,
+   "all_match": true,
+   "pairs": [
+    {
+     "year": "2011",
+     "niosh_whc": 4693,
+     "bls_published": 4693,
+     "match": true
+    },
+    {
+     "year": "2012",
+     "niosh_whc": 4628,
+     "bls_published": 4628,
+     "match": true
+    },
+    {
+     "year": "2013",
+     "niosh_whc": 4585,
+     "bls_published": 4585,
+     "match": true
+    },
+    {
+     "year": "2014",
+     "niosh_whc": 4821,
+     "bls_published": 4821,
+     "match": true
+    },
+    {
+     "year": "2015",
+     "niosh_whc": 4836,
+     "bls_published": 4836,
+     "match": true
+    },
+    {
+     "year": "2016",
+     "niosh_whc": 5190,
+     "bls_published": 5190,
+     "match": true
+    },
+    {
+     "year": "2017",
+     "niosh_whc": 5147,
+     "bls_published": 5147,
+     "match": true
+    },
+    {
+     "year": "2018",
+     "niosh_whc": 5250,
+     "bls_published": 5250,
+     "match": true
+    },
+    {
+     "year": "2019",
+     "niosh_whc": 5333,
+     "bls_published": 5333,
+     "match": true
+    },
+    {
+     "year": "2020",
+     "niosh_whc": 4764,
+     "bls_published": 4764,
+     "match": true
+    },
+    {
+     "year": "2021",
+     "niosh_whc": 5190,
+     "bls_published": 5190,
+     "match": true
+    },
+    {
+     "year": "2022",
+     "niosh_whc": 5486,
+     "bls_published": 5486,
+     "match": true
+    }
+   ]
+  },
+  "bls_events": {
+   "n_pairs": 30,
+   "n_match": 30,
+   "all_match": true,
+   "pairs": [
+    {
+     "year": "2016",
+     "code": "1XXXXX",
+     "whc": 866,
+     "published": 866,
+     "match": true
+    },
+    {
+     "year": "2016",
+     "code": "2XXXXX",
+     "whc": 2083,
+     "published": 2083,
+     "match": true
+    },
+    {
+     "year": "2016",
+     "code": "3XXXXX",
+     "whc": 88,
+     "published": 88,
+     "match": true
+    },
+    {
+     "year": "2016",
+     "code": "4XXXXX",
+     "whc": 849,
+     "published": 849,
+     "match": true
+    },
+    {
+     "year": "2016",
+     "code": "5XXXXX",
+     "whc": 518,
+     "published": 518,
+     "match": true
+    },
+    {
+     "year": "2016",
+     "code": "6XXXXX",
+     "whc": 761,
+     "published": 761,
+     "match": true
+    },
+    {
+     "year": "2017",
+     "code": "1XXXXX",
+     "whc": 807,
+     "published": 807,
+     "match": true
+    },
+    {
+     "year": "2017",
+     "code": "2XXXXX",
+     "whc": 2077,
+     "published": 2077,
+     "match": true
+    },
+    {
+     "year": "2017",
+     "code": "3XXXXX",
+     "whc": 123,
+     "published": 123,
+     "match": true
+    },
+    {
+     "year": "2017",
+     "code": "4XXXXX",
+     "whc": 887,
+     "published": 887,
+     "match": true
+    },
+    {
+     "year": "2017",
+     "code": "5XXXXX",
+     "whc": 531,
+     "published": 531,
+     "match": true
+    },
+    {
+     "year": "2017",
+     "code": "6XXXXX",
+     "whc": 695,
+     "published": 695,
+     "match": true
+    },
+    {
+     "year": "2020",
+     "code": "1XXXXX",
+     "whc": 705,
+     "published": 705,
+     "match": true
+    },
+    {
+     "year": "2020",
+     "code": "2XXXXX",
+     "whc": 1778,
+     "published": 1778,
+     "match": true
+    },
+    {
+     "year": "2020",
+     "code": "3XXXXX",
+     "whc": 71,
+     "published": 71,
+     "match": true
+    },
+    {
+     "year": "2020",
+     "code": "4XXXXX",
+     "whc": 805,
+     "published": 805,
+     "match": true
+    },
+    {
+     "year": "2020",
+     "code": "5XXXXX",
+     "whc": 672,
+     "published": 672,
+     "match": true
+    },
+    {
+     "year": "2020",
+     "code": "6XXXXX",
+     "whc": 716,
+     "published": 716,
+     "match": true
+    },
+    {
+     "year": "2021",
+     "code": "1XXXXX",
+     "whc": 761,
+     "published": 761,
+     "match": true
+    },
+    {
+     "year": "2021",
+     "code": "2XXXXX",
+     "whc": 1982,
+     "published": 1982,
+     "match": true
+    },
+    {
+     "year": "2021",
+     "code": "3XXXXX",
+     "whc": 76,
+     "published": 76,
+     "match": true
+    },
+    {
+     "year": "2021",
+     "code": "4XXXXX",
+     "whc": 850,
+     "published": 850,
+     "match": true
+    },
+    {
+     "year": "2021",
+     "code": "5XXXXX",
+     "whc": 798,
+     "published": 798,
+     "match": true
+    },
+    {
+     "year": "2021",
+     "code": "6XXXXX",
+     "whc": 705,
+     "published": 705,
+     "match": true
+    },
+    {
+     "year": "2022",
+     "code": "1XXXXX",
+     "whc": 849,
+     "published": 849,
+     "match": true
+    },
+    {
+     "year": "2022",
+     "code": "2XXXXX",
+     "whc": 2066,
+     "published": 2066,
+     "match": true
+    },
+    {
+     "year": "2022",
+     "code": "3XXXXX",
+     "whc": 107,
+     "published": 107,
+     "match": true
+    },
+    {
+     "year": "2022",
+     "code": "4XXXXX",
+     "whc": 865,
+     "published": 865,
+     "match": true
+    },
+    {
+     "year": "2022",
+     "code": "5XXXXX",
+     "whc": 839,
+     "published": 839,
+     "match": true
+    },
+    {
+     "year": "2022",
+     "code": "6XXXXX",
+     "whc": 738,
+     "published": 738,
+     "match": true
+    }
+   ]
+  },
+  "cpwr": {
+   "quote_chart9": "Most fatal falls occurred from 10 a.m. to 12:59 p.m., with an average of 38.3 fatal falls per hour in 2022.",
+   "quote_page4": "Across all years, the period with the largest number of fatal falls per hour was 10 a.m. to 12:59 p.m., with 38.3 fatal falls on average for each hour in 2022 during that period. This is consistent with a prior study that found half of construction worker fatalities occurred from 10 a.m. to 3 p.m.",
+   "cpwr_file_sha256": "eb33df921b1fea14a5ff698bc83f6e0eac429fa64651991e0659856fe938fde5",
+   "cpwr_file_sha_matches_stage1": true,
+   "construction_industry_daytime_pct": 71.85,
+   "construction_industry_daytime_bounds_all": [
+    62.67,
+    75.44
+   ],
+   "falls_event_daytime_pct": 74.16,
+   "falls_event_daytime_bounds_all": [
+    60.6,
+    78.89
+   ],
+   "national_daytime_pct": 56.75,
+   "direction_consistent": true,
+   "limitation": "CPWR reports a 10:00-12:59 peak from restricted-use CFOI. Public chart offers 4-hour bins only, so 10:00-12:59 cannot be isolated. Comparison is directional and uses construction industry (all events) and falls (all industries)."
+  },
+  "refetch_spotcheck": {
+   "generated": "2026-12-27 09:18:57",
+   "task": "B-17 stage 2 spot re-fetch",
+   "checks": [
+    {
+     "name": "time_all",
+     "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=I&V=C&D=RANGE&Y1=2011&Y2=2022&S=N00&DLF=data.json&chk_codes=False",
+     "cache_file": "time_all.json",
+     "cache_bytes": 1697,
+     "cache_sha256": "7f14ee7369453ddc154a95cf0c5881f3ecf3d3db5cb825a6fe3889b7f5bd394e",
+     "http_status": 200,
+     "ok": true,
+     "live_bytes": 1697,
+     "live_sha256": "7f14ee7369453ddc154a95cf0c5881f3ecf3d3db5cb825a6fe3889b7f5bd394e",
+     "bytes_identical": true,
+     "counts_identical": true,
+     "cache_counts": {
+      "I1X": 3491,
+      "I2X": 6069,
+      "I3X": 14728,
+      "I4X": 14969,
+      "I5X": 8565,
+      "I6X": 4507
+     },
+     "live_counts": {
+      "I1X": 3491,
+      "I2X": 6069,
+      "I3X": 14728,
+      "I4X": 14969,
+      "I5X": 8565,
+      "I6X": 4507
+     }
+    },
+    {
+     "name": "time_2022",
+     "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/bls-fw/injury?T=I&V=C&D=RANGE&Y1=2022&Y2=2022&S=N00&DLF=data.json&chk_codes=False",
+     "cache_file": "time_2022.json",
+     "cache_bytes": 1681,
+     "cache_sha256": "70e6852396a2a26091e49563985abfa8890f8c662f9173652af0801f539e2824",
+     "http_status": 200,
+     "ok": true,
+     "live_bytes": 1681,
+     "live_sha256": "70e6852396a2a26091e49563985abfa8890f8c662f9173652af0801f539e2824",
+     "bytes_identical": true,
+     "counts_identical": true,
+     "cache_counts": {
+      "I1X": 332,
+      "I2X": 562,
+      "I3X": 1302,
+      "I4X": 1255,
+      "I5X": 759,
+      "I6X": 451
+     },
+     "live_counts": {
+      "I1X": 332,
+      "I2X": 562,
+      "I3X": 1302,
+      "I4X": 1255,
+      "I5X": 759,
+      "I6X": 451
+     }
+    }
+   ],
+   "all_passed": true
+  }
+ },
+ "assertions": {
+  "total": 89,
+  "passed": 89,
+  "failed": 0,
+  "items": [
+   {
+    "id": "integrity_total_59923",
+    "pass": true,
+    "detail": null
+   },
+   {
+    "id": "integrity_known_52329",
+    "pass": true,
+    "detail": null
+   },
+   {
+    "id": "integrity_missing_7594",
+    "pass": true,
+    "detail": null
+   },
+   {
+    "id": "integrity_known_plus_missing",
+    "pass": true,
+    "detail": null
+   },
+   {
+    "id": "integrity_bins_sum_52329",
+    "pass": true,
+    "detail": null
+   },
+   {
+    "id": "integrity_annual_known_sum_52329",
+    "pass": true,
+    "detail": null
+   },
+   {
+    "id": "integrity_annual_missing_nonneg",
+    "pass": true,
+    "detail": null
+   },
+   {
+    "id": "integrity_event_sum_59843",
+    "pass": true,
+    "detail": null
+   },
+   {
+    "id": "integrity_event_known_sum_52076",
+    "pass": true,
+    "detail": null
+   },
+   {
+    "id": "integrity_industry_sum_59016",
+    "pass": true,
+    "detail": null
+   },
+   {
+    "id": "integrity_industry_known_sum_51406",
+    "pass": true,
+    "detail": null
+   },
+   {
+    "id": "integrity_occupation_sum_59694",
+    "pass": true,
+    "detail": null
+   },
+   {
+    "id": "integrity_occupation_known_sum_51794",
+    "pass": true,
+    "detail": null
+   },
+   {
+    "id": "integrity_source_sum_59923",
+    "pass": true,
+    "detail": null
+   },
+   {
+    "id": "integrity_source_known_sum_52277",
+    "pass": true,
+    "detail": null
+   },
+   {
+    "id": "integrity_bounds_rows_236",
+    "pass": true,
+    "detail": null
+   },
+   {
+    "id": "integrity_year_coverage_12",
+    "pass": true,
+    "detail": null
+   },
+   {
+    "id": "integrity_dimension_coverage_11",
+    "pass": true,
+    "detail": null
+   },
+   {
+    "id": "integrity_time_dist_matches_counts",
+    "pass": true,
+    "detail": null
+   },
+   {
+    "id": "integrity_year_2023_queries_return_12",
+    "pass": true,
+    "detail": null
+   },
+   {
+    "id": "integrity_time_2023_empty",
+    "pass": true,
+    "detail": null
+   },
+   {
+    "id": "overall_daytime_n_29697",
+    "pass": true,
+    "detail": {
+     "n": 29697,
+     "pct_known": 56.75,
+     "ci95_wilson": [
+      56.33,
+      57.17
+     ],
+     "pct_all_lower": 49.56,
+     "pct_all_upper": 62.23
+    }
+   },
+   {
+    "id": "overall_daytime_pct_56_75",
+    "pass": true,
+    "detail": null
+   },
+   {
+    "id": "overall_daytime_bounds",
+    "pass": true,
+    "detail": null
+   },
+   {
+    "id": "overall_bin_sum_pct_100",
+    "pass": true,
+    "detail": null
+   },
+   {
+    "id": "hetero_event_n",
+    "pass": true,
+    "detail": null
+   },
+   {
+    "id": "hetero_event_p_lt_001",
+    "pass": true,
+    "detail": 0.0
+   },
+   {
+    "id": "hetero_event_v_positive",
+    "pass": true,
+    "detail": null
+   },
+   {
+    "id": "hetero_industry_n",
+    "pass": true,
+    "detail": null
+   },
+   {
+    "id": "hetero_industry_p_lt_001",
+    "pass": true,
+    "detail": 0.0
+   },
+   {
+    "id": "hetero_industry_v_positive",
+    "pass": true,
+    "detail": null
+   },
+   {
+    "id": "hetero_occupation_n",
+    "pass": true,
+    "detail": null
+   },
+   {
+    "id": "hetero_occupation_p_lt_001",
+    "pass": true,
+    "detail": 0.0
+   },
+   {
+    "id": "hetero_occupation_v_positive",
+    "pass": true,
+    "detail": null
+   },
+   {
+    "id": "hetero_source_n",
+    "pass": true,
+    "detail": null
+   },
+   {
+    "id": "hetero_source_p_lt_001",
+    "pass": true,
+    "detail": 0.0
+   },
+   {
+    "id": "hetero_source_v_positive",
+    "pass": true,
+    "detail": null
+   },
+   {
+    "id": "missing_event_test_p_lt_001",
+    "pass": true,
+    "detail": null
+   },
+   {
+    "id": "missing_event_v_positive",
+    "pass": true,
+    "detail": null
+   },
+   {
+    "id": "missing_industry_test_p_lt_001",
+    "pass": true,
+    "detail": null
+   },
+   {
+    "id": "missing_industry_v_positive",
+    "pass": true,
+    "detail": null
+   },
+   {
+    "id": "missing_occupation_test_p_lt_001",
+    "pass": true,
+    "detail": null
+   },
+   {
+    "id": "missing_occupation_v_positive",
+    "pass": true,
+    "detail": null
+   },
+   {
+    "id": "missing_source_test_p_lt_001",
+    "pass": true,
+    "detail": null
+   },
+   {
+    "id": "missing_source_v_positive",
+    "pass": true,
+    "detail": null
+   },
+   {
+    "id": "missing_annual_slope_positive",
+    "pass": true,
+    "detail": {
+     "slope": 0.5765,
+     "se": 0.0624,
+     "t": 9.235,
+     "p": 3.28116e-06,
+     "ci95": [
+      0.4374,
+      0.7156
+     ],
+     "n": 12,
+     "r2": 0.895
+    }
+   },
+   {
+    "id": "missing_period_pre_5252",
+    "pass": true,
+    "detail": {
+     "total": 44483,
+     "time_known": 39231,
+     "time_missing": 5252,
+     "missing_pct": 11.81,
+     "missing_ci95": [
+      11.51,
+      12.11
+     ]
+    }
+   },
+   {
+    "id": "missing_period_post_2342",
+    "pass": true,
+    "detail": {
+     "total": 15440,
+     "time_known": 13098,
+     "time_missing": 2342,
+     "missing_pct": 15.17,
+     "missing_ci95": [
+      14.61,
+      15.74
+     ]
+    }
+   },
+   {
+    "id": "missing_period_diff_3_36",
+    "pass": true,
+    "detail": {
+     "p1": 15.17,
+     "p2": 11.81,
+     "diff_pp": 3.36,
+     "se_pp": 0.33,
+     "ci95": [
+      2.72,
+      4.0
+     ],
+     "z": 10.289,
+     "p": 7.90274e-25
+    }
+   },
+   {
+    "id": "missing_event_max_overexertion_77_30",
+    "pass": true,
+    "detail": null
+   },
+   {
+    "id": "missing_event_min_transport_4_38",
+    "pass": true,
+    "detail": null
+   },
+   {
+    "id": "key_construction_daytime_robust",
+    "pass": true,
+    "detail": {
+     "dimension": "industry",
+     "code": "GP2CON",
+     "label": "Construction",
+     "window": "daytime_0800_1559",
+     "national_share_pct": 56.75,
+     "total": 11732,
+     "time_known": 10234,
+     "time_missing": 1498,
+     "missing_pct": 12.77,
+     "n_known_window": 7353,
+     "pct_known_window": 71.85,
+     "ci95_wilson": [
+      70.97,
+      72.71
+     ],
+     "pct_all_lower": 62.67,
+     "pct_all_upper": 75.44,
+     "diff_vs_national_pp": 15.1,
+     "extreme_position": "above_robust",
+     "robust_above_national": true,
+     "robust_below_national": false
+    }
+   },
+   {
+    "id": "key_falls_daytime_robust",
+    "pass": true,
+    "detail": null
+   },
+   {
+    "id": "key_exposure_daytime_crosses",
+    "pass": true,
+    "detail": null
+   },
+   {
+    "id": "key_transportation_night_robust",
+    "pass": true,
+    "detail": null
+   },
+   {
+    "id": "key_retail_late_robust",
+    "pass": true,
+    "detail": null
+   },
+   {
+    "id": "key_violence_evening_robust",
+    "pass": true,
+    "detail": null
+   },
+   {
+    "id": "key_health_care_night_crosses",
+    "pass": true,
+    "detail": null
+   },
+   {
+    "id": "temporal_period_test_2011_2019_vs_2020_2022_p_0_191",
+    "pass": true,
+    "detail": {
+     "chi2": 7.426,
+     "df": 5,
+     "p": 0.190804,
+     "n": 52329,
+     "cramers_v": 0.0119,
+     "min_expected": 873.801,
+     "cells_expected_lt5": 0
+    }
+   },
+   {
+    "id": "temporal_daytime_trend_negative",
+    "pass": true,
+    "detail": null
+   },
+   {
+    "id": "temporal_daytime_trend_nonsig",
+    "pass": true,
+    "detail": null
+   },
+   {
+    "id": "temporal_2022_late_max",
+    "pass": true,
+    "detail": {
+     "year": 2022,
+     "total": 5486,
+     "time_known": 4661,
+     "time_missing": 825,
+     "missing_pct": 15.04,
+     "bins": {
+      "I1X": 332,
+      "I2X": 562,
+      "I3X": 1302,
+      "I4X": 1255,
+      "I5X": 759,
+      "I6X": 451
+     },
+     "pct": {
+      "I1X": 7.12,
+      "I2X": 12.06,
+      "I3X": 27.93,
+      "I4X": 26.93,
+      "I5X": 16.28,
+      "I6X": 9.68
+     },
+     "daytime_pct": 54.86,
+     "night_pct": 19.18,
+     "evening_pct": 25.96,
+     "late_evening_pct": 9.68
+    }
+   },
+   {
+    "id": "measure_event_gap_80",
+    "pass": true,
+    "detail": null
+   },
+   {
+    "id": "measure_event_known_residual_253",
+    "pass": true,
+    "detail": null
+   },
+   {
+    "id": "measure_industry_gap_907",
+    "pass": true,
+    "detail": null
+   },
+   {
+    "id": "measure_industry_known_residual_923",
+    "pass": true,
+    "detail": null
+   },
+   {
+    "id": "measure_occupation_gap_229",
+    "pass": true,
+    "detail": null
+   },
+   {
+    "id": "measure_occupation_known_residual_535",
+    "pass": true,
+    "detail": null
+   },
+   {
+    "id": "measure_source_gap_0",
+    "pass": true,
+    "detail": null
+   },
+   {
+    "id": "measure_source_known_residual_52",
+    "pass": true,
+    "detail": null
+   },
+   {
+    "id": "measure_industry_coverage_post_266_302_316",
+    "pass": true,
+    "detail": null
+   },
+   {
+    "id": "measure_occupation_coverage_post_65_71_66",
+    "pass": true,
+    "detail": null
+   },
+   {
+    "id": "measure_industry_gap_2019_2020_jump",
+    "pass": true,
+    "detail": null
+   },
+   {
+    "id": "measure_filtered_mining_1120_vs_1539",
+    "pass": true,
+    "detail": null
+   },
+   {
+    "id": "measure_filtered_mining_empty_years",
+    "pass": true,
+    "detail": [
+     "2020",
+     "2022"
+    ]
+   },
+   {
+    "id": "measure_filtered_industry_total_diff_600",
+    "pass": true,
+    "detail": -600
+   },
+   {
+    "id": "measure_filtered_occ_total_diff_140",
+    "pass": true,
+    "detail": -140
+   },
+   {
+    "id": "measure_filtered_src_total_diff_497",
+    "pass": true,
+    "detail": -497
+   },
+   {
+    "id": "robustness_event_reallocated_close",
+    "pass": true,
+    "detail": {
+     "overall_known": 52329,
+     "event_known_sum": 52076,
+     "residual": 253,
+     "rows": [
+      {
+       "code": "1XXXXX",
+       "label": "Violence and other injuries by persons or animals",
+       "event_known": 7751,
+       "reallocated_extra": 37.657,
+       "windows": {
+        "night_0000_0759": {
+         "n": 1789,
+         "pct_event_known_within_event": 23.08,
+         "pct_reallocated_within_event": 23.06,
+         "pct_contribution_overall_known": 3.42,
+         "pct_contribution_after_reallocation": 3.43
+        },
+        "daytime_0800_1559": {
+         "n": 3254,
+         "pct_event_known_within_event": 41.98,
+         "pct_reallocated_within_event": 42.05,
+         "pct_contribution_overall_known": 6.22,
+         "pct_contribution_after_reallocation": 6.26
+        },
+        "evening_1600_2359": {
+         "n": 2708,
+         "pct_event_known_within_event": 34.94,
+         "pct_reallocated_within_event": 34.89,
+         "pct_contribution_overall_known": 5.17,
+         "pct_contribution_after_reallocation": 5.19
+        },
+        "late_evening_2000_2359": {
+         "n": 1331,
+         "pct_event_known_within_event": 17.17,
+         "pct_reallocated_within_event": 17.13,
+         "pct_contribution_overall_known": 2.54,
+         "pct_contribution_after_reallocation": 2.55
+        }
+       }
+      },
+      {
+       "code": "2XXXXX",
+       "label": "Transportation incidents",
+       "event_known": 22903,
+       "reallocated_extra": 111.269,
+       "windows": {
+        "night_0000_0759": {
+         "n": 5576,
+         "pct_event_known_within_event": 24.35,
+         "pct_reallocated_within_event": 24.32,
+         "pct_contribution_overall_known": 10.66,
+         "pct_contribution_after_reallocation": 10.69
+        },
+        "daytime_0800_1559": {
+         "n": 11605,
+         "pct_event_known_within_event": 50.67,
+         "pct_reallocated_within_event": 50.7,
+         "pct_contribution_overall_known": 22.18,
+         "pct_contribution_after_reallocation": 22.3
+        },
+        "evening_1600_2359": {
+         "n": 5722,
+         "pct_event_known_within_event": 24.98,
+         "pct_reallocated_within_event": 24.98,
+         "pct_contribution_overall_known": 10.93,
+         "pct_contribution_after_reallocation": 10.99
+        },
+        "late_evening_2000_2359": {
+         "n": 2005,
+         "pct_event_known_within_event": 8.75,
+         "pct_reallocated_within_event": 8.75,
+         "pct_contribution_overall_known": 3.83,
+         "pct_contribution_after_reallocation": 3.85
+        }
+       }
+      },
+      {
+       "code": "3XXXXX",
+       "label": "Fires and explosions",
+       "event_known": 1189,
+       "reallocated_extra": 5.776,
+       "windows": {
+        "night_0000_0759": {
+         "n": 150,
+         "pct_event_known_within_event": 12.62,
+         "pct_reallocated_within_event": 12.64,
+         "pct_contribution_overall_known": 0.29,
+         "pct_contribution_after_reallocation": 0.29
+        },
+        "daytime_0800_1559": {
+         "n": 716,
+         "pct_event_known_within_event": 60.22,
+         "pct_reallocated_within_event": 60.2,
+         "pct_contribution_overall_known": 1.37,
+         "pct_contribution_after_reallocation": 1.37
+        },
+        "evening_1600_2359": {
+         "n": 323,
+         "pct_event_known_within_event": 27.17,
+         "pct_reallocated_within_event": 27.16,
+         "pct_contribution_overall_known": 0.62,
+         "pct_contribution_after_reallocation": 0.62
+        },
+        "late_evening_2000_2359": {
+         "n": 98,
+         "pct_event_known_within_event": 8.24,
+         "pct_reallocated_within_event": 8.24,
+         "pct_contribution_overall_known": 0.19,
+         "pct_contribution_after_reallocation": 0.19
+        }
+       }
+      },
+      {
+       "code": "4XXXXX",
+       "label": "Falls, slips, trips",
+       "event_known": 7888,
+       "reallocated_extra": 38.322,
+       "windows": {
+        "night_0000_0759": {
+         "n": 652,
+         "pct_event_known_within_event": 8.27,
+         "pct_reallocated_within_event": 8.31,
+         "pct_contribution_overall_known": 1.25,
+         "pct_contribution_after_reallocation": 1.26
+        },
+        "daytime_0800_1559": {
+         "n": 5850,
+         "pct_event_known_within_event": 74.16,
+         "pct_reallocated_within_event": 74.08,
+         "pct_contribution_overall_known": 11.18,
+         "pct_contribution_after_reallocation": 11.22
+        },
+        "evening_1600_2359": {
+         "n": 1386,
+         "pct_event_known_within_event": 17.57,
+         "pct_reallocated_within_event": 17.61,
+         "pct_contribution_overall_known": 2.65,
+         "pct_contribution_after_reallocation": 2.67
+        },
+        "late_evening_2000_2359": {
+         "n": 285,
+         "pct_event_known_within_event": 3.61,
+         "pct_reallocated_within_event": 3.64,
+         "pct_contribution_overall_known": 0.54,
+         "pct_contribution_after_reallocation": 0.55
+        }
+       }
+      },
+      {
+       "code": "5XXXXX",
+       "label": "Exposure to harmful substances or environments",
+       "event_known": 4626,
+       "reallocated_extra": 22.474,
+       "windows": {
+        "night_0000_0759": {
+         "n": 481,
+         "pct_event_known_within_event": 10.4,
+         "pct_reallocated_within_event": 10.44,
+         "pct_contribution_overall_known": 0.92,
+         "pct_contribution_after_reallocation": 0.93
+        },
+        "daytime_0800_1559": {
+         "n": 2877,
+         "pct_event_known_within_event": 62.19,
+         "pct_reallocated_within_event": 62.17,
+         "pct_contribution_overall_known": 5.5,
+         "pct_contribution_after_reallocation": 5.52
+        },
+        "evening_1600_2359": {
+         "n": 1268,
+         "pct_event_known_within_event": 27.41,
+         "pct_reallocated_within_event": 27.4,
+         "pct_contribution_overall_known": 2.42,
+         "pct_contribution_after_reallocation": 2.43
+        },
+        "late_evening_2000_2359": {
+         "n": 371,
+         "pct_event_known_within_event": 8.02,
+         "pct_reallocated_within_event": 8.02,
+         "pct_contribution_overall_known": 0.71,
+         "pct_contribution_after_reallocation": 0.71
+        }
+       }
+      },
+      {
+       "code": "6XXXXX",
+       "label": "Contact with objects and equipment",
+       "event_known": 7687,
+       "reallocated_extra": 37.346,
+       "windows": {
+        "night_0000_0759": {
+         "n": 792,
+         "pct_event_known_within_event": 10.3,
+         "pct_reallocated_within_event": 10.34,
+         "pct_contribution_overall_known": 1.51,
+         "pct_contribution_after_reallocation": 1.53
+        },
+        "daytime_0800_1559": {
+         "n": 5307,
+         "pct_event_known_within_event": 69.04,
+         "pct_reallocated_within_event": 68.98,
+         "pct_contribution_overall_known": 10.14,
+         "pct_contribution_after_reallocation": 10.18
+        },
+        "evening_1600_2359": {
+         "n": 1588,
+         "pct_event_known_within_event": 20.66,
+         "pct_reallocated_within_event": 20.68,
+         "pct_contribution_overall_known": 3.03,
+         "pct_contribution_after_reallocation": 3.05
+        },
+        "late_evening_2000_2359": {
+         "n": 379,
+         "pct_event_known_within_event": 4.93,
+         "pct_reallocated_within_event": 4.95,
+         "pct_contribution_overall_known": 0.72,
+         "pct_contribution_after_reallocation": 0.73
+        }
+       }
+      },
+      {
+       "code": "7XXXXX",
+       "label": "Overexertion and bodily reaction",
+       "event_known": 32,
+       "reallocated_extra": 0.155,
+       "windows": {
+        "night_0000_0759": {
+         "n": 1,
+         "pct_event_known_within_event": 3.12,
+         "pct_reallocated_within_event": 3.2,
+         "pct_contribution_overall_known": 0.0,
+         "pct_contribution_after_reallocation": 0.0
+        },
+        "daytime_0800_1559": {
+         "n": 30,
+         "pct_event_known_within_event": 93.75,
+         "pct_reallocated_within_event": 93.57,
+         "pct_contribution_overall_known": 0.06,
+         "pct_contribution_after_reallocation": 0.06
+        },
+        "evening_1600_2359": {
+         "n": 1,
+         "pct_event_known_within_event": 3.12,
+         "pct_reallocated_within_event": 3.23,
+         "pct_contribution_overall_known": 0.0,
+         "pct_contribution_after_reallocation": 0.0
+        },
+        "late_evening_2000_2359": {
+         "n": 1,
+         "pct_event_known_within_event": 3.12,
+         "pct_reallocated_within_event": 3.15,
+         "pct_contribution_overall_known": 0.0,
+         "pct_contribution_after_reallocation": 0.0
+        }
+       }
+      }
+     ],
+     "max_abs_diff_within_event_vs_reallocated_pp": 0.18,
+     "max_abs_diff_contribution_pre_vs_post_reallocation_pp": 0.12,
+     "contribution_sum_pre_reallocation_pct": 99.52,
+     "contribution_sum_post_reallocation_pct": 100.0
+    }
+   },
+   {
+    "id": "robustness_hetero_event_after_excl",
+    "pass": true,
+    "detail": null
+   },
+   {
+    "id": "robustness_hetero_occ_after_excl",
+    "pass": true,
+    "detail": null
+   },
+   {
+    "id": "robustness_merge_small_occ_2_codes",
+    "pass": true,
+    "detail": [
+     "15XXXX",
+     "23XXXX"
+    ]
+   },
+   {
+    "id": "robustness_no_industry_missing_gt30_total100",
+    "pass": true,
+    "detail": null
+   },
+   {
+    "id": "robustness_trend_excluding_2020",
+    "pass": true,
+    "detail": null
+   },
+   {
+    "id": "external_bls_annual_12_of_12",
+    "pass": true,
+    "detail": null
+   },
+   {
+    "id": "external_bls_events_30_of_30",
+    "pass": true,
+    "detail": null
+   },
+   {
+    "id": "external_cpwr_sha_match",
+    "pass": true,
+    "detail": null
+   },
+   {
+    "id": "external_cpwr_direction",
+    "pass": true,
+    "detail": null
+   },
+   {
+    "id": "external_refetch_all_passed",
+    "pass": true,
+    "detail": null
+   }
+  ]
+ }
+}

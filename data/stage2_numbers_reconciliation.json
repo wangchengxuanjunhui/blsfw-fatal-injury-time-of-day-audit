@@ -1,0 +1,940 @@
+{
+ "generated": "2026-12-27",
+ "task": "B-17 / round-019 候选 2 阶段 2 文档数字对账",
+ "doc": "结果.md",
+ "checks_total": 155,
+ "passed": 155,
+ "failed": 0,
+ "checks": [
+  {
+   "name": "total",
+   "token": "59,923",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "known",
+   "token": "52,329",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "missing",
+   "token": "7,594",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "known_pct",
+   "token": "87.33%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "missing_pct",
+   "token": "12.67%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "missing_ci",
+   "token": "12.41–12.94",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "day_n",
+   "token": "29,697",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "day_pct",
+   "token": "56.75%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "day_ci",
+   "token": "56.33–57.17",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "day_lower",
+   "token": "49.56%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "day_upper",
+   "token": "62.23%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "bin_n_I1X",
+   "token": "3,491",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "bin_p_I1X",
+   "token": "6.67%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "bin_n_I2X",
+   "token": "6,069",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "bin_p_I2X",
+   "token": "11.60%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "bin_n_I3X",
+   "token": "14,728",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "bin_p_I3X",
+   "token": "28.15%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "bin_n_I4X",
+   "token": "14,969",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "bin_p_I4X",
+   "token": "28.61%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "bin_n_I5X",
+   "token": "8,565",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "bin_p_I5X",
+   "token": "16.37%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "bin_n_I6X",
+   "token": "4,507",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "bin_p_I6X",
+   "token": "8.61%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "hetero_v_event",
+   "token": "0.1235",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "hetero_v_industry",
+   "token": "0.1475",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "hetero_v_occupation",
+   "token": "0.1463",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "hetero_v_source",
+   "token": "0.1072",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "hetero_event_chi2",
+   "token": "3,973.157",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "hetero_industry_chi2",
+   "token": "5,588.347",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "hetero_occ_chi2",
+   "token": "5,539.857",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "hetero_src_chi2",
+   "token": "3,005.808",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "hetero_event_v",
+   "token": "0.1235",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "hetero_industry_v",
+   "token": "0.1475",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "hetero_occ_v",
+   "token": "0.1463",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "hetero_src_v",
+   "token": "0.1072",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "resid_violence_late",
+   "token": "1,331",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "resid_transport_early",
+   "token": "1,285",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "resid_protective",
+   "token": "487",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "resid_source",
+   "token": "1,411",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "missing_slope",
+   "token": "+0.577",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "missing_slope_p",
+   "token": "3.28116×10⁻⁶",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "missing_pre",
+   "token": "5,252",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "missing_pre_pct",
+   "token": "11.81%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "missing_post",
+   "token": "2,342",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "missing_post_pct",
+   "token": "15.17%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "missing_diff",
+   "token": "3.36",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "missing_diff_ci",
+   "token": "2.72–4.00",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "missing_event_min",
+   "token": "4.38%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "missing_event_max",
+   "token": "77.30%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "missing_src_max",
+   "token": "37.94%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "missing_occ_max",
+   "token": "57.36%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "stage1_corr_5052",
+   "token": "5,052",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "stage1_corr_43485",
+   "token": "43,485",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "stage1_corr_5252",
+   "token": "5,252",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "stage1_corr_44483",
+   "token": "44,483",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "key_pct_construction_daytime",
+   "token": "71.85",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "key_lower_construction_daytime",
+   "token": "62.67",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "key_upper_construction_daytime",
+   "token": "75.44",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "key_pct_falls_daytime",
+   "token": "74.16",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "key_lower_falls_daytime",
+   "token": "60.60",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "key_upper_falls_daytime",
+   "token": "78.89",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "key_pct_exposure_daytime",
+   "token": "62.19",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "key_lower_exposure_daytime",
+   "token": "44.06",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "key_upper_exposure_daytime",
+   "token": "73.21",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "key_pct_transportation_night",
+   "token": "31.10",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "key_lower_transportation_night",
+   "token": "28.68",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "key_upper_transportation_night",
+   "token": "36.46",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "key_pct_retail_late_evening",
+   "token": "16.08",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "key_lower_retail_late_evening",
+   "token": "13.96",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "key_upper_retail_late_evening",
+   "token": "27.14",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "key_pct_accommodation_late_evening",
+   "token": "24.62",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "key_lower_accommodation_late_evening",
+   "token": "20.27",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "key_upper_accommodation_late_evening",
+   "token": "37.95",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "key_pct_violence_evening",
+   "token": "34.94",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "key_lower_violence_evening",
+   "token": "28.53",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "key_upper_violence_evening",
+   "token": "46.87",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "key_pct_health_care_night",
+   "token": "18.94",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "key_lower_health_care_night",
+   "token": "15.10",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "key_upper_health_care_night",
+   "token": "35.38",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "period_chi2",
+   "token": "7.426",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "period_p",
+   "token": "0.190804",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "period_v",
+   "token": "0.0119",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "day_trend_slope",
+   "token": "−0.074",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "day_trend_p",
+   "token": "0.240096",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "day_trend_slope_4",
+   "token": "−0.0742",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "period_day_diff",
+   "token": "1.01",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "period_day_diff_ci",
+   "token": "−1.99 至 −0.03",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "late_2022",
+   "token": "9.68%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "night_2012",
+   "token": "19.52%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "event_gap2",
+   "token": "−80",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "event_known_resid",
+   "token": "−253",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "industry_gap",
+   "token": "−907",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "industry_known_resid",
+   "token": "−923",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "occupation_gap",
+   "token": "−229",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "occupation_known_resid",
+   "token": "−535",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "source_known_resid",
+   "token": "−52",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "event_chart_sum",
+   "token": "59,843",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "industry_chart_sum",
+   "token": "59,016",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "occupation_chart_sum",
+   "token": "59,694",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "event_known_sum",
+   "token": "52,076",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "industry_known_sum",
+   "token": "51,406",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "occupation_known_sum",
+   "token": "51,794",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "source_known_sum",
+   "token": "52,277",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "post_ind_gap_266",
+   "token": "266",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "post_ind_gap_302",
+   "token": "302",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "post_ind_gap_316",
+   "token": "316",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "post_ind_gap_total",
+   "token": "884",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "post_ind_share",
+   "token": "5.73%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "post_occ_gap_65",
+   "token": "65",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "post_occ_gap_71",
+   "token": "71",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "post_occ_gap_66",
+   "token": "66",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "post_occ_gap_total",
+   "token": "202",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "post_occ_share",
+   "token": "1.31%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "pre_ind_gap",
+   "token": "23",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "pre_occ_gap",
+   "token": "27",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "jump_ind",
+   "token": "2019 至 2020 年行业缺口由 8 跳至 266",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "jump_occ",
+   "token": "职业由 9 跳至 65",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "filtered_ind_diff",
+   "token": "−600",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "filtered_occ_diff",
+   "token": "−140",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "filtered_src_diff",
+   "token": "−497",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "filtered_mining_1120",
+   "token": "1,120",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "filtered_mining_1539",
+   "token": "1,539",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "dim_activity_sum",
+   "token": "54,358",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "dim_activity_gap",
+   "token": "5,565",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "dim_location_sum",
+   "token": "52,134",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "dim_location_gap",
+   "token": "7,789",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "dim_nature_sum",
+   "token": "43,004",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "dim_nature_gap",
+   "token": "16,919",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "dim_nature_pct",
+   "token": "71.77",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "dim_government_sum",
+   "token": "4,460",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "dim_government_pct",
+   "token": "7.44",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "robust_event_shift",
+   "token": "0.18",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "robust_contrib_shift",
+   "token": "0.12",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "robust_contrib_pre",
+   "token": "99.52%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "robust_chart_event_rho",
+   "token": "0.1071",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "robust_chart_industry_rho",
+   "token": "0.9439",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "robust_chart_occ_rho",
+   "token": "0.6028",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "robust_chart_src_rho",
+   "token": "0.9000",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "robust_event_excl_chi2",
+   "token": "3,637.451",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "robust_event_excl_v",
+   "token": "0.1385",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "robust_occ_excl_v",
+   "token": "0.1454",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "robust_merge_total",
+   "token": "263",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "robust_merge_known",
+   "token": "122",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "robust_merge_missing",
+   "token": "141",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "robust_merge_pct",
+   "token": "53.61%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "robust_merge_day",
+   "token": "77.87%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "robust_merge_v",
+   "token": "0.1459",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "robust_trend_excl",
+   "token": "−0.0855",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "robust_missing_excl",
+   "token": "0.5775",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "bls_annual_12",
+   "token": "12/12",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "bls_events_30",
+   "token": "30/30",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "cpwr_38_3",
+   "token": "38.3",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "refetch_200",
+   "token": "HTTP 200",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "main_assert_89",
+   "token": "89 项断言",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "verify_988",
+   "token": "988 项断言",
+   "present_in_doc": true,
+   "pass": true
+  }
+ ]
+}

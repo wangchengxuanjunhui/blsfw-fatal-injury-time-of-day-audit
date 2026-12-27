@@ -1,0 +1,49 @@
+{
+ "generated": "2026-12-27 10:01:53",
+ "manuscript": "Manuscript_en_v2_BMCPH.md",
+ "stage2_results": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段2-B-职业伤害时点\\results_stage2.json",
+ "dpi": 600,
+ "captions": {
+  "Figure1": "Figure 1. Time-of-day distribution of fatal occupational injuries, United States, 2011–2022. (A) Time-allocated deaths in six 4-hour bins, with the percentage of time-allocated deaths and Wilson 95% confidence interval. (B) Four wider windows: percentage of time-allocated deaths (points) and lower and upper bounds across all deaths (bars). Time-allocated deaths, n=52,329; total deaths, n=59,923. Source data: Figure1_source.csv.",
+  "Figure2": "Figure 2. Unallocated time of injury and chart coverage, 2011–2022. (A) Annual unallocated-time percentage with a fitted linear trend (+0.5765 percentage points per year; p=3.28×10⁻⁶). (B) Unallocated-time percentage by event type. (C) Unallocated-time percentage by source of injury. (D) Coverage of the industry and occupation charts relative to national annual totals, defined as the annual chart sum divided by the national annual total, showing the 2020–2022 gaps. Source data: Figure2_source.csv.",
+  "Figure3": "Figure 3. Extreme bounds and simultaneous worst-case classification for the eight illustrative groups. Points show the percentage in the specified window among time-allocated deaths; black horizontal lines show Wilson 95% confidence intervals; coloured horizontal bars show the lower and upper bounds across all deaths. Small grey brackets mark the national all-death bounds for the same window. Blue points mark groups whose lower bound exceeds the national upper bound (above national bounds); rust points mark groups whose bounds are indeterminate against the national bounds. Groups are ordered as in Table 3. Source data: Figure3_source.csv."
+ },
+ "files_sha256": {
+  "Figure1.png": {
+   "bytes": 294320,
+   "sha256": "78c6750d9ff0adfbf12102af25ce4a2cc8eec8387250e2cec29e288eaa7aff58"
+  },
+  "Figure1.tif": {
+   "bytes": 845574,
+   "sha256": "9eedacd09607d1f751b2d66a4f53ac2551b7acf059c4e6927520d0ff0a83b7ad"
+  },
+  "Figure2.png": {
+   "bytes": 670863,
+   "sha256": "f192ed29843a8aa1a9ad0d7612e32d7b60b37bc031a2ba5a4fee1003a7aca513"
+  },
+  "Figure2.tif": {
+   "bytes": 1512742,
+   "sha256": "ee8c09d9eb963eae9e2818ebffd56dd44025ba6a46a5b64aecc626dbdcaa04d7"
+  },
+  "Figure3.png": {
+   "bytes": 351226,
+   "sha256": "eab17c6cea558644123a48ab142de1868fd67e985b62a1a637dc6d7bf0f2cde8"
+  },
+  "Figure3.tif": {
+   "bytes": 873014,
+   "sha256": "c2034fbefe40ca6b7d46b473c5e2310721354d420ae6d2774c9f123e4a391123"
+  },
+  "Figure1_source.csv": {
+   "bytes": 747,
+   "sha256": "e3bd3ebc90051b1f147a9f3b5a666e809fd5f182ceeb8048d5bffd2e8f04fd0a"
+  },
+  "Figure2_source.csv": {
+   "bytes": 2800,
+   "sha256": "e2c2656d779e51d108e8d627358a2c65ee85da2668aaf8e440bc0a3b0d3db99a"
+  },
+  "Figure3_source.csv": {
+   "bytes": 1708,
+   "sha256": "a2ae6e85e50e803a209b6589cde5449c1b5c33a5497a9d8b580a46d8aacf01eb"
+  }
+ }
+}

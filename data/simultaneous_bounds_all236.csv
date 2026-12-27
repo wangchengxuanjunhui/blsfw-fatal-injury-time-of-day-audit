@@ -1,0 +1,237 @@
+dimension,code,label,window,pct_all_lower,pct_all_upper,national_known_pct,national_lower,national_upper,simultaneous_class
+event,1XXXXX,Violence and other injuries by persons or animals,night_0000_0759,18.85,37.19,18.27,15.95,28.63,above_known_share_only
+event,1XXXXX,Violence and other injuries by persons or animals,daytime_0800_1559,34.28,52.62,56.75,49.56,62.23,below_known_share_only
+event,1XXXXX,Violence and other injuries by persons or animals,evening_1600_2359,28.53,46.87,24.98,21.81,34.49,above_known_share_only
+event,1XXXXX,Violence and other injuries by persons or animals,late_evening_2000_2359,14.02,32.36,8.61,7.52,20.19,above_known_share_only
+event,2XXXXX,Transportation incidents,night_0000_0759,23.28,27.66,18.27,15.95,28.63,above_known_share_only
+event,2XXXXX,Transportation incidents,daytime_0800_1559,48.45,52.83,56.75,49.56,62.23,below_known_share_only
+event,2XXXXX,Transportation incidents,evening_1600_2359,23.89,28.27,24.98,21.81,34.49,crosses_known_share
+event,2XXXXX,Transportation incidents,late_evening_2000_2359,8.37,12.75,8.61,7.52,20.19,crosses_known_share
+event,3XXXXX,Fires and explosions,night_0000_0759,11.09,23.15,18.27,15.95,28.63,crosses_known_share
+event,3XXXXX,Fires and explosions,daytime_0800_1559,52.96,65.01,56.75,49.56,62.23,crosses_known_share
+event,3XXXXX,Fires and explosions,evening_1600_2359,23.89,35.95,24.98,21.81,34.49,crosses_known_share
+event,3XXXXX,Fires and explosions,late_evening_2000_2359,7.25,19.3,8.61,7.52,20.19,crosses_known_share
+event,4XXXXX,"Falls, slips, trips",night_0000_0759,6.75,25.05,18.27,15.95,28.63,crosses_known_share
+event,4XXXXX,"Falls, slips, trips",daytime_0800_1559,60.6,78.89,56.75,49.56,62.23,above_known_share_only
+event,4XXXXX,"Falls, slips, trips",evening_1600_2359,14.36,32.65,24.98,21.81,34.49,crosses_known_share
+event,4XXXXX,"Falls, slips, trips",late_evening_2000_2359,2.95,21.25,8.61,7.52,20.19,crosses_known_share
+event,5XXXXX,Exposure to harmful substances or environments,night_0000_0759,7.37,36.51,18.27,15.95,28.63,crosses_known_share
+event,5XXXXX,Exposure to harmful substances or environments,daytime_0800_1559,44.06,73.21,56.75,49.56,62.23,crosses_known_share
+event,5XXXXX,Exposure to harmful substances or environments,evening_1600_2359,19.42,48.57,24.98,21.81,34.49,crosses_known_share
+event,5XXXXX,Exposure to harmful substances or environments,late_evening_2000_2359,5.68,34.83,8.61,7.52,20.19,crosses_known_share
+event,6XXXXX,Contact with objects and equipment,night_0000_0759,9.08,20.97,18.27,15.95,28.63,crosses_known_share
+event,6XXXXX,Contact with objects and equipment,daytime_0800_1559,60.83,72.72,56.75,49.56,62.23,above_known_share_only
+event,6XXXXX,Contact with objects and equipment,evening_1600_2359,18.2,30.09,24.98,21.81,34.49,crosses_known_share
+event,6XXXXX,Contact with objects and equipment,late_evening_2000_2359,4.34,16.23,8.61,7.52,20.19,crosses_known_share
+event,7XXXXX,Overexertion and bodily reaction,night_0000_0759,0.71,78.01,18.27,15.95,28.63,crosses_known_share
+event,7XXXXX,Overexertion and bodily reaction,daytime_0800_1559,21.28,98.58,56.75,49.56,62.23,crosses_known_share
+event,7XXXXX,Overexertion and bodily reaction,evening_1600_2359,0.71,78.01,24.98,21.81,34.49,crosses_known_share
+event,7XXXXX,Overexertion and bodily reaction,late_evening_2000_2359,0.71,78.01,8.61,7.52,20.19,crosses_known_share
+industry,GP2AFH,"Agriculture, forestry, fishing and hunting",night_0000_0759,8.91,25.19,18.27,15.95,28.63,crosses_known_share
+industry,GP2AFH,"Agriculture, forestry, fishing and hunting",daytime_0800_1559,50.75,67.03,56.75,49.56,62.23,crosses_known_share
+industry,GP2AFH,"Agriculture, forestry, fishing and hunting",evening_1600_2359,24.06,40.34,24.98,21.81,34.49,crosses_known_share
+industry,GP2AFH,"Agriculture, forestry, fishing and hunting",late_evening_2000_2359,5.23,21.51,8.61,7.52,20.19,crosses_known_share
+industry,GP2MIN,Mining,night_0000_0759,20.66,28.53,18.27,15.95,28.63,above_known_share_only
+industry,GP2MIN,Mining,daytime_0800_1559,48.73,56.6,56.75,49.56,62.23,below_known_share_only
+industry,GP2MIN,Mining,evening_1600_2359,22.74,30.6,24.98,21.81,34.49,crosses_known_share
+industry,GP2MIN,Mining,late_evening_2000_2359,7.86,15.72,8.61,7.52,20.19,crosses_known_share
+industry,GP2CON,Construction,night_0000_0759,9.83,22.6,18.27,15.95,28.63,crosses_known_share
+industry,GP2CON,Construction,daytime_0800_1559,62.67,75.44,56.75,49.56,62.23,above_simultaneous
+industry,GP2CON,Construction,evening_1600_2359,14.73,27.5,24.98,21.81,34.49,crosses_known_share
+industry,GP2CON,Construction,late_evening_2000_2359,2.7,15.47,8.61,7.52,20.19,crosses_known_share
+industry,GP2MFG,Manufacturing,night_0000_0759,17.71,29.26,18.27,15.95,28.63,crosses_known_share
+industry,GP2MFG,Manufacturing,daytime_0800_1559,50.29,61.84,56.75,49.56,62.23,crosses_known_share
+industry,GP2MFG,Manufacturing,evening_1600_2359,20.44,31.99,24.98,21.81,34.49,crosses_known_share
+industry,GP2MFG,Manufacturing,late_evening_2000_2359,7.68,19.23,8.61,7.52,20.19,crosses_known_share
+industry,SP2UTL,Utilities,night_0000_0759,9.04,26.52,18.27,15.95,28.63,crosses_known_share
+industry,SP2UTL,Utilities,daytime_0800_1559,61.89,79.37,56.75,49.56,62.23,above_known_share_only
+industry,SP2UTL,Utilities,evening_1600_2359,11.59,29.08,24.98,21.81,34.49,crosses_known_share
+industry,SP2UTL,Utilities,late_evening_2000_2359,1.18,18.66,8.61,7.52,20.19,crosses_known_share
+industry,SP2WHT,Wholesale trade,night_0000_0759,16.14,25.51,18.27,15.95,28.63,crosses_known_share
+industry,SP2WHT,Wholesale trade,daytime_0800_1559,56.16,65.53,56.75,49.56,62.23,crosses_known_share
+industry,SP2WHT,Wholesale trade,evening_1600_2359,18.33,27.69,24.98,21.81,34.49,crosses_known_share
+industry,SP2WHT,Wholesale trade,late_evening_2000_2359,4.55,13.92,8.61,7.52,20.19,crosses_known_share
+industry,SP2RET,Retail trade,night_0000_0759,15.94,29.12,18.27,15.95,28.63,crosses_known_share
+industry,SP2RET,Retail trade,daytime_0800_1559,40.67,53.85,56.75,49.56,62.23,below_known_share_only
+industry,SP2RET,Retail trade,evening_1600_2359,30.2,43.38,24.98,21.81,34.49,above_known_share_only
+industry,SP2RET,Retail trade,late_evening_2000_2359,13.96,27.14,8.61,7.52,20.19,above_known_share_only
+industry,SP2TRW,Transportation and warehousing,night_0000_0759,28.68,36.46,18.27,15.95,28.63,above_simultaneous
+industry,SP2TRW,Transportation and warehousing,daytime_0800_1559,40.08,47.86,56.75,49.56,62.23,below_simultaneous
+industry,SP2TRW,Transportation and warehousing,evening_1600_2359,23.46,31.24,24.98,21.81,34.49,crosses_known_share
+industry,SP2TRW,Transportation and warehousing,late_evening_2000_2359,10.1,17.88,8.61,7.52,20.19,above_known_share_only
+industry,SP2INF,Information,night_0000_0759,25.86,40.81,18.27,15.95,28.63,above_known_share_only
+industry,SP2INF,Information,daytime_0800_1559,42.22,57.17,56.75,49.56,62.23,crosses_known_share
+industry,SP2INF,Information,evening_1600_2359,16.97,31.92,24.98,21.81,34.49,crosses_known_share
+industry,SP2INF,Information,late_evening_2000_2359,5.45,20.4,8.61,7.52,20.19,crosses_known_share
+industry,SP2FIN,Finance and insurance,night_0000_0759,3.1,29.66,18.27,15.95,28.63,crosses_known_share
+industry,SP2FIN,Finance and insurance,daytime_0800_1559,56.9,83.45,56.75,49.56,62.23,above_known_share_only
+industry,SP2FIN,Finance and insurance,evening_1600_2359,13.45,40.0,24.98,21.81,34.49,crosses_known_share
+industry,SP2FIN,Finance and insurance,late_evening_2000_2359,1.72,28.28,8.61,7.52,20.19,crosses_known_share
+industry,SP2RRL,Real estate and rental and leasing,night_0000_0759,7.54,27.87,18.27,15.95,28.63,crosses_known_share
+industry,SP2RRL,Real estate and rental and leasing,daytime_0800_1559,53.55,73.88,56.75,49.56,62.23,crosses_known_share
+industry,SP2RRL,Real estate and rental and leasing,evening_1600_2359,18.58,38.91,24.98,21.81,34.49,crosses_known_share
+industry,SP2RRL,Real estate and rental and leasing,late_evening_2000_2359,5.03,25.36,8.61,7.52,20.19,crosses_known_share
+industry,SP2PST,Professional and technical services,night_0000_0759,10.0,27.08,18.27,15.95,28.63,crosses_known_share
+industry,SP2PST,Professional and technical services,daytime_0800_1559,54.9,71.98,56.75,49.56,62.23,crosses_known_share
+industry,SP2PST,Professional and technical services,evening_1600_2359,18.02,35.1,24.98,21.81,34.49,crosses_known_share
+industry,SP2PST,Professional and technical services,late_evening_2000_2359,3.44,20.52,8.61,7.52,20.19,crosses_known_share
+industry,SP2MCE,Management of companies and enterprises,night_0000_0759,20.0,66.67,18.27,15.95,28.63,above_known_share_only
+industry,SP2MCE,Management of companies and enterprises,daytime_0800_1559,33.33,80.0,56.75,49.56,62.23,crosses_known_share
+industry,SP2MCE,Management of companies and enterprises,evening_1600_2359,0.0,46.67,24.98,21.81,34.49,crosses_known_share
+industry,SP2MCE,Management of companies and enterprises,late_evening_2000_2359,0.0,46.67,8.61,7.52,20.19,crosses_known_share
+industry,SP2ADW,Administrative and waste services,night_0000_0759,13.17,24.43,18.27,15.95,28.63,crosses_known_share
+industry,SP2ADW,Administrative and waste services,daytime_0800_1559,59.0,70.26,56.75,49.56,62.23,above_known_share_only
+industry,SP2ADW,Administrative and waste services,evening_1600_2359,16.58,27.83,24.98,21.81,34.49,crosses_known_share
+industry,SP2ADW,Administrative and waste services,late_evening_2000_2359,5.09,16.35,8.61,7.52,20.19,crosses_known_share
+industry,SP2EDS,Educational services,night_0000_0759,9.88,28.91,18.27,15.95,28.63,crosses_known_share
+industry,SP2EDS,Educational services,daytime_0800_1559,54.41,73.43,56.75,49.56,62.23,crosses_known_share
+industry,SP2EDS,Educational services,evening_1600_2359,16.68,35.71,24.98,21.81,34.49,crosses_known_share
+industry,SP2EDS,Educational services,late_evening_2000_2359,3.93,22.95,8.61,7.52,20.19,crosses_known_share
+industry,SP2HSA,Health care and social assistance,night_0000_0759,15.1,35.38,18.27,15.95,28.63,crosses_known_share
+industry,SP2HSA,Health care and social assistance,daytime_0800_1559,41.46,61.73,56.75,49.56,62.23,crosses_known_share
+industry,SP2HSA,Health care and social assistance,evening_1600_2359,23.16,43.44,24.98,21.81,34.49,crosses_known_share
+industry,SP2HSA,Health care and social assistance,late_evening_2000_2359,8.48,28.76,8.61,7.52,20.19,crosses_known_share
+industry,SP2AER,"Arts, entertainment, and recreation",night_0000_0759,11.04,28.81,18.27,15.95,28.63,crosses_known_share
+industry,SP2AER,"Arts, entertainment, and recreation",daytime_0800_1559,42.47,60.24,56.75,49.56,62.23,crosses_known_share
+industry,SP2AER,"Arts, entertainment, and recreation",evening_1600_2359,28.72,46.49,24.98,21.81,34.49,above_known_share_only
+industry,SP2AER,"Arts, entertainment, and recreation",late_evening_2000_2359,11.23,29.0,8.61,7.52,20.19,above_known_share_only
+industry,SP2AFS,Accommodation and food services,night_0000_0759,21.36,39.04,18.27,15.95,28.63,above_known_share_only
+industry,SP2AFS,Accommodation and food services,daytime_0800_1559,24.1,41.78,56.75,49.56,62.23,below_simultaneous
+industry,SP2AFS,Accommodation and food services,evening_1600_2359,36.85,54.53,24.98,21.81,34.49,above_simultaneous
+industry,SP2AFS,Accommodation and food services,late_evening_2000_2359,20.27,37.95,8.61,7.52,20.19,above_simultaneous
+industry,SP2OTS,Other services,night_0000_0759,6.86,26.08,18.27,15.95,28.63,crosses_known_share
+industry,SP2OTS,Other services,daytime_0800_1559,49.96,69.18,56.75,49.56,62.23,crosses_known_share
+industry,SP2OTS,Other services,evening_1600_2359,23.96,43.18,24.98,21.81,34.49,crosses_known_share
+industry,SP2OTS,Other services,late_evening_2000_2359,6.78,26.0,8.61,7.52,20.19,crosses_known_share
+industry,SP2PAD,Public administration,night_0000_0759,22.09,33.06,18.27,15.95,28.63,above_known_share_only
+industry,SP2PAD,Public administration,daytime_0800_1559,35.91,46.87,56.75,49.56,62.23,below_simultaneous
+industry,SP2PAD,Public administration,evening_1600_2359,31.04,42.0,24.98,21.81,34.49,above_known_share_only
+industry,SP2PAD,Public administration,late_evening_2000_2359,14.29,25.26,8.61,7.52,20.19,above_known_share_only
+occupation,11XXXX,Management,night_0000_0759,7.78,27.25,18.27,15.95,28.63,crosses_known_share
+occupation,11XXXX,Management,daytime_0800_1559,45.91,65.38,56.75,49.56,62.23,crosses_known_share
+occupation,11XXXX,Management,evening_1600_2359,26.84,46.31,24.98,21.81,34.49,above_known_share_only
+occupation,11XXXX,Management,late_evening_2000_2359,6.84,26.31,8.61,7.52,20.19,crosses_known_share
+occupation,13XXXX,Business and financial operations,night_0000_0759,5.93,31.75,18.27,15.95,28.63,crosses_known_share
+occupation,13XXXX,Business and financial operations,daytime_0800_1559,49.85,75.67,56.75,49.56,62.23,crosses_known_share
+occupation,13XXXX,Business and financial operations,evening_1600_2359,18.4,44.21,24.98,21.81,34.49,crosses_known_share
+occupation,13XXXX,Business and financial operations,late_evening_2000_2359,5.34,31.16,8.61,7.52,20.19,crosses_known_share
+occupation,15XXXX,Computer and mathematical,night_0000_0759,8.53,65.89,18.27,15.95,28.63,crosses_known_share
+occupation,15XXXX,Computer and mathematical,daytime_0800_1559,31.01,88.37,56.75,49.56,62.23,crosses_known_share
+occupation,15XXXX,Computer and mathematical,evening_1600_2359,3.1,60.47,24.98,21.81,34.49,crosses_known_share
+occupation,15XXXX,Computer and mathematical,late_evening_2000_2359,1.55,58.91,8.61,7.52,20.19,crosses_known_share
+occupation,17XXXX,Architecture and engineering,night_0000_0759,7.38,25.95,18.27,15.95,28.63,crosses_known_share
+occupation,17XXXX,Architecture and engineering,daytime_0800_1559,56.9,75.48,56.75,49.56,62.23,above_known_share_only
+occupation,17XXXX,Architecture and engineering,evening_1600_2359,17.14,35.71,24.98,21.81,34.49,crosses_known_share
+occupation,17XXXX,Architecture and engineering,late_evening_2000_2359,2.14,20.71,8.61,7.52,20.19,crosses_known_share
+occupation,19XXXX,"Life, physical, and social science",night_0000_0759,1.46,47.09,18.27,15.95,28.63,crosses_known_share
+occupation,19XXXX,"Life, physical, and social science",daytime_0800_1559,35.44,81.07,56.75,49.56,62.23,crosses_known_share
+occupation,19XXXX,"Life, physical, and social science",evening_1600_2359,17.48,63.11,24.98,21.81,34.49,crosses_known_share
+occupation,19XXXX,"Life, physical, and social science",late_evening_2000_2359,5.34,50.97,8.61,7.52,20.19,crosses_known_share
+occupation,21XXXX,Community and social services,night_0000_0759,2.89,31.79,18.27,15.95,28.63,crosses_known_share
+occupation,21XXXX,Community and social services,daytime_0800_1559,46.53,75.43,56.75,49.56,62.23,crosses_known_share
+occupation,21XXXX,Community and social services,evening_1600_2359,21.68,50.58,24.98,21.81,34.49,crosses_known_share
+occupation,21XXXX,Community and social services,late_evening_2000_2359,4.34,33.24,8.61,7.52,20.19,crosses_known_share
+occupation,23XXXX,Legal,night_0000_0759,1.49,51.49,18.27,15.95,28.63,crosses_known_share
+occupation,23XXXX,Legal,daytime_0800_1559,41.04,91.04,56.75,49.56,62.23,crosses_known_share
+occupation,23XXXX,Legal,evening_1600_2359,7.46,57.46,24.98,21.81,34.49,crosses_known_share
+occupation,23XXXX,Legal,late_evening_2000_2359,0.75,50.75,8.61,7.52,20.19,crosses_known_share
+occupation,25XXXX,"Education, training, and library",night_0000_0759,6.38,37.25,18.27,15.95,28.63,crosses_known_share
+occupation,25XXXX,"Education, training, and library",daytime_0800_1559,47.99,78.86,56.75,49.56,62.23,crosses_known_share
+occupation,25XXXX,"Education, training, and library",evening_1600_2359,14.77,45.64,24.98,21.81,34.49,crosses_known_share
+occupation,25XXXX,"Education, training, and library",late_evening_2000_2359,2.35,33.22,8.61,7.52,20.19,crosses_known_share
+occupation,27XXXX,"Arts, design, entertainment, sports, and media",night_0000_0759,8.84,30.44,18.27,15.95,28.63,crosses_known_share
+occupation,27XXXX,"Arts, design, entertainment, sports, and media",daytime_0800_1559,31.91,53.52,56.75,49.56,62.23,below_known_share_only
+occupation,27XXXX,"Arts, design, entertainment, sports, and media",evening_1600_2359,37.64,59.25,24.98,21.81,34.49,above_simultaneous
+occupation,27XXXX,"Arts, design, entertainment, sports, and media",late_evening_2000_2359,15.06,36.66,8.61,7.52,20.19,above_known_share_only
+occupation,29XXXX,Healthcare practitioners and technical,night_0000_0759,17.12,39.37,18.27,15.95,28.63,crosses_known_share
+occupation,29XXXX,Healthcare practitioners and technical,daytime_0800_1559,36.95,59.2,56.75,49.56,62.23,crosses_known_share
+occupation,29XXXX,Healthcare practitioners and technical,evening_1600_2359,23.68,45.93,24.98,21.81,34.49,crosses_known_share
+occupation,29XXXX,Healthcare practitioners and technical,late_evening_2000_2359,7.85,30.1,8.61,7.52,20.19,crosses_known_share
+occupation,31XXXX,Healthcare support,night_0000_0759,6.93,43.07,18.27,15.95,28.63,crosses_known_share
+occupation,31XXXX,Healthcare support,daytime_0800_1559,37.05,73.19,56.75,49.56,62.23,crosses_known_share
+occupation,31XXXX,Healthcare support,evening_1600_2359,19.88,56.02,24.98,21.81,34.49,crosses_known_share
+occupation,31XXXX,Healthcare support,late_evening_2000_2359,7.83,43.98,8.61,7.52,20.19,crosses_known_share
+occupation,33XXXX,Protective service,night_0000_0759,27.98,37.23,18.27,15.95,28.63,above_known_share_only
+occupation,33XXXX,Protective service,daytime_0800_1559,30.21,39.46,56.75,49.56,62.23,below_simultaneous
+occupation,33XXXX,Protective service,evening_1600_2359,32.56,41.81,24.98,21.81,34.49,above_known_share_only
+occupation,33XXXX,Protective service,late_evening_2000_2359,16.76,26.02,8.61,7.52,20.19,above_known_share_only
+occupation,35XXXX,Food preparation and serving related,night_0000_0759,18.16,39.83,18.27,15.95,28.63,crosses_known_share
+occupation,35XXXX,Food preparation and serving related,daytime_0800_1559,24.66,46.34,56.75,49.56,62.23,below_simultaneous
+occupation,35XXXX,Food preparation and serving related,evening_1600_2359,35.5,57.17,24.98,21.81,34.49,above_simultaneous
+occupation,35XXXX,Food preparation and serving related,late_evening_2000_2359,18.58,40.25,8.61,7.52,20.19,above_known_share_only
+occupation,37XXXX,Building and grounds cleaning and maintenance,night_0000_0759,7.42,20.73,18.27,15.95,28.63,crosses_known_share
+occupation,37XXXX,Building and grounds cleaning and maintenance,daytime_0800_1559,64.28,77.58,56.75,49.56,62.23,above_simultaneous
+occupation,37XXXX,Building and grounds cleaning and maintenance,evening_1600_2359,15.0,28.31,24.98,21.81,34.49,crosses_known_share
+occupation,37XXXX,Building and grounds cleaning and maintenance,late_evening_2000_2359,3.3,16.61,8.61,7.52,20.19,crosses_known_share
+occupation,39XXXX,Personal care and service,night_0000_0759,8.64,31.14,18.27,15.95,28.63,crosses_known_share
+occupation,39XXXX,Personal care and service,daytime_0800_1559,44.72,67.22,56.75,49.56,62.23,crosses_known_share
+occupation,39XXXX,Personal care and service,evening_1600_2359,24.14,46.64,24.98,21.81,34.49,crosses_known_share
+occupation,39XXXX,Personal care and service,late_evening_2000_2359,8.5,31.0,8.61,7.52,20.19,crosses_known_share
+occupation,41XXXX,Sales and related,night_0000_0759,13.91,28.01,18.27,15.95,28.63,crosses_known_share
+occupation,41XXXX,Sales and related,daytime_0800_1559,39.88,53.97,56.75,49.56,62.23,below_known_share_only
+occupation,41XXXX,Sales and related,evening_1600_2359,32.11,46.21,24.98,21.81,34.49,above_known_share_only
+occupation,41XXXX,Sales and related,late_evening_2000_2359,14.87,28.96,8.61,7.52,20.19,above_known_share_only
+occupation,43XXXX,Office and administrative support,night_0000_0759,14.27,29.23,18.27,15.95,28.63,crosses_known_share
+occupation,43XXXX,Office and administrative support,daytime_0800_1559,50.24,65.2,56.75,49.56,62.23,crosses_known_share
+occupation,43XXXX,Office and administrative support,evening_1600_2359,20.53,35.48,24.98,21.81,34.49,crosses_known_share
+occupation,43XXXX,Office and administrative support,late_evening_2000_2359,6.65,21.6,8.61,7.52,20.19,crosses_known_share
+occupation,45XXXX,"Farming, fishing, and forestry",night_0000_0759,11.07,24.55,18.27,15.95,28.63,crosses_known_share
+occupation,45XXXX,"Farming, fishing, and forestry",daytime_0800_1559,55.24,68.73,56.75,49.56,62.23,crosses_known_share
+occupation,45XXXX,"Farming, fishing, and forestry",evening_1600_2359,20.21,33.69,24.98,21.81,34.49,crosses_known_share
+occupation,45XXXX,"Farming, fishing, and forestry",late_evening_2000_2359,4.63,18.11,8.61,7.52,20.19,crosses_known_share
+occupation,47XXXX,Construction and extraction,night_0000_0759,10.45,23.11,18.27,15.95,28.63,crosses_known_share
+occupation,47XXXX,Construction and extraction,daytime_0800_1559,62.08,74.74,56.75,49.56,62.23,above_known_share_only
+occupation,47XXXX,Construction and extraction,evening_1600_2359,14.81,27.47,24.98,21.81,34.49,crosses_known_share
+occupation,47XXXX,Construction and extraction,late_evening_2000_2359,2.95,15.61,8.61,7.52,20.19,crosses_known_share
+occupation,49XXXX,"Installation, maintenance, and repair",night_0000_0759,10.18,24.8,18.27,15.95,28.63,crosses_known_share
+occupation,49XXXX,"Installation, maintenance, and repair",daytime_0800_1559,55.67,70.29,56.75,49.56,62.23,crosses_known_share
+occupation,49XXXX,"Installation, maintenance, and repair",evening_1600_2359,19.53,34.15,24.98,21.81,34.49,crosses_known_share
+occupation,49XXXX,"Installation, maintenance, and repair",late_evening_2000_2359,4.54,19.16,8.61,7.52,20.19,crosses_known_share
+occupation,51XXXX,Production,night_0000_0759,16.06,30.19,18.27,15.95,28.63,crosses_known_share
+occupation,51XXXX,Production,daytime_0800_1559,49.44,63.57,56.75,49.56,62.23,crosses_known_share
+occupation,51XXXX,Production,evening_1600_2359,20.37,34.51,24.98,21.81,34.49,crosses_known_share
+occupation,51XXXX,Production,late_evening_2000_2359,7.39,21.53,8.61,7.52,20.19,crosses_known_share
+occupation,53XXXX,Transportation and material moving,night_0000_0759,25.69,32.99,18.27,15.95,28.63,above_known_share_only
+occupation,53XXXX,Transportation and material moving,daytime_0800_1559,44.85,52.16,56.75,49.56,62.23,below_known_share_only
+occupation,53XXXX,Transportation and material moving,evening_1600_2359,22.16,29.47,24.98,21.81,34.49,crosses_known_share
+occupation,53XXXX,Transportation and material moving,late_evening_2000_2359,9.12,16.42,8.61,7.52,20.19,above_known_share_only
+occupation,55XXXX,Military specific,night_0000_0759,12.76,34.18,18.27,15.95,28.63,crosses_known_share
+occupation,55XXXX,Military specific,daytime_0800_1559,32.31,53.74,56.75,49.56,62.23,below_known_share_only
+occupation,55XXXX,Military specific,evening_1600_2359,33.5,54.93,24.98,21.81,34.49,above_known_share_only
+occupation,55XXXX,Military specific,late_evening_2000_2359,15.82,37.24,8.61,7.52,20.19,above_known_share_only
+source,1XXXXX,Chemicals and chemical products,night_0000_0759,10.76,48.7,18.27,15.95,28.63,crosses_known_share
+source,1XXXXX,Chemicals and chemical products,daytime_0800_1559,32.4,70.34,56.75,49.56,62.23,crosses_known_share
+source,1XXXXX,Chemicals and chemical products,evening_1600_2359,18.91,56.85,24.98,21.81,34.49,crosses_known_share
+source,1XXXXX,Chemicals and chemical products,late_evening_2000_2359,6.86,44.8,8.61,7.52,20.19,crosses_known_share
+source,2XXXXX,"Containers, furniture, and fixtures",night_0000_0759,9.73,25.73,18.27,15.95,28.63,crosses_known_share
+source,2XXXXX,"Containers, furniture, and fixtures",daytime_0800_1559,56.53,72.54,56.75,49.56,62.23,crosses_known_share
+source,2XXXXX,"Containers, furniture, and fixtures",evening_1600_2359,17.73,33.74,24.98,21.81,34.49,crosses_known_share
+source,2XXXXX,"Containers, furniture, and fixtures",late_evening_2000_2359,5.27,21.28,8.61,7.52,20.19,crosses_known_share
+source,3XXXXX,Machinery,night_0000_0759,10.18,19.53,18.27,15.95,28.63,crosses_known_share
+source,3XXXXX,Machinery,daytime_0800_1559,61.29,70.64,56.75,49.56,62.23,above_known_share_only
+source,3XXXXX,Machinery,evening_1600_2359,19.19,28.54,24.98,21.81,34.49,crosses_known_share
+source,3XXXXX,Machinery,late_evening_2000_2359,4.89,14.25,8.61,7.52,20.19,crosses_known_share
+source,4XXXXX,Parts and materials,night_0000_0759,8.06,18.2,18.27,15.95,28.63,below_known_share_only
+source,4XXXXX,Parts and materials,daytime_0800_1559,64.02,74.16,56.75,49.56,62.23,above_simultaneous
+source,4XXXXX,Parts and materials,evening_1600_2359,17.78,27.92,24.98,21.81,34.49,crosses_known_share
+source,4XXXXX,Parts and materials,late_evening_2000_2359,3.95,14.09,8.61,7.52,20.19,crosses_known_share
+source,5XXXXX,"Persons, plants, animals, and minerals",night_0000_0759,15.91,33.47,18.27,15.95,28.63,crosses_known_share
+source,5XXXXX,"Persons, plants, animals, and minerals",daytime_0800_1559,40.59,58.15,56.75,49.56,62.23,crosses_known_share
+source,5XXXXX,"Persons, plants, animals, and minerals",evening_1600_2359,25.93,43.49,24.98,21.81,34.49,above_known_share_only
+source,5XXXXX,"Persons, plants, animals, and minerals",late_evening_2000_2359,11.86,29.42,8.61,7.52,20.19,above_known_share_only
+source,6XXXXX,Structures and surfaces,night_0000_0759,8.11,25.31,18.27,15.95,28.63,crosses_known_share
+source,6XXXXX,Structures and surfaces,daytime_0800_1559,58.5,75.71,56.75,49.56,62.23,above_known_share_only
+source,6XXXXX,Structures and surfaces,evening_1600_2359,16.18,33.39,24.98,21.81,34.49,crosses_known_share
+source,6XXXXX,Structures and surfaces,late_evening_2000_2359,3.93,21.14,8.61,7.52,20.19,crosses_known_share
+source,7XXXXX,"Tools, instruments, and equipment",night_0000_0759,3.58,20.78,18.27,15.95,28.63,crosses_known_share
+source,7XXXXX,"Tools, instruments, and equipment",daytime_0800_1559,66.65,83.85,56.75,49.56,62.23,above_simultaneous
+source,7XXXXX,"Tools, instruments, and equipment",evening_1600_2359,12.57,29.77,24.98,21.81,34.49,crosses_known_share
+source,7XXXXX,"Tools, instruments, and equipment",late_evening_2000_2359,2.1,19.29,8.61,7.52,20.19,crosses_known_share
+source,8XXXXX,Vehicles,night_0000_0759,22.41,27.47,18.27,15.95,28.63,above_known_share_only
+source,8XXXXX,Vehicles,daytime_0800_1559,48.9,53.96,56.75,49.56,62.23,below_known_share_only
+source,8XXXXX,Vehicles,evening_1600_2359,23.63,28.69,24.98,21.81,34.49,crosses_known_share
+source,8XXXXX,Vehicles,late_evening_2000_2359,8.11,13.18,8.61,7.52,20.19,crosses_known_share
+source,9XXXXX,Other sources,night_0000_0759,4.87,32.33,18.27,15.95,28.63,crosses_known_share
+source,9XXXXX,Other sources,daytime_0800_1559,45.55,73.01,56.75,49.56,62.23,crosses_known_share
+source,9XXXXX,Other sources,evening_1600_2359,22.12,49.57,24.98,21.81,34.49,crosses_known_share
+source,9XXXXX,Other sources,late_evening_2000_2359,3.02,30.47,8.61,7.52,20.19,crosses_known_share

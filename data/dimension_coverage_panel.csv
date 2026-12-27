@@ -1,0 +1,12 @@
+﻿dimension,groups,sum,gap_vs_total,coverage_pct,note
+sex,2,59921,2,100.0,T=GE sex
+age,9,59907,16,99.97,T=A age
+worker_status,2,59923,0,100.0,T=W worker status
+worker_activity,7,54358,5565,90.71,T=X worker activity
+worker_location,8,52134,7789,87.0,T=Y worker location
+race,8,59923,0,100.0,T=R race
+ownership,4,59904,19,99.97,T=H ownership
+nature,9,43004,16919,71.77,T=N nature of injury
+part_of_body,7,59889,34,99.94,T=PA part of body
+government_industry,17,4460,55463,7.44,"T=9 government industry, not additive with T=1"
+private_industry,20,59016,907,98.49,"T=1 private industry chart, same as industry table"

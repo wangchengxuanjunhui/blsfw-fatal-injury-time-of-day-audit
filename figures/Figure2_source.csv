@@ -1,0 +1,53 @@
+panel,group,value_pct,detail
+A_annual_missing,2011,8.25,missing=387;total=4693
+A_annual_missing,2012,11.21,missing=519;total=4628
+A_annual_missing,2013,10.6,missing=486;total=4585
+A_annual_missing,2014,11.1,missing=535;total=4821
+A_annual_missing,2015,11.0,missing=532;total=4836
+A_annual_missing,2016,12.66,missing=657;total=5190
+A_annual_missing,2017,13.81,missing=711;total=5147
+A_annual_missing,2018,13.37,missing=702;total=5250
+A_annual_missing,2019,13.56,missing=723;total=5333
+A_annual_missing,2020,14.57,missing=694;total=4764
+A_annual_missing,2021,15.86,missing=823;total=5190
+A_annual_missing,2022,15.04,missing=825;total=5486
+B_event_missing,Overexertion and bodily reaction,77.3,missing=109;total=141
+B_event_missing,Exposure to harmful substances or environments,29.15,missing=1903;total=6529
+B_event_missing,Violence and other injuries by persons or animals,18.34,missing=1741;total=9492
+B_event_missing,"Falls, slips, trips",18.29,missing=1766;total=9654
+B_event_missing,Fires and explosions,12.06,missing=163;total=1352
+B_event_missing,Contact with objects and equipment,11.89,missing=1037;total=8724
+B_event_missing,Transportation incidents,4.38,missing=1048;total=23951
+C_source_missing,Chemicals and chemical products,37.94,missing=1471;total=3877
+C_source_missing,Other sources,27.46,missing=355;total=1293
+C_source_missing,"Persons, plants, animals, and minerals",17.56,missing=2089;total=11896
+C_source_missing,Structures and surfaces,17.21,missing=1229;total=7143
+C_source_missing,"Tools, instruments, and equipment",17.2,missing=394;total=2291
+C_source_missing,"Containers, furniture, and fixtures",16.01,missing=158;total=987
+C_source_missing,Parts and materials,10.14,missing=239;total=2357
+C_source_missing,Machinery,9.35,missing=409;total=4373
+C_source_missing,Vehicles,5.06,missing=1302;total=25706
+D_industry_coverage,2011,99.98,gap=1
+D_occupation_coverage,2011,99.98,gap=1
+D_industry_coverage,2012,99.94,gap=3
+D_occupation_coverage,2012,99.91,gap=4
+D_industry_coverage,2013,100.0,gap=0
+D_occupation_coverage,2013,99.98,gap=1
+D_industry_coverage,2014,100.0,gap=0
+D_occupation_coverage,2014,100.0,gap=0
+D_industry_coverage,2015,100.0,gap=0
+D_occupation_coverage,2015,99.96,gap=2
+D_industry_coverage,2016,99.96,gap=2
+D_occupation_coverage,2016,99.94,gap=3
+D_industry_coverage,2017,99.92,gap=4
+D_occupation_coverage,2017,99.94,gap=3
+D_industry_coverage,2018,99.9,gap=5
+D_occupation_coverage,2018,99.92,gap=4
+D_industry_coverage,2019,99.85,gap=8
+D_occupation_coverage,2019,99.83,gap=9
+D_industry_coverage,2020,94.42,gap=266
+D_occupation_coverage,2020,98.64,gap=65
+D_industry_coverage,2021,94.18,gap=302
+D_occupation_coverage,2021,98.63,gap=71
+D_industry_coverage,2022,94.24,gap=316
+D_occupation_coverage,2022,98.8,gap=66

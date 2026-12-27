@@ -1,0 +1,1192 @@
+{
+ "generated": "2026-12-27 10:18:57",
+ "checks_total": 235,
+ "checks_failed": 0,
+ "passed": true,
+ "figures": [
+  "Figure1.png",
+  "Figure1.tif",
+  "Figure2.png",
+  "Figure2.tif",
+  "Figure3.png",
+  "Figure3.tif"
+ ],
+ "failures": [],
+ "checks": [
+  {
+   "id": "F1_png_exists",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F1_png_dpi600",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F1_png_mode",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F1_png_size",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F1_tif_exists",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F1_tif_dpi600",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F1_tif_mode",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F1_tif_size",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F1_tif_lzw",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F1_source_exists",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F1_caption_source_ref",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F2_png_exists",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F2_png_dpi600",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F2_png_mode",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F2_png_size",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F2_tif_exists",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F2_tif_dpi600",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F2_tif_mode",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F2_tif_size",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F2_tif_lzw",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F2_source_exists",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F2_caption_source_ref",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F3_png_exists",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F3_png_dpi600",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F3_png_mode",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F3_png_size",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F3_tif_exists",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F3_tif_dpi600",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F3_tif_mode",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F3_tif_size",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F3_tif_lzw",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F3_source_exists",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F3_caption_source_ref",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F1_caption_in_ms",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F2_caption_in_ms",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F3_caption_in_ms",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F1_rows10",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F1_bin_key_I1X",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F1_bin_n_I1X",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F1_bin_pct_I1X",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F1_bin_lo_I1X",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F1_bin_alllo_I1X",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F1_bin_allhi_I1X",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F1_bin_key_I2X",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F1_bin_n_I2X",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F1_bin_pct_I2X",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F1_bin_lo_I2X",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F1_bin_alllo_I2X",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F1_bin_allhi_I2X",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F1_bin_key_I3X",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F1_bin_n_I3X",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F1_bin_pct_I3X",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F1_bin_lo_I3X",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F1_bin_alllo_I3X",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F1_bin_allhi_I3X",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F1_bin_key_I4X",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F1_bin_n_I4X",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F1_bin_pct_I4X",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F1_bin_lo_I4X",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F1_bin_alllo_I4X",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F1_bin_allhi_I4X",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F1_bin_key_I5X",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F1_bin_n_I5X",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F1_bin_pct_I5X",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F1_bin_lo_I5X",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F1_bin_alllo_I5X",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F1_bin_allhi_I5X",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F1_bin_key_I6X",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F1_bin_n_I6X",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F1_bin_pct_I6X",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F1_bin_lo_I6X",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F1_bin_alllo_I6X",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F1_bin_allhi_I6X",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F1_win_key_night_0000_0759",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F1_win_pct_night_0000_0759",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F1_win_lo_night_0000_0759",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F1_win_hi_night_0000_0759",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F1_win_key_daytime_0800_1559",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F1_win_pct_daytime_0800_1559",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F1_win_lo_daytime_0800_1559",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F1_win_hi_daytime_0800_1559",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F1_win_key_evening_1600_2359",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F1_win_pct_evening_1600_2359",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F1_win_lo_evening_1600_2359",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F1_win_hi_evening_1600_2359",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F1_win_key_late_evening_2000_2359",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F1_win_pct_late_evening_2000_2359",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F1_win_lo_late_evening_2000_2359",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F1_win_hi_late_evening_2000_2359",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F2_rows52",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F2_annual_2011",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F2_annual_2012",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F2_annual_2013",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F2_annual_2014",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F2_annual_2015",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F2_annual_2016",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F2_annual_2017",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F2_annual_2018",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F2_annual_2019",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F2_annual_2020",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F2_annual_2021",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F2_annual_2022",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F2_event_rows",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F2_event_Overexertion and bodily reaction",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F2_event_Exposure to harmful substances or environments",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F2_event_Violence and other injuries by persons or animals",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F2_event_Falls, slips, trips",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F2_event_Fires and explosions",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F2_event_Contact with objects and equipment",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F2_event_Transportation incidents",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F2_source_rows",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F2_source_Chemicals and chemical products",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F2_source_Other sources",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F2_source_Persons, plants, animals, and minerals",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F2_source_Structures and surfaces",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F2_source_Tools, instruments, and equipment",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F2_source_Containers, furniture, and fixtures",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F2_source_Parts and materials",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F2_source_Machinery",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F2_source_Vehicles",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F2_cov_rows",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F2_indcov_2011",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F2_indcov_2012",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F2_indcov_2013",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F2_indcov_2014",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F2_indcov_2015",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F2_indcov_2016",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F2_indcov_2017",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F2_indcov_2018",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F2_indcov_2019",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F2_indcov_2020",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F2_indcov_2021",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F2_indcov_2022",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F2_occcov_2011",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F2_occcov_2012",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F2_occcov_2013",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F2_occcov_2014",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F2_occcov_2015",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F2_occcov_2016",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F2_occcov_2017",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F2_occcov_2018",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F2_occcov_2019",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F2_occcov_2020",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F2_occcov_2021",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F2_occcov_2022",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F3_rows8",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F3_total_construction_daytime",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F3_known_construction_daytime",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F3_miss_construction_daytime",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F3_pct_construction_daytime",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F3_lo_construction_daytime",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F3_alllo_construction_daytime",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F3_allhi_construction_daytime",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F3_pos_construction_daytime",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F3_sim_construction_daytime",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F3_nat_construction_daytime",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F3_total_falls_daytime",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F3_known_falls_daytime",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F3_miss_falls_daytime",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F3_pct_falls_daytime",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F3_lo_falls_daytime",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F3_alllo_falls_daytime",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F3_allhi_falls_daytime",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F3_pos_falls_daytime",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F3_sim_falls_daytime",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F3_nat_falls_daytime",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F3_total_exposure_daytime",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F3_known_exposure_daytime",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F3_miss_exposure_daytime",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F3_pct_exposure_daytime",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F3_lo_exposure_daytime",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F3_alllo_exposure_daytime",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F3_allhi_exposure_daytime",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F3_pos_exposure_daytime",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F3_sim_exposure_daytime",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F3_nat_exposure_daytime",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F3_total_transportation_night",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F3_known_transportation_night",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F3_miss_transportation_night",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F3_pct_transportation_night",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F3_lo_transportation_night",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F3_alllo_transportation_night",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F3_allhi_transportation_night",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F3_pos_transportation_night",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F3_sim_transportation_night",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F3_nat_transportation_night",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F3_total_retail_late_evening",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F3_known_retail_late_evening",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F3_miss_retail_late_evening",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F3_pct_retail_late_evening",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F3_lo_retail_late_evening",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F3_alllo_retail_late_evening",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F3_allhi_retail_late_evening",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F3_pos_retail_late_evening",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F3_sim_retail_late_evening",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F3_nat_retail_late_evening",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F3_total_accommodation_late_evening",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F3_known_accommodation_late_evening",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F3_miss_accommodation_late_evening",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F3_pct_accommodation_late_evening",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F3_lo_accommodation_late_evening",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F3_alllo_accommodation_late_evening",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F3_allhi_accommodation_late_evening",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F3_pos_accommodation_late_evening",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F3_sim_accommodation_late_evening",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F3_nat_accommodation_late_evening",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F3_total_violence_evening",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F3_known_violence_evening",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F3_miss_violence_evening",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F3_pct_violence_evening",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F3_lo_violence_evening",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F3_alllo_violence_evening",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F3_allhi_violence_evening",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F3_pos_violence_evening",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F3_sim_violence_evening",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F3_nat_violence_evening",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F3_total_health_care_night",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F3_known_health_care_night",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F3_miss_health_care_night",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F3_pct_health_care_night",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F3_lo_health_care_night",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F3_alllo_health_care_night",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F3_allhi_health_care_night",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F3_pos_health_care_night",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F3_sim_health_care_night",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F3_nat_health_care_night",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "hash_Figure1.png",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "hash_Figure1.tif",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "hash_Figure2.png",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "hash_Figure2.tif",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "hash_Figure3.png",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "hash_Figure3.tif",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "hash_Figure1_source.csv",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "hash_Figure2_source.csv",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "hash_Figure3_source.csv",
+   "pass": true,
+   "detail": ""
+  }
+ ]
+}
