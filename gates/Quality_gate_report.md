@@ -1,7 +1,7 @@
 # 质量门禁报告（paper_quality_gate）
 
 目录：C:\Users\ThinkBook\Desktop\MyAIWork\论文流水线\阶段3-B-职业伤害时点
-时间：2026-12-27 10:30
+时间：2026-12-27 10:43
 
 - 创新性：40/40
 - 学术性：30/30
