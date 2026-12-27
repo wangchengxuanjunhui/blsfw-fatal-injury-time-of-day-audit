@@ -36,7 +36,7 @@
 
 | 项目 | 要求 | 本稿事实 | 结论 |
 |---|---|---|---|
-| 摘要 | 不超过 350 词，结构式 Background/Methods/Results/Conclusions，不引参考文献 | 349 词，四段齐全，无引用 | 通过 |
+| 摘要 | 不超过 350 词，结构式 Background/Methods/Results/Conclusions，不引参考文献 | 350 词，四段齐全，无引用 | 通过 |
 | 关键词 | 3 至 10 个 | 6 个：occupational injuries; fatal occupational injuries; time of day; surveillance; data completeness; United States | 通过 |
 | 正文结构 | Background、Methods、Results、Discussion、Conclusions、Declarations | 六部分齐全，Declarations 含伦理、同意、数据可用性、利益冲突、基金、作者贡献、AI 使用、致谢、作者信息、附加文件、缩写 | 通过 |
 | 参考文献 | 温哥华编号制，按首次引用顺序，含 DOI | 31 条，编号 1–31 连续，23 条 DOI 全部核验（22 VERIFIED ＋1 格式项），8 条官方或灰色来源核验 | 通过 |
